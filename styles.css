@@ -356,3 +356,5 @@ body:has(.resume-preview[open]){overflow:hidden}
 .screenshot-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:11px}
 .screenshot-controls button{border:1px solid var(--line);border-radius:5px;padding:7px 12px;background:transparent;color:inherit;cursor:pointer;font:inherit}
 .screenshot-controls button:hover{background:#8882}
+
+.modal-repo[hidden]{display:none}

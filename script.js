@@ -2,9 +2,60 @@ const roleContent={
   ai:{label:'AI ENGINEER',heading:'Make intelligent systems observable.',description:'TraceScope replays agent runs and flags loops, tool failures and latency; LoopLab tests one proposed model change at a time behind a promotion gate. QubitGuard visualizes quantum error correction experiments and decoder comparisons. FrameSight detects and tracks objects in videos and webcam streams. BioForgeLab compares protein-solubility regression experiments. ClauseGate verifies contract citations and asks for approval before creating a reminder. At HyperionWave, I designed MCP decision logic and built a dashboard to surface tool-call patterns and anomalies.',tags:['TraceScope','LoopLab','QubitGuard','Experiment observability'],projects:['ledger','folio','looplab','tracescope','qubitguard','framesight','bioforgelab']},
   data:{label:'DATA ENGINEER',heading:'Make information useful and traceable.',description:'FilingFlow orchestrates SEC data ingestion into a Parquet and DuckDB lake, with PostgreSQL serving tables. Folio grounds answers in filings; LedgerLens applies deterministic rules to synthetic transactions. FrameSight turns video detections into category statistics and CSV exports. SentinelBridge normalizes security events and checkpoints delivery to Splunk. At Shink AI Tech, I built MongoDB and DynamoDB synchronization.',tags:['FilingFlow','Apache Airflow','Parquet','DuckDB'],projects:['folio','ledger','tracescope','filingflow','framesight','bioforgelab','benchtrace']},
   platform:{label:'PLATFORM ENGINEER',heading:'Build the path from code to confidence.',description:'DeployPilot reconciles Kubernetes deployment requests; FilingFlow schedules, retries and monitors a multi-stage data pipeline. AeroControl streams live telemetry through a resilient gRPC service. GPUFleetLab explores GPU fleet operations. At Shink AI Tech, I containerized microservices and implemented CI/CD pipelines.',tags:['DeployPilot','AeroControl','GPUFleetLab','Kubernetes'],projects:['ledger','tracescope','deploypilot','filingflow','aerocontrol','gpufleetlab']},
-  software:{label:'SOFTWARE ENGINEER',heading:'Ship the whole experience.',description:'I build user interfaces, APIs and the systems behind them. StockFlow pairs a Blazor workspace with SQL Server inventory transactions, and AssetOps brings maintenance records and work orders into one interface. At Hedgwork, I was the sole engineer on a skill intelligence platform, delivering end-to-end features across frontend, backend, AI assistants, NLP chatbots and REST APIs.',tags:['Sixteen projects','Embedded telemetry','Flutter','Rust'],projects:['ledger','folio','looplab','tracescope','deploypilot','filingflow','aerocontrol','gpufleetlab','qubitguard','framesight','bioforgelab','benchtrace']}
+  software:{label:'SOFTWARE ENGINEER',heading:'Ship the whole experience.',description:'I build user interfaces, APIs and the systems behind them. StockFlow pairs a Blazor workspace with SQL Server inventory transactions, and AssetOps brings maintenance records and work orders into one interface. At Hedgwork, I was the sole engineer on a skill intelligence platform, delivering end-to-end features across frontend, backend, AI assistants, NLP chatbots and REST APIs.',tags:['Twenty-two projects','Embedded telemetry','Flutter','Rust'],projects:['ledger','folio','looplab','tracescope','deploypilot','filingflow','aerocontrol','gpufleetlab','qubitguard','framesight','bioforgelab','benchtrace']}
 };
 const cases={
+ agenttrace:{
+  kicker:"CASE STUDY 17 / AGENT OBSERVABILITY",
+  title:"Agent Trace Dashboard",
+  summary:"An observability dashboard for inspecting agent decisions, tool failures and retries through a timeline, dependency graph and step-by-step replay.",
+  build:"React and React Flow display event dependencies and replay state. FastAPI and Pydantic validate trace records, with SQLAlchemy and asyncpg connecting to PostgreSQL.",
+  points:["Follow a synthetic tool timeout through to its retry and compare state before and after recovery.", "Compare consecutive model requests for changes to messages and tool definitions.", "Inspect session analytics and compare prompt variants using repeatable benchmarks."],
+  stack:["React", "TypeScript", "React Flow", "FastAPI", "PostgreSQL", "SQLAlchemy"],
+ },
+ edgeopsai:{
+  kicker:"CASE STUDY 18 / PREDICTIVE MAINTENANCE",
+  title:"EdgeOps AI",
+  summary:"A simulated industrial fleet dashboard that combines machine telemetry, threshold incidents and model scores to help operators prioritise inspections.",
+  build:"A C++ simulator sends readings to Spring Boot. ASP.NET Core evaluates threshold rules, FastAPI serves model scores, and Angular displays incidents and sensor history.",
+  points:["Inspect alerts and recent readings across 100 simulated machines.", "Use Prometheus and Grafana to track telemetry volume, prediction latency and API errors.", "Register model versions in MLflow and use Evidently to check for input drift."],
+  stack:["C++", "Spring Boot", "ASP.NET Core", "Angular", "FastAPI", "MLflow", "Evidently", "Prometheus"],
+ },
+ labflow:{
+  kicker:"CASE STUDY 19 / LAB WORKFLOW SIMULATION",
+  title:"LabFlow",
+  summary:"A laboratory workflow simulator for configuring virtual equipment steps, following synthetic runs and reviewing their results and audit history.",
+  build:"Django REST Framework validates saved workflow revisions. Celery and Redis schedule work, PostgreSQL stores run state, and React and Material UI power the editor and monitor.",
+  points:["Launch a saved workflow and trace results back to the exact revision and step settings.", "Simulate equipment faults and inspect retry delays and exhaustion in the audit history.", "Persist due times so a restarted worker can resume overdue transitions."],
+  stack:["Python", "Django", "Django REST Framework", "Celery", "Redis", "PostgreSQL", "React", "Material UI"],
+  url:"https://github.com/meghakn03/LabFlow",
+ },
+ matterloopai:{
+  kicker:"CASE STUDY 20 / MATERIALS EXPERIMENTATION",
+  title:"MatterLoop AI",
+  summary:"A materials experimentation workspace that proposes conditions, records human approval and compares model forecasts against simulated signals or imported camera measurements.",
+  build:"React and TypeScript show live experiment progress. FastAPI streams signals, SQLite preserves decisions, and scikit-learn, OpenCV and Qiskit support modelling, camera analysis and simulation.",
+  points:["Approve an experiment and replay its recorded signal alongside the original proposal.", "Explore a material map built from signal features using PCA and K-means.", "Compare classical Gaussian processes with a simulated quantum kernel using the same observations."],
+  stack:["Python", "FastAPI", "React", "scikit-learn", "OpenCV", "Qiskit", "SQLite", "WebSockets"],
+  url:"https://github.com/meghakn03/MatterLoopAI",
+ },
+ playerpulse:{
+  kicker:"CASE STUDY 21 / SPORTS ANALYTICS",
+  title:"PlayerPulse",
+  summary:"A football development dashboard that compares player trajectories, age and position peers, and next-season forecasts using synthetic player records.",
+  build:"Statsmodels estimates player trajectories and PyMC generates predictive distributions. Streamlit and Plotly display the analysis, while FastAPI serves roster and player reports.",
+  points:["Filter players by club and position and review development alongside peers.", "Estimate the probability of reaching an adjustable performance target.", "Compare held-out forecast accuracy against a last-score baseline and inspect interval coverage."],
+  stack:["Python", "Statsmodels", "PyMC", "XGBoost", "Streamlit", "Plotly", "FastAPI", "PostgreSQL"],
+ },
+ spendkit:{
+  kicker:"CASE STUDY 22 / MOBILE FINTECH",
+  title:"SpendKit",
+  summary:"A Flutter demo for reviewing small-business credit, filtering mock transactions and managing virtual cards, built around a reusable design system.",
+  build:"Flutter and Dart power the app and shared UI package. Riverpod manages session state, GoRouter guards routes, and SharedPreferences stores settings and card status.",
+  points:["Review sample spending by merchant, category and date.", "Reverify the active session before saving a card freeze or unfreeze.", "Preview shared components in light, dark and high-contrast themes and test layout at large text sizes."],
+  stack:["Flutter", "Dart", "Riverpod", "GoRouter", "Material 3", "SharedPreferences"],
+  url:"https://github.com/meghakn03/SpendKit",
+ },
  assetops:{
   kicker:"CASE STUDY 13 / MAINTENANCE OPERATIONS",
   title:"AssetOps",
@@ -67,10 +118,20 @@ const cases={
  filingflow:{kicker:'CASE STUDY 06 / DATA ORCHESTRATION',title:'FilingFlow',summary:'An Apache Airflow pipeline that ingests SEC company facts, validates and deduplicates filings, builds a Parquet lake, serves metrics from PostgreSQL and reports run health in a live dashboard.',build:'A daily Airflow DAG coordinates fetch, quality checks, XBRL metric extraction, Parquet lake publication and transactional PostgreSQL loads. DuckDB exposes analytics over the lake. Docker Compose runs the scheduler, webserver, database and dashboard locally.',points:['Airflow task retries use exponential backoff; the demo includes recoverable and exhausted failure scenarios.','Explicit backfills process historical filing intervals, with task logs and run lineage.','Bronze JSON artifacts, typed Silver Parquet and Gold run summaries make each stage inspectable.','Validation quarantines invalid records; deduplication and database keys make replays idempotent.','A dashboard surfaces run status, success rates, filing metrics and alerts.'],stack:['Apache Airflow','Python','Parquet','DuckDB','PostgreSQL','Docker Compose'],url:'https://github.com/meghakn03/FillingFlow',demo:'assets/demos/filingflow.mp4',demoCaption:'Explore the live dashboard: a successful synthetic pipeline run, historical backfills, extracted financial metrics and a failed-run alert.'},
  aerocontrol:{kicker:'CASE STUDY 07 / REAL-TIME SYSTEMS',title:'AeroControl',summary:'A ground control station simulator that streams one shared quadrotor’s live telemetry to every connected operator and accepts guarded flight commands.',build:'A Tokio-based Rust service runs a deterministic vehicle simulation and exposes native gRPC plus gRPC-Web. A Flutter dashboard visualizes flight state and event history. Protocol Buffers define the shared contract, with Nginx proxying browser RPC calls.',points:['A 5 Hz telemetry stream keeps all operator dashboards on the same vehicle state.','Command guards reject unsafe state transitions, including disarming while airborne.','GPS loss during flight triggers hold; low battery or a battery fault triggers automatic landing.','The Flutter client visibly gates controls when telemetry goes stale, then reconnects with bounded backoff.','Docker Compose starts the backend, dashboard and browser RPC proxy together. This is a simulator, not a physical autopilot.'],stack:['Rust','Tokio','Flutter','Dart','gRPC','Protocol Buffers','Docker Compose','Nginx'],url:'https://github.com/meghakn03/AeroControl',demo:'assets/demos/aerocontrol.mp4',demoCaption:'Arm the simulated quadrotor, start a survey, inspect live telemetry and inject a GPS fault to see the safety hold.'},
  gpufleetlab:{kicker:'CASE STUDY 08 / GPU INFRASTRUCTURE',title:'GPUFleetLab',summary:'A GPU fleet management lab for inspecting capacity, workloads, scheduling and team quotas across a simulated cluster.',build:'The walkthrough shows a control plane connected to a local kind GPU cluster with virtual GPU nodes, allocation telemetry, workload queues, team quotas and a Grafana link. The recording establishes the product surface; repository details are still needed to document implementation accurately.',points:['Fleet overview surfaces allocated GPU capacity, running and queued jobs, and average queue wait.','Capacity history and team quotas make sharing and scheduling visible.','Cluster inventory shows per-node health and GPU allocation status.','The interface labels the environment as virtual GPU nodes with no physical hardware.'],stack:['Kubernetes','kind','GPU scheduling','Grafana'],url:'https://github.com/meghakn03/GPUFleetLab',demo:'assets/demos/gpufleetlab.mp4',demoCaption:'GPUFleetLab control-plane walkthrough.'},
- qubitguard:{kicker:'CASE STUDY 09 / QUANTUM ERROR CORRECTION',title:'QubitGuard',summary:'An interactive lab for exploring repetition codes, estimating logical error rates and comparing decoding strategies under configurable physical noise.',build:'The experiment workspace configures a repetition-code distance sweep by selecting code distances, physical error probabilities, measurement rounds, shots per point and a random seed. It compares MWPM with majority vote and no correction, then presents logical failure rates in an observatory chart. The recording shows a completed 90,000-shot run, experiment history, and a QEC field-notes area.',points:['Run a distance sweep across selected code distances and physical error probabilities.','Compare MWPM, majority vote and an uncorrected baseline under the same experiment settings.','Inspect logical error-rate curves, decoder outcomes, sampling volume and runtime.','Reproduce an experiment using its stored random seed and configuration.','Use experiment history and field notes to review and contextualize results.'],stack:['Quantum error correction','Repetition codes','MWPM','Majority vote','Monte Carlo sampling','Experiment visualization'],url:'https://github.com/meghakn03/QubitGuard',demo:'assets/demos/qubitguard.mp4',demoCaption:'Configure a repetition-code experiment, compare decoders and inspect logical error rates.'}
+ qubitguard:{kicker:'CASE STUDY 09 / QUANTUM ERROR CORRECTION',title:'QubitGuard',summary:'An interactive lab for comparing quantum error-correction strategies and evaluating calibration policies under simulated qubit drift.',build:'The experiment workspace configures a repetition-code distance sweep by selecting code distances, physical error probabilities, measurement rounds, shots per point and a random seed. It compares MWPM with majority vote and no correction, then presents logical failure rates in an observatory chart. The recording shows a completed 90,000-shot run, experiment history, and a QEC field-notes area.',points:['Run a distance sweep across selected code distances and physical error probabilities.','Compare MWPM, majority vote and an uncorrected baseline under the same experiment settings.','Inspect logical error-rate curves, decoder outcomes, sampling volume and runtime.','Reproduce an experiment using its stored random seed and configuration.','Use experiment history and field notes to review results. Compare calibration policies on shared simulated drift paths and track measurement cost alongside gate infidelity.'],stack:['Quantum error correction','Repetition codes','MWPM','Majority vote','Monte Carlo sampling','Experiment visualization','QuTiP','Qiskit'],url:'https://github.com/meghakn03/QubitGuard',demo:'assets/demos/qubitguard.mp4',demoCaption:'Configure a repetition-code experiment, compare decoders and inspect logical error rates.'}
 };
 const skillGroups={
  ai:[
+  ["Gaussian processes", "MatterLoop AI · experiment planning"],
+  ["Bayesian optimisation", "MatterLoop AI · acquisition functions"],
+  ["Qiskit", "MatterLoop AI · quantum kernel simulation · QubitGuard · calibration validation"],
+  ["QuTiP", "QubitGuard · open-system dynamics"],
+  ["PyMC", "PlayerPulse · hierarchical Bayesian forecasts"],
+  ["XGBoost", "PlayerPulse · performance driver models"],
+  ["Statsmodels", "PlayerPulse · mixed-effects models"],
+  ["Evidently", "EdgeOps AI · data drift checks"],
+  ["llama.cpp", "EdgeOps AI · local model inference"],
+  ["Ollama", "EdgeOps AI · local inference comparison"],
   ["Mastra", "ClauseGate · tool orchestration"],
   ["Hybrid retrieval", "AssetOps · BM25 and vector search with reciprocal rank fusion"],
   ["DeepEval", "AssetOps · optional evaluation tooling"],
@@ -81,6 +142,12 @@ const skillGroups={
   ['MCP','HyperionWave'],['Agentic workflows','HyperionWave · résumé'],['LLM logic design','Résumé'],['NLP','Hedgwork'],['Pattern recognition','Résumé'],['Behavioral analytics','Résumé'],['RAG','Folio'],['Sentence Transformers','Folio'],['PyTorch','LoopLab'],['Evaluation','Folio · LoopLab'],['Tool-call analytics','HyperionWave'],['AI observability','HyperionWave'],['AWS Rekognition','Shink AI Tech'],['Quantum error correction','QubitGuard · repetition code experiments'],['MWPM decoder','QubitGuard · minimum-weight perfect matching'],['Majority-vote decoder','QubitGuard · baseline decoder'],['Monte Carlo simulation','QubitGuard · repeated-shot experiments']
  ],
  data:[
+  ["NumPy", "MatterLoop AI · PlayerPulse"],
+  ["PyArrow", "BioForgeLab · typed dataset exports"],
+  ["SciPy", "MatterLoop AI · PlayerPulse"],
+  ["Principal component analysis", "MatterLoop AI · PlayerPulse"],
+  ["K-means", "MatterLoop AI · PlayerPulse"],
+  ["Difference-in-differences", "PlayerPulse · programme evaluation"],
   ["RDFLib", "AssetOps · maintenance knowledge graph"],
   ["FAISS", "AssetOps · vector search"],
   ["BM25", "AssetOps · keyword search"],
@@ -96,12 +163,33 @@ const skillGroups={
   ['Python','Hedgwork · Folio · LoopLab · FilingFlow · FrameSight · BioForgeLab · BenchTrace'],['SQL','Résumé · Folio · FilingFlow'],['Apache Airflow','FilingFlow'],['Data Lake','FilingFlow · Bronze JSON, Silver Parquet and Gold summaries'],['ETL pipelines','FilingFlow · ingestion, transformation and PostgreSQL loads'],['Workflow orchestration','FilingFlow · DAG scheduling, retries and backfills'],['Data quality','FilingFlow · validation, quarantine and deduplication'],['Parquet','FilingFlow'],['DuckDB','FilingFlow'],['PostgreSQL','FilingFlow · BioForgeLab'],['SQLite','Folio · LoopLab · BioForgeLab · BenchTrace'],['Apache Kafka','User-provided skills'],['Redis','User-provided skills'],['Azure SQL','Hedgwork'],['DynamoDB','Hedgwork · Shink AI Tech'],['MongoDB','Shink AI Tech'],['MySQL','Résumé'],['Document extraction','Folio'],['Embeddings','Folio'],['SEC EDGAR','Folio · FilingFlow'],['Data synchronization','Shink AI Tech'],['Retrieval metrics','Folio']
  ],
  platform:[
+  ["Nextflow", "BioForgeLab · reproducible data processing"],
+  ["Kubeflow", "EdgeOps AI · locally compiled pipeline"],
+  ["Vertex AI", "EdgeOps AI · locally compiled pipeline"],
+  ["Google Cloud Run", "EdgeOps AI · Terraform configuration"],
+  ["k6", "EdgeOps AI · local API load testing"],
+  ["Codemagic", "SpendKit · mobile build configuration"],
   ["Splunk HTTP Event Collector", "SentinelBridge · security event delivery"],
   ["Kueue", "GPUFleetLab · Kubernetes scheduling mode"],
   ["KWOK", "GPUFleetLab · Kubernetes node simulation"],
   ['Terraform','LedgerLens'],['Kubernetes','LedgerLens · GPUFleetLab'],['kind','GPUFleetLab · local virtual GPU cluster'],['GPU scheduling','GPUFleetLab'],['Kubernetes deployments','User-provided skills'],['Helm','User-provided skills'],['Kustomize','DeployPilot'],['Docker','LedgerLens · Shink AI Tech · DeployPilot · FilingFlow · AeroControl'],['Apache Airflow','FilingFlow'],['Workflow orchestration','FilingFlow'],['Rust','AeroControl'],['Tokio','AeroControl · async runtime'],['gRPC / gRPC-Web','AeroControl'],['Protocol Buffers','AeroControl'],['Nginx','AeroControl · gRPC-Web proxy'],['Linux','User-provided skills'],['AWS IAM / VPC','User-provided skills'],['Infrastructure as Code','User-provided skills'],['Cloud automation','User-provided skills'],['Prometheus / Grafana','User-provided skills · DeployPilot · GPUFleetLab'],['CI/CD','Shink AI Tech · résumé'],['GitHub Actions','LedgerLens · résumé'],['TeamCity','Résumé'],['Microservices','Hedgwork · Shink AI Tech'],['Serverless','Résumé'],['AWS Lambda','Résumé'],['Amazon S3','Résumé'],['Amazon ECS','Résumé'],['Azure AI Foundry','Résumé'],['System design','Résumé'],['Traefik','LedgerLens']
  ],
  software:[
+  ["Django", "LabFlow"],
+  ["Django REST Framework", "LabFlow"],
+  ["Celery", "LabFlow · background workflow execution"],
+  ["Material UI", "LabFlow"],
+  ["React Flow", "Agent Trace Dashboard"],
+  ["asyncpg", "Agent Trace Dashboard · asynchronous PostgreSQL access"],
+  ["OAuth 2.0 with PKCE", "Agent Trace Dashboard · gateway authentication"],
+  ["Spring Boot", "EdgeOps AI · telemetry API"],
+  ["CMake", "EdgeOps AI · C++ simulator"],
+  ["Chart.js", "EdgeOps AI · sensor charts"],
+  ["Riverpod", "SpendKit · state management"],
+  ["GoRouter", "SpendKit · route guards"],
+  ["Material 3", "SpendKit · reusable design system"],
+  ["SharedPreferences", "SpendKit · local persistence"],
+  ["Flutter golden tests", "SpendKit · visual regression"],
   ["C#", "StockFlow"],
   ["ASP.NET Core", "StockFlow · web application and API"],
   ["Blazor", "StockFlow · interactive workspace"],
@@ -280,6 +368,53 @@ document.querySelectorAll('.role-tab').forEach(button=>button.addEventListener('
   });
 }));
 const projectScreenshots = {
+  agenttrace: [
+    "Illustrative session timeline with synthetic events.",
+    "Chronological events show the original attempt and subsequent recovery.",
+    "Each trace event can include a trigger and alternatives recorded at the decision point.",
+    "Example of the event dependency from a timeout to a retry.",
+    "The replay state moves from a pending read to a completed result.",
+    "The replay cursor selects one recorded step at a time.",
+    "An example context diff shows a tool result added between two model calls.",
+    "Representative scenarios covered by the context diff tests.",
+    "When the narrative times out, the analyser still returns its deterministic checks.",
+  ],
+  edgeopsai: [
+    "The Angular dashboard shows the 100-machine fleet, open incidents, and the active model from the verified local run.",
+    "The selected machine’s vibration history and threshold explanation appear alongside the incident list.",
+    "Grafana renders four panels from Prometheus samples captured during the native run.",
+  ],
+  labflow: [
+    "The overview shows three saved workflows and the outcomes of the two demo runs.",
+    "The editor shows the ordered dispense, mix, and measurement steps before launch.",
+    "The run monitor records all three completed steps and the synthetic absorbance result.",
+    "The monitor shows the initial fault and the retry scheduled after a two-second delay.",
+    "The failure view records the third attempt and the audit event for the exhausted retry budget.",
+    "Run history retains both demo outcomes and their workflow revisions.",
+  ],
+  matterloopai: [
+    "The lab overview brings the research mission, approval checkpoint, live or recorded signal and model comparisons into one workspace.",
+    "The approved run streams signal samples while the dashboard shows the selected conditions and queue state.",
+    "A recorded signal can be replayed from the experiment view after the acquisition ends.",
+    "The demo audit records the multi-factor mission, its approved conditions and the locally simulated Qiskit batch.",
+    "The mission specifies the target area and approved run budget.",
+    "The measurement table records conditions and measured outcomes.",
+    "The demo camera view plots a fixture trace with calibrated area values. It demonstrates the import and scoring workflow using illustrative data.",
+    "The shadow comparison includes exact and finite-shot simulation, a circuit without entangling gates and imported Qiskit results.",
+    "The forecast table scores predictions against the recorded run. The screenshot uses fixture camera traces and a local Qiskit simulator report.",
+    "The dashboard reports separate synthetic benchmarks for the virtual formulation objective and the physical multi-factor design.",
+    "The material behaviour map links simulated signal fingerprints to individual experiments for inspection and replay.",
+  ],
+  playerpulse: [
+    "Player 001’s observed scores, peer average and next-season prediction interval from the project snapshot.",
+    "K-means groups players by performance, development rate, training hours and availability. The plot shows the first two principal components.",
+    "The 2026 holdout compares forecast error with the last-score baseline and observed coverage with the nominal interval.",
+  ],
+  spendkit: [
+    "The dashboard shows available credit and spending by category. Activity shows sample transactions filtered by merchant.",
+    "The verification dialog precedes the card change. The frozen status appears after the update is saved locally.",
+    "Settings stores accessibility preferences. The gallery previews shared components in the active theme.",
+  ],
   aerocontrol: [
     "The ground station is receiving live simulated telemetry while the vehicle is disarmed.",
     "During the mission the dashboard shows current flight values, route progress, and recent altitude and speed history.",
@@ -310,14 +445,17 @@ const projectScreenshots = {
     "Selecting Missing readings jumps the replay cursor to the first fault and shows the trace up to that point.",
   ],
   bioforgelab: [
-    "The workspace shows sequence collections, datasets, and experiments in the synthetic sandbox.",
+    "The data workbench shows a public-source dataset and its rerun with matching content fingerprints.",
+    "Three public inputs were verified: UniProt P69905 FASTA and RCSB 1CRN in PDB and mmCIF formats.",
+    "The local public-data example produced two completed runs; its rerun reused three Python checkpoints.",
+    "The feature preview retains source hashes and marks missing solubility labels explicitly. The lineage view follows raw files through the recorded processing implementation to the versioned dataset.",
     "The dataset card records the size, grouping, and synthetic provenance.",
     "The training form records model family, seed, tree count, and hold-out fraction.",
     "The scatter plot shows prediction errors, and the bar chart ranks feature importance.",
     "The comparison shows evaluation metrics and confirms a matched test set.",
     "Candidate results distinguish tree disagreement from a calibrated prediction interval.",
     "The DNA example shows the uploaded collection and nucleotide composition.",
-    "The evidence summary references the selected experiment and its dataset limits.",
+    "The existing deterministic evidence summary references the selected ML experiment and its dataset limits.",
   ],
   clausegate: [
     "Renewal workspace with the Northstar review question, contract and prompt controls, and quick-start examples.",
@@ -393,12 +531,13 @@ const projectScreenshots = {
     "History retains each configuration, validation score, and decision.",
   ],
   qubitguard: [
-    "The completed repetition-code sweep shows logical failure rates on a logarithmic scale.",
+    "The original error-correction workspace shows a completed repetition-code sweep on a logarithmic scale.",
     "The configuration records code, distance, noise, rounds, shots, decoders, and seed.",
     "The results table lists rates, intervals, and decoding times for the benchmark cells.",
     "The syndrome explorer displays the detector-event grid for one sampled shot.",
-    "Reproducibility details are available alongside the benchmark.",
-    "The completed experiment was still visible in history after a reload.",
+    "The Gaussian-process policy tracks measured frequency estimates and applies a correction after a simulated jump. The dashed line is hidden evaluator truth; shading shows approximate estimate uncertainty.",
+    "The QEC workspace retains its original reproducibility details alongside the decoder benchmark.",
+    "Saved QEC experiments remain available in their own history; calibration runs use a separate SQLite table.",
   ],
   sentinelbridge: [
     "The dashboard after a successful demo run shows delivery totals, retry attempts, the saved checkpoint, and the severity distribution.",
@@ -477,7 +616,10 @@ document.querySelectorAll('.project-open').forEach(button=>button.addEventListen
   const demoVideo=document.querySelector('#modal-demo-video');
   demoSection.hidden=!project.demo;
   if(project.demo){demoVideo.src=project.demo;document.querySelector('#modal-demo-caption').textContent=project.demoCaption;demoVideo.load();}
-  const link=document.querySelector('.modal-repo');link.href=project.url;
+  const link = document.querySelector('.modal-repo');
+  link.hidden = !project.url;
+  if (project.url) link.href = project.url;
+  else link.removeAttribute('href');
   if(typeof dialog.showModal==='function')dialog.showModal();
   else dialog.setAttribute('open','');
 }));
