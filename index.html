@@ -90,12 +90,12 @@
           <button class="role-tab" role="tab" aria-selected="false" data-role="platform"><span class="role-index">03</span><span>Platform engineer</span><span class="tab-arrow">↗</span></button>
           <button class="role-tab" role="tab" aria-selected="false" data-role="software"><span class="role-index">04</span><span>Software engineer</span><span class="tab-arrow">↗</span></button>
         </div>
-        <div class="role-detail" aria-live="polite"><div class="role-detail-mark">✳</div><div><span class="mono detail-label">PROJECTS + EXPERIENCE / AI ENGINEER</span><h3 id="role-heading">Make intelligent systems observable.</h3><p id="role-description">TraceScope replays agent runs and flags loops, tool failures and latency; LoopLab tests one proposed model change at a time behind a promotion gate. At HyperionWave, I designed MCP decision logic and built a dashboard to surface tool-call patterns and anomalies.</p></div><div class="detail-tags" id="role-tags"><span>TraceScope</span><span>LoopLab</span><span>MCP</span><span>Agent observability</span></div></div>
+        <div class="role-detail" aria-live="polite"><div class="role-detail-mark">✳</div><div><span class="mono detail-label">PROJECTS + EXPERIENCE / AI ENGINEER</span><h3 id="role-heading">Make intelligent systems observable.</h3><p id="role-description">TraceScope replays agent runs and flags loops, tool failures and latency; LoopLab tests one proposed model change at a time behind a promotion gate. ClauseGate verifies contract citations and asks for approval before creating a reminder. At HyperionWave, I designed MCP decision logic and built a dashboard to surface tool-call patterns and anomalies.</p></div><div class="detail-tags" id="role-tags"><span>TraceScope</span><span>LoopLab</span><span>MCP</span><span>Agent observability</span></div></div>
       </section>
 
       <section class="work-section" id="work">
         <div class="section-kicker"><span>02 · SELECTED WORK</span><span class="section-kicker-line"></span><span class="mono">BUILT TO BE PULLED APART</span></div>
-        <div class="work-heading"><h2>Proof of <span>practice.</span></h2><p id="project-summary" aria-live="polite">12 hands-on projects across AI, data, platform and software engineering.</p></div>
+        <div class="work-heading"><h2>Proof of <span>practice.</span></h2><p id="project-summary" aria-live="polite">16 hands-on projects across AI, data, platform and software engineering.</p></div>
         <div class="project-filters" role="group" aria-label="Filter projects by role">
           <button class="project-filter active" type="button" data-project-role="all" aria-pressed="true">All</button>
           <button class="project-filter" type="button" data-project-role="ai" aria-pressed="false">AI Engineer</button>
@@ -181,6 +181,46 @@
               </div>
             </button>
           </article>
+          <article class="project-card" data-roles="ai,data,software">
+            <button class="project-open" data-project="assetops" aria-label="Open AssetOps case study">
+              <div class="project-info">
+                <div class="project-topline"><span class="mono">13 / AI · DATA · SOFTWARE</span><span class="project-plus">+</span></div>
+                <h3>AssetOps</h3>
+                <p>A maintenance workspace that maps equipment dependencies, finds cited guidance in manuals, and records approved work-order changes.</p>
+                <div class="stack-list"><span>Python</span><span>FastAPI</span><span>RDFLib</span><span>FAISS</span><span>BM25</span></div>
+              </div>
+            </button>
+          </article>
+          <article class="project-card" data-roles="ai,software">
+            <button class="project-open" data-project="clausegate" aria-label="Open ClauseGate case study">
+              <div class="project-info">
+                <div class="project-topline"><span class="mono">14 / AI · SOFTWARE</span><span class="project-plus">+</span></div>
+                <h3>ClauseGate</h3>
+                <p>A contract renewal workspace that cites the governing clause, calculates the notice deadline, and creates a mock reminder after reviewer approval.</p>
+                <div class="stack-list"><span>TypeScript</span><span>React</span><span>Vite</span><span>Node.js</span><span>Express.js</span></div>
+              </div>
+            </button>
+          </article>
+          <article class="project-card" data-roles="data,platform,software">
+            <button class="project-open" data-project="sentinelbridge" aria-label="Open SentinelBridge case study">
+              <div class="project-info">
+                <div class="project-topline"><span class="mono">15 / DATA · PLATFORM · SOFTWARE</span><span class="project-plus">+</span></div>
+                <h3>SentinelBridge</h3>
+                <p>A monitored connector that normalizes paginated security events and sends them to Splunk, with checkpoints for recovery and a dashboard for run history.</p>
+                <div class="stack-list"><span>Python</span><span>FastAPI</span><span>HTTPX</span><span>Pydantic</span><span>Splunk HEC</span></div>
+              </div>
+            </button>
+          </article>
+          <article class="project-card" data-roles="data,software">
+            <button class="project-open" data-project="stockflow" aria-label="Open StockFlow case study">
+              <div class="project-info">
+                <div class="project-topline"><span class="mono">16 / DATA · SOFTWARE</span><span class="project-plus">+</span></div>
+                <h3>StockFlow</h3>
+                <p>An inventory and order workspace that receives stock, reserves available units at confirmation, and reports shipped revenue.</p>
+                <div class="stack-list"><span>C#</span><span>ASP.NET Core</span><span>Blazor</span><span>Entity Framework Core</span><span>SQL Server</span></div>
+              </div>
+            </button>
+          </article>
         </div>
         <div class="work-bottom"><span class="mono">MORE BUILDS ARE ON THE WAY</span><a href="https://github.com/meghakn03" target="_blank" rel="noreferrer">Browse GitHub <span>↗</span></a></div>
       </section>
@@ -224,7 +264,20 @@
     <footer class="site-footer"><span>MADE WITH CURIOSITY <i>✳</i> AND A LOT OF COFFEE</span><a href="#home">BACK TO TOP ↑</a></footer>
   </div>
 
-  <dialog class="case-modal" id="case-modal" aria-labelledby="modal-title"><button class="modal-close" aria-label="Close case study">×</button><div class="modal-content"><div class="modal-kicker mono" id="modal-kicker"></div><h2 id="modal-title"></h2><p class="modal-summary" id="modal-summary"></p><div class="modal-columns"><div><span class="mono modal-label">THE BUILD</span><p id="modal-build"></p></div><div><span class="mono modal-label">WHAT IT SHOWS</span><ul id="modal-points"></ul></div></div><section class="modal-demo" id="modal-demo" hidden><span class="mono modal-label">WALKTHROUGH</span><video id="modal-demo-video" controls playsinline preload="metadata"></video><p id="modal-demo-caption"></p></section><div class="modal-bottom"><div class="stack-list" id="modal-stack"></div><a class="button button-dark modal-repo" target="_blank" rel="noreferrer">View source on GitHub <span>↗</span></a></div></div></dialog>
+  <dialog class="case-modal" id="case-modal" aria-labelledby="modal-title"><button class="modal-close" aria-label="Close case study">×</button><div class="modal-content"><div class="modal-kicker mono" id="modal-kicker"></div><h2 id="modal-title"></h2><p class="modal-summary" id="modal-summary"></p><div class="modal-columns"><div><span class="mono modal-label">THE BUILD</span><p id="modal-build"></p></div><div><span class="mono modal-label">WHAT IT SHOWS</span><ul id="modal-points"></ul></div></div><section class="modal-demo screenshot-gallery" id="modal-screenshots" aria-labelledby="screenshot-heading" hidden>
+      <h3 class="mono modal-label" id="screenshot-heading">SCREENSHOTS</h3>
+      <figure>
+        <a id="screenshot-link" target="_blank" rel="noopener" aria-label="Open full-size screenshot in a new tab">
+          <img id="screenshot-image" alt="" aria-describedby="screenshot-caption">
+        </a>
+        <figcaption id="screenshot-caption" aria-live="polite"></figcaption>
+      </figure>
+      <div class="screenshot-controls">
+        <button type="button" id="screenshot-previous">Previous</button>
+        <span class="mono" id="screenshot-status" aria-live="polite"></span>
+        <button type="button" id="screenshot-next">Next</button>
+      </div>
+    </section><section class="modal-demo" id="modal-demo" hidden><span class="mono modal-label">WALKTHROUGH</span><video id="modal-demo-video" controls playsinline preload="metadata"></video><p id="modal-demo-caption"></p></section><div class="modal-bottom"><div class="stack-list" id="modal-stack"></div><a class="button button-dark modal-repo" target="_blank" rel="noreferrer">View source on GitHub <span>↗</span></a></div></div></dialog>
   <dialog class="resume-preview" id="resume-preview" aria-labelledby="resume-preview-title">
     <header class="resume-preview-header">
       <div><span class="mono resume-preview-kicker">RÉSUMÉ</span><h2 id="resume-preview-title">Megha Neelamana</h2></div>

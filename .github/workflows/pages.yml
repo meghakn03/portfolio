@@ -31,6 +31,7 @@ jobs:
           cp index.html styles.css script.js _site/
           cp assets/megha-portrait.jpeg assets/MeghaNeelamana_resume.pdf _site/assets/
           cp assets/demos/*.mp4 _site/assets/demos/
+          cp -R assets/screenshots _site/assets/
       - name: Upload site files
         uses: actions/upload-pages-artifact@v4
         with:

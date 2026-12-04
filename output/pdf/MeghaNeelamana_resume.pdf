@@ -17,17 +17,17 @@ endobj
 3 0 obj
 <<
 /Type /Page
-/Annots [ 4 0 R 5 0 R 41 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R ]
-/Contents [ 39 0 R 21 0 R ]
+/Annots [ 4 0 R 5 0 R 42 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R ]
+/Contents [ 40 0 R 22 0 R ]
 /MediaBox [ 0 0 612 792 ]
 /Parent 2 0 R
 /Resources <<
 /Font <<
-/F2+0 22 0 R
-/F3+0 26 0 R
+/F2+0 23 0 R
+/F3+0 27 0 R
 >>
 /XObject <<
-/fzFrm0 30 0 R
+/fzFrm0 31 0 R
 >>
 >>
 /Rotate 0
@@ -65,7 +65,19 @@ endobj
 <<
 /Type /Annot
 /Subtype /Link
-/Rect [ 43.44 501.73934 180.860339 508.13934 ]
+/Rect [ 43.44 511.613355 173.282219 518.013355 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/URI (https\072\057\057github\056com\057meghakn03\057BenchTrace)
+>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 43.44 487.046313 180.860339 493.446313 ]
 /Border [ 0 0 0 ]
 /A <<
 /S /URI
@@ -73,13 +85,13 @@ endobj
 >>
 >>
 endobj
-7 0 obj
+8 0 obj
 <<
 /A <<
 /S /URI
 /URI (https\072\057\057github\056com\057meghakn03\057EnterpriseKnowledgeGraphAgent\056git)
 >>
-/Rect [ 43.44 476.068084 247.1082 482.468084 ]
+/Rect [ 43.44 462.479273 247.1082 468.879273 ]
 /BS <<
 /W 0
 >>
@@ -87,13 +99,13 @@ endobj
 /NM (fitz\055L0)
 >>
 endobj
-8 0 obj
+9 0 obj
 <<
 /A <<
 /S /URI
 /URI (https\072\057\057github\056com\057meghakn03\057StockFlow\056git)
 >>
-/Rect [ 43.44 450.396827 177.0596 456.796827 ]
+/Rect [ 43.44 437.912232 177.0596 444.312232 ]
 /BS <<
 /W 0
 >>
@@ -101,13 +113,13 @@ endobj
 /NM (fitz\055L1)
 >>
 endobj
-9 0 obj
+10 0 obj
 <<
 /A <<
 /S /URI
 /URI (https\072\057\057github\056com\057meghakn03\057DeployPilot\056git)
 >>
-/Rect [ 43.44 424.725571 180.0956 431.125571 ]
+/Rect [ 43.44 413.345193 180.0956 419.745193 ]
 /BS <<
 /W 0
 >>
@@ -115,13 +127,13 @@ endobj
 /NM (fitz\055L2)
 >>
 endobj
-10 0 obj
+11 0 obj
 <<
 /A <<
 /S /URI
 /URI (https\072\057\057github\056com\057meghakn03\057Folio\056git)
 >>
-/Rect [ 43.44 399.054314 160.4104 405.454314 ]
+/Rect [ 43.44 388.778152 160.4104 395.178152 ]
 /BS <<
 /W 0
 >>
@@ -129,13 +141,13 @@ endobj
 /NM (fitz\055L3)
 >>
 endobj
-11 0 obj
+12 0 obj
 <<
 /A <<
 /S /URI
 /URI (https\072\057\057github\056com\057meghakn03\057LedgerLens\056git)
 >>
-/Rect [ 43.44 373.383058 181.6218 379.783058 ]
+/Rect [ 43.44 364.211112 181.6218 370.611112 ]
 /BS <<
 /W 0
 >>
@@ -143,13 +155,13 @@ endobj
 /NM (fitz\055L4)
 >>
 endobj
-12 0 obj
+13 0 obj
 <<
 /A <<
 /S /URI
 /URI (https\072\057\057github\056com\057meghakn03\057LoopLap\056git)
 >>
-/Rect [ 43.44 347.711801 172.1616 354.111801 ]
+/Rect [ 43.44 339.644071 172.1616 346.044071 ]
 /BS <<
 /W 0
 >>
@@ -157,13 +169,13 @@ endobj
 /NM (fitz\055L5)
 >>
 endobj
-13 0 obj
+14 0 obj
 <<
 /A <<
 /S /URI
 /URI (https\072\057\057github\056com\057meghakn03\057TraceScope\056git)
 >>
-/Rect [ 43.44 322.040544 182.3667 328.440544 ]
+/Rect [ 43.44 315.077031 182.3667 321.477031 ]
 /BS <<
 /W 0
 >>
@@ -171,13 +183,13 @@ endobj
 /NM (fitz\055L6)
 >>
 endobj
-14 0 obj
+15 0 obj
 <<
 /A <<
 /S /URI
 /URI (https\072\057\057github\056com\057meghakn03\057FillingFlow\056git)
 >>
-/Rect [ 43.44 296.369289 177.8145 302.769289 ]
+/Rect [ 43.44 290.509992 177.8145 296.909992 ]
 /BS <<
 /W 0
 >>
@@ -185,13 +197,13 @@ endobj
 /NM (fitz\055L7)
 >>
 endobj
-15 0 obj
+16 0 obj
 <<
 /A <<
 /S /URI
 /URI (https\072\057\057github\056com\057meghakn03\057AeroControl\056git)
 >>
-/Rect [ 43.44 270.698032 181.9876 277.098032 ]
+/Rect [ 43.44 265.942951 181.9876 272.342951 ]
 /BS <<
 /W 0
 >>
@@ -199,13 +211,13 @@ endobj
 /NM (fitz\055L8)
 >>
 endobj
-16 0 obj
+17 0 obj
 <<
 /A <<
 /S /URI
 /URI (https\072\057\057github\056com\057meghakn03\057GPUFleetLab\056git)
 >>
-/Rect [ 43.44 245.026776 186.9089 251.426776 ]
+/Rect [ 43.44 241.375911 186.9089 247.775911 ]
 /BS <<
 /W 0
 >>
@@ -213,13 +225,13 @@ endobj
 /NM (fitz\055L9)
 >>
 endobj
-17 0 obj
+18 0 obj
 <<
 /A <<
 /S /URI
 /URI (https\072\057\057github\056com\057meghakn03\057QubitGuard\056git)
 >>
-/Rect [ 43.44 219.355519 180.8537 225.755519 ]
+/Rect [ 43.44 216.80887 180.8537 223.20887 ]
 /BS <<
 /W 0
 >>
@@ -227,13 +239,13 @@ endobj
 /NM (fitz\055L10)
 >>
 endobj
-18 0 obj
+19 0 obj
 <<
 /A <<
 /S /URI
 /URI (https\072\057\057github\056com\057meghakn03\057FrameSight\056git)
 >>
-/Rect [ 43.44 193.684263 180.847 200.084263 ]
+/Rect [ 43.44 192.24183 180.847 198.64183 ]
 /BS <<
 /W 0
 >>
@@ -241,13 +253,13 @@ endobj
 /NM (fitz\055L11)
 >>
 endobj
-19 0 obj
+20 0 obj
 <<
 /A <<
 /S /URI
 /URI (https\072\057\057github\056com\057meghakn03\057BioForgeLab\056git)
 >>
-/Rect [ 43.44 168.013006 184.6444 174.413006 ]
+/Rect [ 43.44 167.67479 184.6444 174.07479 ]
 /BS <<
 /W 0
 >>
@@ -255,15 +267,15 @@ endobj
 /NM (fitz\055L12)
 >>
 endobj
-20 0 obj
+21 0 obj
 <<
 /Length 5654
 >>
 stream
-q .066667 .094118 .152941 rg BT/F2+0 18 Tf 1 0 0 .92 227.4697 759.96800 Tm (Megha Neelamana)Tj ET .2 .254902 .333333 rg BT/F3+0 8 Tf 1 0 0 .92 196.5313 749.59040 Tm (meghakn230@gmail.com | 07553990493 | LinkedIn | Portfolio)Tj ET .098039 .223529 .333333 rg BT/F2+0 10 Tf 1 0 0 .92 43.44 732.29440 Tm (PROFESSIONAL SUMMARY)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 722.73056 Tm (AI and software engineer with an MSc in Data Science and Artificial Intelligence and experience building full-stack AI products, agentic workflows, and)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 43.44 715.96998 Tm (scalable backend systems. Skilled in Python, TypeScript, cloud infrastructure, machine learning, and observability, with a track record of shipping production)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 43.44 709.20931 Tm (features as a sole developer and early team member.)Tj ET .098039 .223529 .333333 rg BT/F2+0 10 Tf 1 0 0 .92 43.44 697.17206 Tm (EXPERIENCE)Tj ET 0 0 0 rg BT/F2+0 8.1 Tf 1 0 0 .92 43.44 687.19598 Tm (HyperionWave)Tj ET BT/F3+0 8.1 Tf 1 0 0 .92 101.9554 687.19598 Tm (Sep 2025 - Present)Tj ET .2 .2 .2 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 680.51787 Tm (AI Engineer)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 46.44 673.92213 Tm <012044657369676e20616e6420696d706c656d656e7420616476616e636564206c6f67696320616e6420616c676f726974686d73207573696e67204d6f64656c20436f6e746578742050726f746f636f6c20284d43502920746f20656e68616e636520746865206465636973696f6e2d6d616b696e6720616363757261637920616e64206175746f6e6f6d6f7573>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 667.16146 Tm (behavior of AI agents.)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 660.07102 Tm <0120417263686974656374656420616e6420646576656c6f706564206120637573746f6d204149204f62736572766162696c6974792044617368626f617264207468617420616e616c797a657320616e64206964656e746966696573207061747465726e7320696e204d435020746f6f6c2063616c6c732c20656e61626c696e672070726f61637469766520646574656374696f6e206f66>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 653.31044 Tm (logic loops and anomalous agent behaviors.)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 646.22000 Tm <0120436f6c6c61626f72617465206f6e2074686520656e642d746f2d656e642074657374696e6720616e64206f7074696d697a6174696f6e206f662041492070726f647563742066656174757265732c207574696c697a696e67207061747465726e2d626173656420696e73696768747320746f2064657369676e20736f6c7574696f6e7320746861742070726576656e742073797374656d>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 639.45933 Tm (failures.)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 632.36889 Tm <0120526566696e6520414920726561736f6e696e67206672616d65776f726b7320746f20656e7375726520686967682d706572666f726d616e636520657865637574696f6e206f6620636f6d706c657820746f6f6c2d63616c6c696e67207461736b732077697468696e207468652070726f647563742065636f73797374656d2e>Tj ET BT/F2+0 8.1 Tf 1 0 0 .92 43.44 624.04184 Tm (Hedgwork)Tj ET BT/F3+0 8.1 Tf 1 0 0 .92 84.84571 624.04184 Tm (Jan 2025 - Aug 2025)Tj ET .2 .2 .2 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 617.36364 Tm (Software Engineer, AI Engineer)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 46.44 610.76790 Tm <01205370656172686561646564207468652064657369676e20616e6420696e746567726174696f6e206f662066756c6c2d737461636b20414920736f6c7574696f6e7320666f722061207370656369616c697a656420485220706c6174666f726d2c20696e636c7564696e672041492d706f776572656420617373697374616e747320616e64204e4c502d64726976656e2063686174626f74732e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 603.67746 Tm <0120446576656c6f70656420616e64206d61696e7461696e6564205245535466756c204150497320616e64206261636b656e64206d6963726f7365727669636573207573696e6720507974686f6e2c204e6f64652e6a732c20616e6420417a75726520436c6f75642e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 596.58702 Tm <01204d616e6167656420616e64206f7074696d697a6564206c617267652d7363616c652064617461626173652061726368697465637475726573207573696e6720417a7572652053514c20616e642044796e616d6f44422c20656e737572696e67206869676820617661696c6162696c69747920616e6420717565727920706572666f726d616e63652e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 589.49658 Tm <0120427269646765642074686520676170206265747765656e2066726f6e74656e6420616e64206261636b656e64207465616d7320746f2064656c69766572207365616d6c6573732c207363616c61626c6520736f66747761726520657870657269656e63657320666f7220656e746572707269736520636c69656e74732e>Tj ET BT/F2+0 8.1 Tf 1 0 0 .92 43.44 581.16953 Tm (Shink AI Tech)Tj ET BT/F3+0 8.1 Tf 1 0 0 .92 99.2501 581.16953 Tm (Dec 2023 - Jul 2024)Tj ET .2 .2 .2 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 574.49132 Tm (Software Engineer)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 46.44 567.89558 Tm <0120456e67696e656572656420637269746963616c206261636b656e6420616e642066726f6e74656e642073797374656d7320666f722061205361615320706c6174666f726d20616e64206d6f62696c6520646174696e67206170706c69636174696f6e2e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 560.80514 Tm <0120496e7465677261746564204157532052656b6f676e6974696f6e20746f20646576656c6f70206120726f62757374207573657220766572696669636174696f6e20616e642062696f6d6574726963206964656e7469747920746f6f6c2e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 553.71470 Tm <0120496d706c656d656e746564206175746f6d617465642043492f434420706970656c696e657320616e6420636f6e7461696e6572697a6564206d6963726f73657276696365732076696120446f636b65722c207369676e69666963616e746c7920696d70726f76696e67206465706c6f796d656e74206672657175656e637920616e642073797374656d2073746162696c6974792e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 546.62426 Tm <01204f726368657374726174656420646174612073796e6368726f6e697a6174696f6e206163726f7373204d6f6e676f444220616e642044796e616d6f444220696e7374616e6365732c206d61696e7461696e696e672031303025206461746120696e74656772697479206163726f73732064697374726962757465642073657276696365732e>Tj ET Q
+q .066667 .094118 .152941 rg BT/F2+0 18 Tf 1 0 0 .92 227.4697 759.96800 Tm (Megha Neelamana)Tj ET .2 .254902 .333333 rg BT/F3+0 8 Tf 1 0 0 .92 196.5313 749.59040 Tm (meghakn230@gmail.com | 07553990493 | LinkedIn | Portfolio)Tj ET .098039 .223529 .333333 rg BT/F2+0 10 Tf 1 0 0 .92 43.44 732.29440 Tm (PROFESSIONAL SUMMARY)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 723.07728 Tm (AI and software engineer with an MSc in Data Science and Artificial Intelligence and experience building full-stack AI products, agentic workflows, and)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 43.44 716.56180 Tm (scalable backend systems. Skilled in Python, TypeScript, cloud infrastructure, machine learning, and observability, with a track record of shipping production)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 43.44 710.04623 Tm (features as a sole developer and early team member.)Tj ET .098039 .223529 .333333 rg BT/F2+0 10 Tf 1 0 0 .92 43.44 698.44537 Tm (EXPERIENCE)Tj ET 0 0 0 rg BT/F2+0 8.1 Tf 1 0 0 .92 43.44 688.83096 Tm (HyperionWave)Tj ET BT/F3+0 8.1 Tf 1 0 0 .92 101.9554 688.83096 Tm (Sep 2025 - Present)Tj ET .2 .2 .2 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 682.39495 Tm (AI Engineer)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 46.44 676.03833 Tm <012044657369676e20616e6420696d706c656d656e7420616476616e636564206c6f67696320616e6420616c676f726974686d73207573696e67204d6f64656c20436f6e746578742050726f746f636f6c20284d43502920746f20656e68616e636520746865206465636973696f6e2d6d616b696e6720616363757261637920616e64206175746f6e6f6d6f7573>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 669.52276 Tm (behavior of AI agents.)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 662.68937 Tm <0120417263686974656374656420616e6420646576656c6f706564206120637573746f6d204149204f62736572766162696c6974792044617368626f617264207468617420616e616c797a657320616e64206964656e746966696573207061747465726e7320696e204d435020746f6f6c2063616c6c732c20656e61626c696e672070726f61637469766520646574656374696f6e206f66>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 656.17388 Tm (logic loops and anomalous agent behaviors.)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 649.34050 Tm <0120436f6c6c61626f72617465206f6e2074686520656e642d746f2d656e642074657374696e6720616e64206f7074696d697a6174696f6e206f662041492070726f647563742066656174757265732c207574696c697a696e67207061747465726e2d626173656420696e73696768747320746f2064657369676e20736f6c7574696f6e7320746861742070726576656e742073797374656d>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 642.82493 Tm (failures.)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 635.99154 Tm <0120526566696e6520414920726561736f6e696e67206672616d65776f726b7320746f20656e7375726520686967682d706572666f726d616e636520657865637574696f6e206f6620636f6d706c657820746f6f6c2d63616c6c696e67207461736b732077697468696e207468652070726f647563742065636f73797374656d2e>Tj ET BT/F2+0 8.1 Tf 1 0 0 .92 43.44 627.96637 Tm (Hedgwork)Tj ET BT/F3+0 8.1 Tf 1 0 0 .92 84.84571 627.96637 Tm (Jan 2025 - Aug 2025)Tj ET .2 .2 .2 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 621.53028 Tm (Software Engineer, AI Engineer)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 46.44 615.17366 Tm <01205370656172686561646564207468652064657369676e20616e6420696e746567726174696f6e206f662066756c6c2d737461636b20414920736f6c7574696f6e7320666f722061207370656369616c697a656420485220706c6174666f726d2c20696e636c7564696e672041492d706f776572656420617373697374616e747320616e64204e4c502d64726976656e2063686174626f74732e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 608.34027 Tm <0120446576656c6f70656420616e64206d61696e7461696e6564205245535466756c204150497320616e64206261636b656e64206d6963726f7365727669636573207573696e6720507974686f6e2c204e6f64652e6a732c20616e6420417a75726520436c6f75642e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 601.50689 Tm <01204d616e6167656420616e64206f7074696d697a6564206c617267652d7363616c652064617461626173652061726368697465637475726573207573696e6720417a7572652053514c20616e642044796e616d6f44422c20656e737572696e67206869676820617661696c6162696c69747920616e6420717565727920706572666f726d616e63652e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 594.67350 Tm <0120427269646765642074686520676170206265747765656e2066726f6e74656e6420616e64206261636b656e64207465616d7320746f2064656c69766572207365616d6c6573732c207363616c61626c6520736f66747761726520657870657269656e63657320666f7220656e746572707269736520636c69656e74732e>Tj ET BT/F2+0 8.1 Tf 1 0 0 .92 43.44 586.64833 Tm (Shink AI Tech)Tj ET BT/F3+0 8.1 Tf 1 0 0 .92 99.2501 586.64833 Tm (Dec 2023 - Jul 2024)Tj ET .2 .2 .2 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 580.21223 Tm (Software Engineer)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 46.44 573.85561 Tm <0120456e67696e656572656420637269746963616c206261636b656e6420616e642066726f6e74656e642073797374656d7320666f722061205361615320706c6174666f726d20616e64206d6f62696c6520646174696e67206170706c69636174696f6e2e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 567.02222 Tm <0120496e7465677261746564204157532052656b6f676e6974696f6e20746f20646576656c6f70206120726f62757374207573657220766572696669636174696f6e20616e642062696f6d6574726963206964656e7469747920746f6f6c2e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 560.18884 Tm <0120496d706c656d656e746564206175746f6d617465642043492f434420706970656c696e657320616e6420636f6e7461696e6572697a6564206d6963726f73657276696365732076696120446f636b65722c207369676e69666963616e746c7920696d70726f76696e67206465706c6f796d656e74206672657175656e637920616e642073797374656d2073746162696c6974792e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 553.35545 Tm <01204f726368657374726174656420646174612073796e6368726f6e697a6174696f6e206163726f7373204d6f6e676f444220616e642044796e616d6f444220696e7374616e6365732c206d61696e7461696e696e672031303025206461746120696e74656772697479206163726f73732064697374726962757465642073657276696365732e>Tj ET Q
 endstream
 endobj
-21 0 obj
+22 0 obj
 <<
 /Filter /FlateDecode
 /Length 24
@@ -272,20 +284,20 @@ stream
 xœS(TĞO«r+Ê5PpÉWT  '@z
 endstream
 endobj
-22 0 obj
+23 0 obj
 <<
 /Type /Font
 /Subtype /TrueType
 /BaseFont /AAAAAA+Arial-BoldMT
 /FirstChar 0
-/FontDescriptor 23 0 R
+/FontDescriptor 24 0 R
 /LastChar 127
 /Name /F2+0
-/ToUnicode 25 0 R
+/ToUnicode 26 0 R
 /Widths [ 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 277.832 333.0078 474.1211 556.1523 556.1523 889.1602 722.168 237.793 333.0078 333.0078 389.1602 583.9844 277.832 333.0078 277.832 277.832 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 333.0078 333.0078 583.9844 583.9844 583.9844 610.8398 975.0977 722.168 722.168 722.168 722.168 666.9922 610.8398 777.832 722.168 277.832 556.1523 722.168 610.8398 833.0078 722.168 777.832 666.9922 777.832 722.168 666.9922 610.8398 722.168 666.9922 943.8477 666.9922 666.9922 610.8398 333.0078 277.832 333.0078 583.9844 556.1523 333.0078 556.1523 610.8398 556.1523 610.8398 556.1523 333.0078 610.8398 610.8398 277.832 277.832 556.1523 277.832 889.1602 610.8398 610.8398 610.8398 610.8398 389.1602 556.1523 333.0078 610.8398 556.1523 777.832 556.1523 556.1523 500 389.1602 279.7852 389.1602 583.9844 750 ]
 >>
 endobj
-23 0 obj
+24 0 obj
 <<
 /Type /FontDescriptor
 /Ascent 728.0273
@@ -293,14 +305,14 @@ endobj
 /Descent -210.4492
 /Flags 262148
 /FontBBox [ -627.9297 -376.4648 2000 1010.254 ]
-/FontFile2 24 0 R
+/FontFile2 25 0 R
 /FontName /AAAAAA+Arial-BoldMT
 /ItalicAngle 0
 /MissingWidth 750
 /StemV 165
 >>
 endobj
-24 0 obj
+25 0 obj
 <<
 /Filter /FlateDecode
 /Length1 41008
@@ -407,7 +419,7 @@ jÉ°yWİˆ°
 ŒàÛ `G6ÅÙò™ldÑõKt°°DÅ°\¥8œ^DQKA”â,+| öfíÍß[:5?PJ÷œ<Òa:”Æs(š×;® £H=/Ò{*šÆ D^^C^/3G_WõÄŞ¼ËŠíÕbíeÑGÇ+DõïÕ"šPSïëÓ„X`R#Q]—Ë?p!ôÿ ³¤ÌÓ
 endstream
 endobj
-25 0 obj
+26 0 obj
 <<
 /Filter /FlateDecode
 /Length 673
@@ -425,20 +437,20 @@ xœuÕËjÛP…á¹BÃ–Rìã}KÁri ƒ´¥É8²œbÙÈÎ oß½¼Lz(­ÀŞ¿úf{r}ws7líäÇ¸ëúc»Ş«±?ì^Ç
 ¿ß ŸË
 endstream
 endobj
-26 0 obj
+27 0 obj
 <<
 /Type /Font
 /Subtype /TrueType
 /BaseFont /AAAAAA+ArialMT
 /FirstChar 0
-/FontDescriptor 27 0 R
+/FontDescriptor 28 0 R
 /LastChar 127
 /Name /F3+0
-/ToUnicode 29 0 R
+/ToUnicode 30 0 R
 /Widths [ 750 350.0977 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 277.832 277.832 354.9805 556.1523 556.1523 889.1602 666.9922 190.918 333.0078 333.0078 389.1602 583.9844 277.832 333.0078 277.832 277.832 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 277.832 277.832 583.9844 583.9844 583.9844 556.1523 1015.137 666.9922 666.9922 722.168 722.168 666.9922 610.8398 777.832 722.168 277.832 500 666.9922 556.1523 833.0078 722.168 777.832 666.9922 777.832 722.168 666.9922 610.8398 722.168 666.9922 943.8477 666.9922 666.9922 610.8398 277.832 277.832 277.832 469.2383 556.1523 333.0078 556.1523 556.1523 500 556.1523 556.1523 277.832 556.1523 556.1523 222.168 222.168 500 222.168 833.0078 556.1523 556.1523 556.1523 556.1523 333.0078 500 277.832 556.1523 500 722.168 500 500 500 333.9844 259.7656 333.9844 583.9844 750 ]
 >>
 endobj
-27 0 obj
+28 0 obj
 <<
 /Type /FontDescriptor
 /Ascent 728.0273
@@ -446,14 +458,14 @@ endobj
 /Descent -210.4492
 /Flags 4
 /FontBBox [ -664.5508 -324.707 2000 1005.859 ]
-/FontFile2 28 0 R
+/FontFile2 29 0 R
 /FontName /AAAAAA+ArialMT
 /ItalicAngle 0
 /MissingWidth 750
 /StemV 87
 >>
 endobj
-28 0 obj
+29 0 obj
 <<
 /Filter /FlateDecode
 /Length1 45536
@@ -579,7 +591,7 @@ Y2£˜…¦“(f‰ÒtÌ²øt–b+Ë£YnÀ;ñôt¨™Çu,•Çuò$ÿÙ_ó´d’öO©_Õ0£9gÆŠœÍ +zoÚ´&ÔÛ³R×÷®ªg'ô
 mŸ’9H±NiìÉ™F’İ»6’ĞŒ–éæü ©{##¸&»¾ëçfôÓ»º	©í-\PÛ[=oé’½v;¤®`Uê­L¥93FÍÄqXÉy~4#K«bi²leüfûo´bÔ8éáî§F&í&]õ|ofíBXÁÂ¥P×†¥KÂ\Š½ºê¡‚]4I»ReXú’]’°:§ {£…Y´è¶bóJ¸¤+E’Ñ#Vr”bİP ù á%i
 endstream
 endobj
-29 0 obj
+30 0 obj
 <<
 /Filter /FlateDecode
 /Length 675
@@ -589,7 +601,7 @@ xœmÕÍnÚP†á=Wáe«.àxşZ	!¥I#e‘¶jrÄ˜)ËEî¾óñEÉiU$˜×=‹™_Ş\İ»S3ÿ9º»şÔlwÃfê‡ç
 ¬··Ô=OSî¦ó</¬œİĞ¿­Éñ0â)¼ÿ BšÇ
 endstream
 endobj
-30 0 obj
+31 0 obj
 <<
 /Type /XObject
 /Subtype /Form
@@ -597,7 +609,7 @@ endobj
 /Matrix [ 1 0 0 1 0 0 ]
 /Resources <<
 /XObject <<
-/fullpage 40 0 R
+/fullpage 41 0 R
 >>
 >>
 /Filter /FlateDecode
@@ -607,373 +619,14 @@ stream
 xœÓO+ÍÉ)HLOUpÉ ¤S
 endstream
 endobj
-31 0 obj
-<<
-/Type /XObject
-/Subtype /Form
-/BBox [ 0 0 612 792 ]
-/Matrix [ 1 0 0 1 0 0 ]
-/Resources <<
-/Font 32 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Length 13127
->>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-.098039 .223529 .333333 rg
-BT 1 0 0 1 43.44 536.64122 Tm /F2+0 9.2 Tf 11.04 TL (PROJECTS) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 527.26205 Tm /F2+0 6.81 Tf (SentinelBridge | Security Event Ingestion & Splunk Connector) Tj ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 520.74105 Tm /F3+0 6.81 Tf (https://github.com/meghakn03/SentinelBridge) Tj ET
-0 0 0 rg
-BT 1 0 0 1 43.44 514.22005 Tm /F3+0 6.81 Tf (Normalizes security events and forwards them to Splunk HEC with Python and FastAPI. SQLite checkpoints enable resumable ingestion and deduplication.) Tj ET
-0 0 0 rg
-BT 1 0 0 1 43.44 507.69906 Tm /F3+0 6.81 Tf (Honors Retry-After with exponential backoff and exposes Prometheus metrics.) Tj ET
-0 0 0 rg
-BT 1 0 0 1 43.44 500.62511 Tm /F2+0 6.81 Tf 8.172 TL (AssetOps | Enterprise Asset Management & Knowledge Graph Assistant) Tj T* ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 494.10411 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/EnterpriseKnowledgeGraphAgent.git) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 487.58311 Tm /F3+0 6.81 Tf 8.172 TL (Models assets, work orders and technician dependencies with RDFLib; Python/FastAPI and authenticated MCP tools power a JavaScript dashboard. FAISS + BM25 retrieval) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 481.06212 Tm /F3+0 6.81 Tf 8.172 TL (cites maintenance sources; role-based writes and transactional audits; pytest and DeepEval tool-correctness checks.) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 473.98817 Tm /F2+0 6.81 Tf 8.172 TL (StockFlow | Order & Inventory Management System) Tj T* ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 467.46717 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/StockFlow.git) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 460.94618 Tm /F3+0 6.81 Tf 8.172 TL (Manages products, customers and order fulfilment with ASP.NET Core, C#, Blazor, EF Core and SQL Server. Transactional stock reservations prevent overselling;) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 454.42518 Tm /F3+0 6.81 Tf 8.172 TL (cancellation restores availability; role-based access, audit history, SQL reports, and SQL Server integration tests.) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 447.35123 Tm /F2+0 6.81 Tf 8.172 TL (DeployPilot | Kubernetes Application Deployment Platform) Tj T* ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 440.83023 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/DeployPilot.git) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 434.30924 Tm /F3+0 6.81 Tf 8.172 TL (Simplifies Kubernetes application deployment with a Go dashboard and HTTP API. Custom Kubernetes controller reconciles Deployments and Services; bearer-token) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 427.78824 Tm /F3+0 6.81 Tf 8.172 TL (authentication and namespace/image allowlists; Prometheus metrics, Grafana dashboard, and Kustomize manifests.) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 420.71429 Tm /F2+0 6.81 Tf 8.172 TL (Folio | Financial Document Intelligence) Tj T* ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 414.19330 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/Folio.git) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 407.67230 Tm /F3+0 6.81 Tf 8.172 TL (Helps users find evidence in company filings and financial reports. PDF/HTML ingestion with source-linked passages; RAG using FAISS with hybrid semantic and keyword) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 401.15130 Tm /F3+0 6.81 Tf 8.172 TL (retrieval; retrieval quality measured against labeled passages.) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 394.07735 Tm /F2+0 6.81 Tf 8.172 TL (LedgerLens | Personal Finance Transaction Monitor) Tj T* ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 387.55636 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/LedgerLens.git) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 381.03536 Tm /F3+0 6.81 Tf 8.172 TL (Helps reviewers investigate unusual synthetic card transactions through a local fintech dashboard. Rules flag large purchases and rapid activity with review notes;) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 374.51436 Tm /F3+0 6.81 Tf 8.172 TL (Kubernetes/Helm deployment; health checks, observability, CI, and rollback guidance.) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 367.44042 Tm /F2+0 6.81 Tf 8.172 TL (LoopLab | ML Experimentation Platform) Tj T* ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 360.91942 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/LoopLap.git) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 354.39842 Tm /F3+0 6.81 Tf 8.172 TL (Enables controlled experiments on a Fashion-MNIST image classifier. PyTorch training with a rule-based agent testing one configuration change at a time; validation results) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 347.87742 Tm /F3+0 6.81 Tf 8.172 TL (compared with the best run; React dashboard, FastAPI, and SQLite experiment tracking.) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 340.80348 Tm /F2+0 6.81 Tf 8.172 TL (TraceScope | Agent Trace Replay and Evaluation Workbench) Tj T* ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 334.28248 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/TraceScope.git) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 327.76148 Tm /F3+0 6.81 Tf 8.172 TL (Helps developers inspect and evaluate recorded AI-agent behavior without live model calls. React/TypeScript interface with a Python/FastAPI backend; searchable traces with) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 321.24049 Tm /F3+0 6.81 Tf 8.172 TL (loop, retry, latency, and error alerts; deterministic replay, baseline evaluation, and SQLite/JSON trace storage.) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 314.16654 Tm /F2+0 6.81 Tf 8.172 TL (FilingFlow | SEC Filings Pipeline & Data Lakehouse) Tj T* ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 307.64554 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/FillingFlow.git) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 301.12454 Tm /F3+0 6.81 Tf 8.172 TL (Orchestrates SEC filing ingestion, validation, deduplication, and XBRL metric extraction with Apache Airflow; PostgreSQL serving tables and a Parquet/DuckDB lake with) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 294.60355 Tm /F3+0 6.81 Tf 8.172 TL (bronze, silver, and gold layers; retries, backfills, task logs, failure alerts, and a live dashboard; Docker Compose and GitHub Actions CI.) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 287.52960 Tm /F2+0 6.81 Tf 8.172 TL (AeroControl | Ground Control Station Simulator) Tj T* ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 281.00860 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/AeroControl.git) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 274.48761 Tm /F3+0 6.81 Tf 8.172 TL (Simulates vehicle telemetry and mission commands with a Rust/Tokio backend and Flutter/Dart dashboard; gRPC and Protocol Buffers communication, health alerts, fault) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 267.96661 Tm /F3+0 6.81 Tf 8.172 TL (detection, automatic reconnection, and event logging; unit and integration tests, Docker Compose, and GitHub Actions CI/CD.) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 260.89266 Tm /F2+0 6.81 Tf 8.172 TL (GPU Fleet Lab | GPU Cluster Management Platform) Tj T* ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 254.37166 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/GPUFleetLab.git) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 247.85067 Tm /F3+0 6.81 Tf 8.172 TL (Manages 16 simulated GPUs across four nodes with React and FastAPI; Kueue quotas, borrowing, priority preemption, and node-failure recovery; kind/Podman and KWOK) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 241.32967 Tm /F3+0 6.81 Tf 8.172 TL (deployment, Prometheus/Grafana monitoring and alerts, Helm automation, and integration tests.) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 234.25572 Tm /F2+0 6.81 Tf 8.172 TL (QubitGuard | Quantum Error Correction Simulator & Decoder Benchmarking Platform) Tj T* ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 227.73473 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/QubitGuard.git) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 221.21373 Tm /F3+0 6.81 Tf 8.172 TL (Simulates noisy repetition and surface-code memories with Stim; compares PyMatching MWPM and baseline decoders using seeded distance sweeps and confidence) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 214.69273 Tm /F3+0 6.81 Tf 8.172 TL (intervals. React/TypeScript dashboard, FastAPI, SQLite, Plotly; pytest, Docker Compose, and GitHub Actions CI.) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 207.61878 Tm /F2+0 6.81 Tf 8.172 TL (FrameSight | Video Object Detection & Tracking Dashboard) Tj T* ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 201.09779 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/FrameSight.git) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 194.57679 Tm /F3+0 6.81 Tf 8.172 TL (Detects and tracks objects in uploaded videos and live webcam streams using Python, OpenCV, YOLO \(Ultralytics\), and ByteTrack; confidence-labeled bounding boxes and) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 188.05579 Tm /F3+0 6.81 Tf 8.172 TL (unique track IDs; Streamlit dashboard with category counts, activity charts, and Pandas CSV exports.) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 180.98185 Tm /F2+0 6.81 Tf 8.172 TL (BioForge Lab | Computational Biology & AI Experimentation Platform) Tj T* ET
-0 .4 1 rg
-BT 1 0 0 1 43.44 174.46085 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/BioForgeLab.git) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 167.93985 Tm /F3+0 6.81 Tf 8.172 TL (Analyses DNA/protein FASTA sequences with Biopython and predicts protein solubility on public eSOL data using scikit-learn; baseline comparisons and bootstrap intervals;) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 161.41885 Tm /F3+0 6.81 Tf 8.172 TL (React/TypeScript dashboard, FastAPI, PostgreSQL, MLflow experiment tracking, Docker Compose, and pytest.) Tj T* ET
-.098039 .223529 .333333 rg
-BT 1 0 0 1 43.44 150.61536 Tm /F2+0 9.2 Tf 11.04 TL (EDUCATION) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 141.16754 Tm /F2+0 6.9 Tf 8.28 TL (University of Liverpool) Tj T* ET
-BT 1 0 0 1 120.2046 141.16754 Tm /F3+0 6.9 Tf 8.28 TL (| 2024 - 2025) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 134.57027 Tm /F3+0 6.9 Tf 8.28 TL (MSc in Data Science & Artificial Intelligence, Data Science) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 127.42005 Tm /F2+0 6.9 Tf 8.28 TL (Yenepoya University) Tj T* ET
-BT 1 0 0 1 113.3181 127.42005 Tm /F3+0 6.9 Tf 8.28 TL (| 2020 - 2023) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 120.82279 Tm /F3+0 6.9 Tf 8.28 TL (BSc in Forensic Science, Data Analytics & Cybersecurity, Forensic Science GPA: 8.83 / 10) Tj T* ET
-.098039 .223529 .333333 rg
-BT 1 0 0 1 43.44 110.01166 Tm /F2+0 9.2 Tf 11.04 TL (SKILLS) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 100.84032 Tm /F3+0 6.6 Tf 7.92 TL (C#, .NET, ASP.NET Core, Blazor, Entity Framework Core, SQL Server, SQL Transactions, Concurrency Control, Role-Based Authorization, xUnit, OpenAPI, Query Optimization,) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 94.45279 Tm /F3+0 6.6 Tf 7.92 TL (Model Context Protocol \(MCP\), Agentic Workflows, LLM Logic Design, NLP, Pattern Recognition, Behavioral Analytics, AWS Rekognition, Python, JavaScript, HTML, CSS,) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 88.06526 Tm /F3+0 6.6 Tf 7.92 TL (TypeScript, C++, Java, Node.js, Express.js, Flask, RESTful APIs, GraphQL, WebSockets, Microservices, React.js, React Native, Next.js, Angular, Dashboard Development, Azure) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 81.67774 Tm /F3+0 6.6 Tf 7.92 TL (SQL, DynamoDB, MongoDB, MySQL, SQL, Data Lake, AWS \(Lambda, S3, ECS\), Azure \(AI Foundry, SQL\), Docker, CI/CD \(GitHub Actions, TeamCity\), Serverless Architecture,) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 75.29021 Tm /F3+0 6.6 Tf 7.92 TL (Agile/Scrum, Git, Technical Documentation, System Design, Go, Kubernetes, Helm, Kubernetes Controllers, Kustomize, kind, Prometheus, Grafana, PyTorch, Machine Learning,) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 68.90268 Tm /F3+0 6.6 Tf 7.92 TL (FastAPI, SQLite, RAG, FAISS, Semantic Search, Hybrid Retrieval, Retrieval Evaluation, RDFLib, RDF, Knowledge Graphs, Dependency Analysis, BM25, Reciprocal Rank Fusion,) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 62.51516 Tm /F3+0 6.6 Tf 7.92 TL (DeepEval, Agent Safety Evaluation, Audit Logging, Financial Document Processing, Transaction Monitoring, Experiment Tracking, Trace Replay, AI Observability, JSON,) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 56.12763 Tm /F3+0 6.6 Tf 7.92 TL (Credential Redaction, Apache Airflow, ETL/ELT Pipelines, Workflow Orchestration, PostgreSQL, DuckDB, Apache Parquet, Lakehouse Architecture, Medallion Architecture, Data) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 49.74011 Tm /F3+0 6.6 Tf 7.92 TL (Modeling, Data Validation, Deduplication, Idempotent Processing, Historical Backfills, Pipeline Monitoring, Webhooks, SEC EDGAR, XBRL, Docker Compose, Bash, Unit Testing,) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 43.35258 Tm /F3+0 6.6 Tf 7.92 TL (Integration Testing, Rust, Tokio, Flutter, Dart, gRPC, Protocol Buffers, Podman, KWOK, Kueue, GNU Make, pytest, Stim, PyMatching, NumPy, Tailwind CSS, Plotly, Quantum) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 36.96505 Tm /F3+0 6.6 Tf 7.92 TL (Error Correction, Decoder Benchmarking, Computer Vision, OpenCV, YOLO \(Ultralytics\), ByteTrack, Streamlit, Pandas, Object Detection, Object Tracking, Video Processing,) Tj T* ET
-0 0 0 rg
-BT 1 0 0 1 43.44 30.57753 Tm /F3+0 6.6 Tf (Real-Time Inference, Biopython, scikit-learn, MLflow, SQLAlchemy, FASTA Sequence Analysis, Protein Feature Extraction, Protein Solubility Prediction,) Tj ET
-0 0 0 rg
-BT 1 0 0 1 43.44 24.19000 Tm /F3+0 6.6 Tf (Splunk HEC, SIEM Integration, Security Event Normalization, Exponential Backoff) Tj ET
-
-endstream
-endobj
 32 0 obj
 <<
-/F1 33 0 R
-/F2+0 22 0 R
-/F3+0 34 0 R
->>
-endobj
-33 0 obj
-<<
-/Type /Font
-/Subtype /Type1
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
->>
-endobj
-34 0 obj
-<<
-/Type /Font
-/Subtype /TrueType
-/BaseFont /AAAAAA+ArialMT
-/FirstChar 0
-/FontDescriptor 35 0 R
-/LastChar 127
-/Name /F3+0
-/ToUnicode 37 0 R
-/Widths [ 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 277.832 277.832 354.9805 556.1523 556.1523 889.1602 666.9922 190.918 333.0078 333.0078 389.1602 583.9844 277.832 333.0078 277.832 277.832 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 277.832 277.832 583.9844 583.9844 583.9844 556.1523 1015.137 666.9922 666.9922 722.168 722.168 666.9922 610.8398 777.832 722.168 277.832 500 666.9922 556.1523 833.0078 722.168 777.832 666.9922 777.832 722.168 666.9922 610.8398 722.168 666.9922 943.8477 666.9922 666.9922 610.8398 277.832 277.832 277.832 469.2383 556.1523 333.0078 556.1523 556.1523 500 556.1523 556.1523 277.832 556.1523 556.1523 222.168 222.168 500 222.168 833.0078 556.1523 556.1523 556.1523 556.1523 333.0078 500 277.832 556.1523 500 722.168 500 500 500 333.9844 259.7656 333.9844 583.9844 750 ]
->>
-endobj
-35 0 obj
-<<
-/Type /FontDescriptor
-/Ascent 728.0273
-/CapHeight 716.3086
-/Descent -210.4492
-/Flags 4
-/FontBBox [ -664.5508 -324.707 2000 1005.859 ]
-/FontFile2 36 0 R
-/FontName /AAAAAA+ArialMT
-/ItalicAngle 0
-/MissingWidth 750
-/StemV 87
->>
-endobj
-36 0 obj
-<<
-/Filter /FlateDecode
-/Length1 45456
-/Length 29972
->>
-stream
-xœ¤}|GöğÌlÑjw%­zµ,Y¶\„±qˆxJBq0İ&(˜Ğ!LK $˜„‡R 	)@*$!lˆ)w!—Î‘;ÒH¿!åÎ	wÇ¥bé{³’Üıÿßï¾ß'ygŞíÌ¼şŞÌ®FPbPıˆÑ%eJY|!ù¶¦)s'Ï×ál)K¶ûŞÿ+BdBü˜éógÌ}­ÿƒ%	;â¾›qıÒé“¯~ïJ„Œ"tûÀ™Ó&O}ÿµÓº‡Ş¯j&°”ëº×û¹3ç.ºióŠökàş-×Ï›2ùáèò·º¯Î;ù¦ùÜÜgİ¿ö7L;í¹WØG`6³mş¼…‹’Eh3BOµÑóóL›Ÿ÷^İK°ÿ6BÒoÃ¬Ã‡nW-xS5óG4XH<Kè‡ı% ›À]ô°¡1uHEäyîdb$.×]†÷ª'“I„Ø0wˆ¶†X(1¢øCHF<5¨ıÿ~0"@úÍ# G"’ 2"RYÙ9¹yùPò£lèWå ÊEy(ŒòQ*DE(‚z¡bÔ• RÔ•¡rT*QªF5(Šú¢~(†ú£ËP-Œúrt€¢Ah0º]…† ¡hêĞÕhªG#Ñ(4AcÑ845 F4]ƒ&¢8ºM¢à"7lîäfÃĞC”ü
-¶¯i˜•üš§5ù.îLoí@»ğ,´½„â³ğ«İè ê@¯Á¢GĞrt?Z™ Gî€ŒüD÷cw²Fµ0¶‡kÇ£[ÑAäÀ®ä7hZÍœ„_­ÜåÀ¸êÑ<t\½ıŒ½F?İ€æã–dCòîä½É'ÑSè óZ²ğíASà{<ù÷AòcÀİD´	=„>Ã÷ê÷Æ0¢hgqrFòèAİ}`SÇñ»OC_a^Î€»<‘lKƒ«|€©™h:ˆ+ñ•$ÈMLÖ%-‹ÑMp×‡Ğ^´¾è7èC,sg“O&Ï{V >ş€0‰î•‰ZŠhÀR!ĞoŒë·èUô6á—É<NæÊ8•[–|¸¤Ği<z~yÿHn…ï
-ævpò
-à¦ÕèŠmô{ôgìÁ%xG
-É<ò³ ø®ü¶šŠf¾„»Š#x?‘É	æ	ö9öW>+ñyÒ	£‡Ñ£èel€‘ğB|~ÿ… “ÈÃäæ~v'û'İdõµh.º=‡~Ä\ƒGâkğL¼¯Å÷à‡ğqü6şš\NÆ9ä{f&ÓÌü†½¾£Ù…ìíÜîNşëDCâXâ‰“eÉ5ÀƒËÑJèı&ôŒì :NÁ÷3ôæ°„ğà ‹o†ï­ø.ü8ŞwâhåmüşÿÿÿJ@ĞO¼$Hrà"Èä~ò9ß·ÉßÈÏŒ“Éa"L%c™yĞ«µÌFøîcşÌzØlğ\Æmæ¶r;¸ç¸£ÜY^Öİ& á­óOtuš@‰u‰Í‰½‰äŸAZ©œú@BcĞûÉğôŞ·Ä2àÎƒ‹ğex8`f›ñM€ÉUx~Jëûø0`é}ü=ôÙ@|ZŸ{“JrßkÉ4ÒL6’{IyüÂè‰11v¦ˆ¹’‰3Ó˜EÌRf3ÓÆ¼Å|Â|ÁüÀœ‡o’Ùl6‡³öJv»˜}ŒıŠıŠ›È½É}É‹ü\~ßÉÿ]W¥»LW¯©‹ë6èöëŞš€;‡ö¡/QZŸ3+™AÌ>t7)gİääÀÏ“ĞT¦ §’x¹w\î&¾é‡¯FgÙ0àú²•ü@ú1uxf“>©»ñ6öY¨bìïP{Æö¸óM¼Œo%ßó2Ú*2
-mş)e#Ì›èCæ3¬c·£X;qy†©.ø{×€‚Ì#è¦ß‚ö‘A‰¿
-ë¯ÆÏ‚^ƒËğOL1äjà¢jæ/èv4‡|€º@×¡ğTvº•ãåè+ô4HE!w_ÄÛñëdÛJ¬¸v'Œ.Šs1ÃÙĞ*g¶ğß“Sh1:ÁŠèSæyèı	òSÇåFá™ · 5¨9¹-åØ?áˆÁãP ûÑr¦ŒB½´ÊDĞiûAº‚¸œ©ƒ#.àœáÀcAClïƒ 'Xà Y ããA‹ıuğcH'šÁ1h°So&F¡	É§ÑCÉè†ä½¨ôÁÚär¸ãô%Ú€vàÕ‰›Ñ|°§@¶‡sƒÉ	np²˜´’Sd4Ù|)}ÛyØ…¾…ï°sØÀVö}°µÉõÉw»@Ã>„®[qFù´ps•'®&{’ƒ™ù0ŞÏĞÈä3Él°“3“×ƒ%9ŒÒqh².4nÃ‚ñŞŒ¦‘QÉEÌ´Ä,ÀÃÀ‚
-ØZúçuÀØ1—«µ—õõë­©®¬(/ëSZÒ»¸W¤¨° ?œ—Ê	²ıY>¯Çír:ì6«Å¬˜ŒYõ‚çX†`ÔkPhpS -ÜÔÆ†CW]UL÷C“áÀä‹4µàĞàK¯i4i—.½R…+§ÿÛ•jêJµçJ¬b(VÜ+0(h;>0èÄF6 |×ÀPc ­Kƒë4x£ áA®™m¸)0¨mğ’™­ƒšÂíöHâ€Ğ€ibq/´G” ” js†æïÁÎË°ç ¾{Ğ©6Ohà 6wh íA“7hòÔ¶ú‘ƒzƒÁÆâ^mxÀ”Ğum(tE›)¢]‚hÍ´ñÚtZ3Yt4èÎÀ^GZ×w*èº¦ˆ<54uòÄ†6fr#mÃv¶9—v]Ø…›[4¬½ø¬—iäš »­­kmÛF6\|6HËÆF¸ü–änjM¯$€ÖÈêÆ†6¼šĞ‘ĞQ¥Æ7-4ˆišhÓ‡®Ílİ¤ñ´¶¡QKƒ{=õ@òsähÓ
-¶ÕzC“úöØPë¨¥ín5à¾ôLq¯=Š9…Ø=FSÓzÎiv9…†êÁ,¦=
-†hL	@OB0¦ZL«A­Sjà2ø4bøUÛT È¬6ı€¦V¥/=NßÆå)¡@ë¿p@¨ëo—™œ>Âç)ÿB¤|ÒÃjp>·E"mEE”Et€¦ĞÇË´ıÊâ^K:I(4_	@èCõ€ÛÉ}K ıÁ %ğ*ºvÚZF6¤öè:ï^¤–DÛH=s$sÆ>–iÉœéùyS8¹Cs“ímB¸çÏ¤8¬ƒfömÃÿËéi©óÃF‡†œĞÔÚ”Æí°1—ì¥Î×ôœKCmÖŒ—¤!âe´³À”{.¦;r›¼ÆÔS;up¥v·)MW¥ÊF1ü/Ô™<K¥U~–îf[ßÈ¥ûı.Ù¿¤{r+S9lÌ„ÖVñ’sÀj©‡¤+àx4¦!Ğ†Æ‚dæÁ_gòHİ½m* l ½ ø/u(½{É…Ş4ÜÊÅ½ƒ¢km
-nmjÜ™l¹.PB­ÈQr´uş ¦ãt&Şém¼¾p5÷¡ èŠ=!¼nä¯=¡á€QÓº1{	&š®h¤ˆ$Æ4\L=M$‹Ö\Â5ˆ‚PĞ4çAÁè0GÎ«úØ#Ô4ñŞ qÑÒ-{xzÛ½qd·*	1^Ô÷ec|_ŒKNwŸFµİgj½{|ÚÙ0œ%ˆ¥7}_®†¡¸‰À¿)ŠÒÊàö]‘ÈÕÊ¹x¬NéRNÃ-N+ß¡ÚÚ:¥ûÌ°Ñí‹0VbJ¬±±O©•1—›¦²ÜşUõgOœÀ×3z<(qèü‰û§}½–i'7j}•ĞâıÔ“WÁu&RsÂ…/‚Yd1â8^úN/CNˆ‰&}‹è8ªİ`ªĞŠ6F°j0W`·ÜüŒ‹v1«ë)İ‘x¬;†jc´Sİ1(°ÙÒ­O)D¬´{L¹Vn,;^üIŸã¥L;v=›ø&UÒ~Ú“_±ÜIˆ-³qumAVMÑ³ú,2Şô¢õEß«ÖW}?eñ˜Ø‘elHÏñf¶VAzI§xEY§¸&â4Zx³ÓhelN£ƒØF7±»b÷Š>Ææ³›ËàçÍ.C6oöŠ¢×›‡ô6Ä.WÓhs:v’gc¤èòÌ|'Ş¯Öƒ(ê‘×år:‘h·ÙÌÊeFÏ3ä2äºßà¼ßgTÍÑÆ­Fb\ï÷êï‡ûòö™£P7d{{`çLWDù!é:­œî©ÏQ|¥Ê4S¥Ò¨4GK \ËõÜ¢[ÛÛE+Ó¿} Åñx³Óª,·+ƒÖr†nåö´™5ÈXƒÖàŒñ;_šø—Œß<÷ÿÀø]oÃÄ[ã7K¼2~1î;,ñ{7~v³	ïJŒ¦Û¦Ä¦M‰qøÙÄ8R‹ç *C’Å¬•¿"ü>¨¿£æ-÷c¶´WUUÉààØ`}I¼j63¥dscpaÉÍUkƒ-%wW)}:“Ÿ¾(Eı@nE¯Îäçj¯@¨b¶PSä«¢Ò „ìruŸÒ ²WKKß«m²\]*«YgßIÜ_Ïa®û’'‘—ìjwfŸŒtâJU´Ù-N§CE¸z/ËàhGáIlğÄ5péƒ{+†)‹–hiX·„™p'¥šŠNgvv PSSVVX¿¾Ou  k$Ò§$‰b)x‚-èmşN"«z®÷ÂyÊ
-…(ñİˆÇ5ª©–Á­à6p,ç¾z§&ñº®sÍ]Tl•ßî‹w€Ì@ôs]¨ö\7%y--”îÓÚ_ü´ÙâŒ®5ö¬5Şr,EX×€¥êĞ`µlÍÍååä1¼%l4L„¯VÀåPô²öJe(ªòjFà` º¦"¿l*/+6GàtÄj+1õKúÈ¢}ˆ¤‹TÒ‰EŠV®Eâ8ÎUö&ùÕ§Ãiç‡Ã•ÕUÕ ¸ô€.Î7;œ~b·ñ:;Ãóv›Ãi­ªª¬çãÄÚ7‹ûì•ÃgÏ[4.¾îšöÙN\â:¨LkX×kÌìèw¿™=kéŒ›gÏºcò=';Ìã®Ï¹g`“DúÛ//}öú#7Ö[Æ3Õ]÷œov³¥ûçkŞì{ÇúE¿Ÿ/PÖÅ'.ÏëvYxİ%ZÂİ˜|ƒß
-ºBBNĞù3éTq£{£‡Ì<^o'Ù¢š\n›Ëåvyí&·§OÄr˜lEzUd²U•ÛÍ`ç¼z<÷&[÷æI¾ÃdŠ€-èC¶´ç<_ÉÓ};ì›à–z*É‹+ÆOĞÄ©ü Q³«»«GnîQ~k5±M‘q./ôG²Qy O6.T’˜²‘“µgc³U ¨(« —¡è•ß;•† 0b9;8(É’l:(P$ıÁ`%[+ªÊË áC9aœC)T^F	ÄàrŒÿ—s7>¶¹uß‹kVïÁÑ®“sïù?ã/{ N¬…}éÁAØ	~üû—¾ş
-şı¢‡ïZ¸hËİYÈëşßıØGôÄ«øØ¢‡×/¢'@_4$?åòNÙ¨ªÂıÕ×–Ù88—õ^V²ÆñtÉ'HØœõ„ƒÜQr{¹İ·*H:¸É99HvÕ11Ïú?t…¾…Yd±g—,F7;H«óv/ÙiÁAn÷·H«x»¼x%Ÿwõ’ƒWldVÕA™åœVN¦•àqå«Èàò	Ù¤Îq…—”z¢Ù$ìÍT\ì/î-ŠÈëpdÙG pP,¶‰bq¸PÁ…ş¾Œä]“º¶É:ßºÍÊ”XU+±~œµÁ…]d‚ês_æ_ÈÂY55…×n3`Ã¶>×tX7»ºùÁ4‡Ä©>8}®+Ààœîªí¢BnÎĞck´Rb iòÿø tÇİòA «ª©X¦HÉáªj'¯£²‰5AitubÌ§éËoüÓ²?¯š³û…)WœxtóK‰¿b]±ûPé¨i-Kç&ü‹MºrÈäP×%öß;ıîÛFîÚ5eÊƒËZ÷Ñèw_±êw+ÿxbOÃ¢‚#Ë×\³a0³zĞÌÚa“®˜3¬¨»?4~ÓÆ#Ó´,ò0éùšŸVíˆc0÷AÌÊ Şˆ	ÍSâÄ§<ƒ”[°®·æXşõ¯ÄwÚ}–'F’&àõWÅ|FŠE'(J'.oG[ÔªY·Õx-b&À0ÌóæG×k·îş
-$ÑÚÅ$3U^å¼¾vãÏ6ı¡nÂá•Kóû‡@f#ãŸ°ñ»»}»±uó¡ß$²KÚŸ¦Ê¤@!zQÁÈ¢§=·2ê´•¹Öşv‡¢± üÔa2iÀéƒAş¦šD‘Œ5³Á%xŞ’î#•Òë§5„Ìù kóËAÉÚÒMuqNÿüe+O¨;‘‰?Ç>|`së„?ıÚıáw‰$O*3…¼ıt¡5êP	K¢{EVÔËF“bÖñ&.š—Ğ!–œƒNÇs4S¡%*²dcuŒ€E“R6l{‰ñ)px6©î)¤š­Èí¿>åèÕ£l¬;—üasª¦UŸR·‚Õ€Ağº–ÌçuùÀ­jï­WYñ=ŒmÆêŞ+–õŸwSßCk–,*[Éîº»¦pßÀ)›*zİ]d¬\7vÄº»†İĞÛMÇ· u±}Ùı ãkÔltƒü,07p:^ŒògßPKFBÜ2ÕÇšı=ëŠ)§c1Tr¼¦s}JóÌà™àD3Şğ,ŞhîÂ÷î õÄĞÎ³‰Oñíè8ÑÕûDpşŸÔ«aÍ)Ç"!‘0°ƒø]ßhš‡V mÀåÛ$ê¨C»çN+]š÷Ö¥ %eú”–{Û(ªª÷¯_Y<Ş|g¸Î=ùh÷rÜIf“¹ %{©îùd>Cêp4BÄÃÍ‡Üìü»èÈNÇ•3¨¤®pÜìR´_N
-qç¾}©Ù›ƒP¬…ş3(OuÚİXª“»»Îoc·§Ô‘&{©n<NcLgHHxˆA£ &ùé^[”€·¦lÑL˜­Ìn†0K¤®™¯ùd`'4Ï¶/sQ?,aŠŸ©§¿%¥É";µ9;7&ÜÜß~±Q,øøfîÈV»‡Ğ¸I=~–³ù'_krDÕMIoF2=‚²¥L¡¢ãP‡ñĞySØ¥w:wâéÎ€DjÀwª[’xzK…AŠ,Ó’ë¹å…{vğ·âßKÒo“Ÿ#lØLàÁ^ÇòkÉ:iéu#§×I.2È:Ü>Ô=À;Æ:Ñ>Ñ=Ê;G7Gšb½Ş>Çİä]Jnä—HËLkùu›•×]’÷ø÷¤Lî.Ô«ÁPE©#½1×ÆlóB;¨F8J'	Úè§^¦4@ÑéJwÇ›QÕĞ†­±ÑªX¨epX@‘höÂªP+`VÀ2èø±sNn[²wÑ³Ongé=v._¾sç­Ë‡ÆÉIÌâşÏOjO$?L$¿Ûõà‹øÑÄßŸÅ3ñìïf­¡¼òğW ˆv«†ÆsØdyH`Ÿg±ñaô–	~CÔz/Ò1!¬…?ÉÏ5M	À·ªY#¨O#¨Q#(`YuSreh¢ÑÇ#s*D\¥p*G8·tÇğj”æà%í ÁH!X¦ê‰FŸ`>#Á™çu• ‡åä×ËOyà‹’EìÍ—-Ï~áÊ7&Ñ±Å€—u06?~5ÍKz³bpY­üXe%³Y¾SõŠßÆù)‹:é~?=ë÷áŒ_¦=÷w’CªLD§3­˜!´Ï}PòÎqZG%]´§µ´<VF™—ô4([,DkPÕ›Ì$ÓÎçªd±’±~=Fï½nMEE’ÈX'µ4ÿ§Ö(?ÓöhkZcjU?®ˆ{‰?¤{Uxİ§"7ÊcŒsä©Æe–eÖ;,‡-_z¾ôõÈ/I/Z‰Wñ)YŠ_á›<‹tÀüÔz –Ç/*Ï¿áóØ|>àó€¶<>ÆàW `kaÆæNìÚGG€4t˜0‘Å…Î“€mÊëøY‰HXJ6ï«%“È<²‚°ä Éo|Ã³S;BÕµ<1ğ³SAÎDJÔ‰JéZ”‘€1Ì‚ÆÆ<{0\Ï8ET§œ_px«;_MœyOlù~ÇC7ßö>`ıé'¸ê™£OôïÚuylÊ‘[}9}Î}´ZOœúvWÃ³‡Ÿ\7¹¦oÇ%Ï°à•nL“Nr»TJ—aÊ¬vpaH4˜d“_í~ë/ôq…†Av¹Á™(”ıº0¥#½<\BõÏñúE–hm-’. `×+Ê+–¨r,RF7JÁÎà02¬1°ƒÌãÍK¼Ì(ÇõÊlÛTÇbÃRÛC«íïS‘0çH²ÁÈê0´‹)aTÀ!L§q*Ë²uÑ¨ÚMfªùĞKºi°,œ˜ åå@‹naXÓNaŒÂJ˜@Ï½HÏ„7»:qÍ^÷IL£m—.è«^øŞ=•¥Ñ‘j­s‘xJsuŸ¦ìÙ•
-{Sa‚¼âæFp%Ò±	h­ê0CEJF-D2ã:²7ÍY±ûñ[Ê‡Û,ÒÂÎ5³g­·u¿}á¦7æLŸzÛÆÄ×ï½œÄ·»ZÛvÛòí¶ÇÈM·L¹mÕªÀ¾Wgì:é‘ŞşßÜ}$ñ¯3Z^Ïz@Vô„Õ*Kƒ<SŞ"ï”_—¹áÌpÃı,c>G2Ïè8QbtHƒamÃ2DdxU‡È!$ ‚·©"bY¸½!²dú‹'ªYÙbFŠ)ã¤ßiVJìÄÕªA§æ„*t-ÁJİF¡%lˆ($@BLÀéıô7dŸ±¯×pı7Ğ€š2<GULL9£hºP9û!fFq:(eSY$@ø€‰ì¾%
-jçU*29ÅQ†ÍÊŠÑ[49àÕ&«RTn©Êj8*çø .j·1>.7—ÛCfÆŒÉæîUäÑû^y¥#Q‰'=Åì??ô©ÄvìMİs€õ¨ırOƒ—’Ãøt@Øgıv»ÏBÕ…dbY¿Ï`ÄHç›¡y ÉÕkTN('uÙ ¢QhÑô¯I+‡y–fµfm¶>cıüü‘WĞ[]Æ"£/åJ¥ƒ ËÅ*Ú-VëF“ÍhµMÕJ;¢·ãn4©vœîÔ‹&Ÿ¤šMĞî™')4/´Aa—&&.Œ\Š‹¸2bâÚ°Æ•È„7SÕì5îûŸÄ%ûRq¹ 0qêW‚”h›a£9áµBïTDšòÓônëÁi±Ò H²Ût4êûûC×ßÖ±kıøõ;ï&§º_±ê#XXt×¹×ºq‹Òzç±Ç·ìQë >±dbâ‡?¾zÏŞÏS9ï: ô^*Â#Òš/Û„³ñ$Ì`o_…Ø ËËåømÑQBM™æÇ)~§BièÔôSóãœi§ëø;Ç•ßgh	Qò±8¥eñ7¨Síİ,cs˜©º©ÂlËÔÀ"a±oµ°Æ÷ğÃ¬P$ç§¤‚Ò”…‚Ú	=‘‚ô„™ö²Ş@ Ÿ^|r’–—©ê3}¯¶Fµ }y”õ) §0Š³/R¿DÙØK¤´óã¨ê¨uNrÎs®p²N=çtĞæœ$·=’rÕ@»zÈ˜Özš¶ƒ1¦i¦%o@Ä1ÄJšƒÁËBÍT(™•jªî°í"¢2¿¶»z™3îò±×‘ËÏèè¾ñíUNœ~ô¯w}Ò]=âî«<ùøÍËeGg—Ö•^öİÇSš?ş©µëV</Ç;_Şqôü'ñg;{p÷nÍMçàA4_53`şˆÀêAŸQI,%˜ÕË†…C(RFh¦š!“°PÿW4¨?‰0µPÍÃ+À‰tÓœL#²æXİ¹®«•¨WF#jÅ£æhÊdÃÒX†G¯UY,Õ“™}ë]ÃªL˜ÛşyûË®õ›–Ä¯íÂßâW¡ùçÑÀƒnàA'
-¡R‚R\Ø!#¯¿7Õ“à‘±½{[‚~+ğ[~½LÙFûµh"b¢1;eDSÆ¢€vÒäb2=“¹Šéa`&×.ÓËíÚíÛ/D—†$Ôóê¢)tdò¢Ö>Ó>Õ‘ÓZ„bÊèñtûô çÕz6Ki×Tš]é…ñeƒ¶pIº™ÊPu¥:†8†„ÏÈß”rúR|º/g	ÍÒy±a™óNÔŠ×³k„•Ò*yá.ç[æW¬–•½¾€‡V@	­Ša*@şÂ€Œü.$C7¶õÆazáKz¬ï$3T%²Ğ¤@zL™1uâ{ö—¹¶Aç÷æ.´÷„6vÕNìûô„6©|™¦öºÒc‹kƒKO%Õ¤?àá5£æÆF|!Öã 8bµ]$/=ÿú3/ùvÎÜµw%~8u*ñÃ=×­™3sõÓg¬ë;dãè•;vİ¶âÆ[øàìm~¶mú…½­;œDÙğ23sÕí“¦¬]u>Y·qÄÓ-·=»#ÓRôƒ^|!Mo)Ì@ŒÀA©5Ğô“‹†:”¢.³FR³ñ˜]æ^©ÀO³E#ŒŒÑhCõkÎ¤AèSk“CiŠ•c‘x™¦FÊ4Ä µ)û)T~òûˆâ¢N\°Ÿj‘f@Íÿ/­^ÚÖ¿5UrqCjE_Ïp‡ºÆ1>4¹Ş1×3#´Ìs‹½çNÿÇNÏaÏ·3ÖşÇ»LßÂ©<É§¶7Ìä
-ø@„q5´>Ú$>YŸRÊ´ÙqI “Í—šÖ½¨¦î ŠÚÜÃKfÕLÌ#¯^ìsRVêºØ~f/Š7ãxcÚZ^F*+ò©¾…3YÌZèÆ™l*°Ïü]å“GßR_…«Íİë^ÙĞuó²¿?şü‡äÍ§İ´wçò[¶ãÑÊ²†¯ø`¾ì7|†•-‰¿$ş‘ø*ÑşÂKLÅÃû=²*]‚€â]Ã†µ¹æğ%8Äëô„±Ló¬HbàÛ B#çíB:ËÔLõ'ÄRùSš>…íÀñãÇ™ÆãÇÏ?sü8Ü[Ëgi÷6¢ÕjÉBévé>é	é¬Ä.Ãbµ8X'N÷‰_ˆ:I4êh›ºÏsFVzN¤¹¯cµn¬Dˆãu1V¬‘úr%l-K,f·›2]Š;šá¢}SºSÓ Jº“Hy*y´ 9ÓÑdØñt:,ÓëLRL³GóÑl?öwtí­*o`Z8Âp<#î™ 2a/Qùƒ¸\ìzÕÃÏXâØ˜–jX¬KÏÏÄ¨åAîO]|\t¿Ò¹ÊJlÇØ>Ÿyó|‚!då¼¥=q,ñr{Ê×Y€·³}Y^£Ï•j>ÇcV§GyÎcˆ.eù<0‹[É	BÈKòè±[He!O§Ru@-Š‡˜ÖdLÕ^4	Û÷|óİ˜kwt?¼ã?ÆÜB6°à1cˆ13F,Œ™S13—3ÿ\€ab<òsé1Ÿ‰Ãˆcu]tĞÿÃ˜1®¤l¿ó•>ŸdŞ$+“Ûq-µ'¦§Æ=|™;	º,­RK@½d¹g¹—\ç™æ%säÉF2Ac$UÆFâu:)ùf32Ú°Ñ¡`N0–-fÇrr±`Ğ®õß ^ëœ«\0cóìPföL›;£ÜSºµÔé1MFO›µP0=óSTD/Ä,å$#ÑQÂ`¿£Oî¡š'o\¸ÅuÀıã›ïc4áö†*é<gåZf×õíyêº¾³¶n|ÈqüÃoŸnz|ÑÕC›®O<@S 0æy‰‘ºw¹wÑ•h<úQÏ•€#Ì«4”‡¸çrå¸1Æe…FG^!ë‹²Â…•ªè€¼q®Æ¬k‚ã
-Çi7Í5-ozáÏ²¬¹«]«<ë³î®»J½1£©+%šòK¥z‰H:Ç!r€†‘Cú2b6.úâ@d~„Dâ:”Oí/¹*×¤ÃºNr»jRê/C¹–m¦ÜRe¾6½yÉcµ5E¹p½…Ècª>P‰+İã×gf£»i ï:§Í.w¡’®®8hôÓÀµñÓ€ê´F&ÚÜ5¦ZòĞY]Î¤ô^u•¥²‚ä†rXb·YØò@nu9Ï³¡œÜ\:UmAÁ2–NZhÑE~ÛÒúˆe$ì—oÙ¸cÖÿX0ş±hNûFaVå¸«ŸKì:şmâ–wßÅ÷ıóøº†}å?%ıû§‰;?3u~«?á;L~kÿƒÆÚ	Çmcj–7_µv²Ú<[}bØ53?X¹×n»&şp÷äõ&o~ÿzlØğÎyá£ÄŒoÿ•xlgÛ­³>\±àËM¿ùèÜ'Ø„o¾¾ëÍÄ§~£(ß‡ßñà€UoN_·ùò ú'»AÉ5BÌ¯CF<c?6š-¸şGGøI3Ü„z‚š§9dœV–(¥Êa¦¾IYÇlT^ç^á(gIàñ8R¯Ì”Ú”Êÿ4üÓ¨geÖÀIÔs,+Œ¯ÓÉ ¼¬ÃÑÕ8&-#ĞÉ68E†³ÓcL€•mğ+½Ÿã?Ïğd¾ªG‚üJ0!±Š¤Zä š¦cFÕ³'ØÏXf#¨êNŒU©^>¢ûLf6ÊX¦ûŠIwBGVèZtDwŸé½÷SªÜü¹€;<n¬¦«6ænÑ´‹æõ3KP"é¤Õjk•cÇŒÇ­åR5Èí°6iô°6ÿÈ	¬‰t“gé’#jtñ‚æx*OÂå8ÄĞ•)$bHùIÃ'Ïu?¼ışûCƒs|åÜÁ_ãÃ‰dŞ|àÆ»îDÚú“Í Ÿ¾Z™µ(Ôz ±@•+iŸe‡Æ…¦‡êWéùYÅÜ|=X>îv‰ÏwèW~‘ß‘¥×[-ş¢¢ÂBäËòæ²ı~3\a^¦N?ß™<£–SG‰·P'‰ç)îyŞ×¨ÍÛ('ğcòÂ²şBéu2å;½JöôÊò4+Hg»Ğ</HgºéĞÈœøTî[ÔòİñH¿‰®\6]Ruµ¶S×u.ŞNçAaEI—DKÌt¥N¥Ïh®»Ü¼(?f$!,K%AÃ!0?e)U
-ğfŞñæÂé3VoßòòúÄ}¸ÿÊš¡ÃßöXâ#<÷Úğ€	}ÇlZŸØÅl<0íÚ§Ëó·ÌØÓÔ‡evL¯2¯ğ×m:¹fÎàQKûPû5=ù·ìF:¹o
-™Ep*¼ÒÆ÷µ:‰BTf˜–nQVZ•µmác2`:¯ŞF§³ş™e6Z²ÌYYL_`.ò²¯4Œ³·sÏäædİl¹Ó²…yÈ¸Å·?Iv˜ß5Òg’<ŠMñ°tÊjoATs—‹¢Š	aÖkõËŒ×Ïê•°i(
-ÓÕulg8 `A¦½Üş)SS› *ÑtùN*èH   [ }vj*gÉëC×Á€-¢‘º†lÇÑş‰ß}Ù•xÿáİxÀÑq¯~/•½oç_&Î=³æ‰/éóı¯/ãşô%»çó7‹·İûxâû{%¾i=œ²¹ş™ <mì}©–²ñ !ÅŸfÅoBtZ³µ³^c+½¨Í‘¹´#óijÉ“¥ü×Ì÷c†ù~Ê0Ÿÿß™/Ç/0]ŸÒKÕ*Æ«xXåİ.‹ğ’’ ‚ÉpØVÃ{g[ŒP¸_;Dsi«TŠà³Ç):N‡Ån#À¡yÁ²t>øò1üósnm\´ğêe÷_Øƒ£÷<ÕgPİ×_½+ñwĞ5üºÄ‰cÏ$;'—íªê3è›§ÏüXä‡Q?º>ë%¡Mªçü‚ Ó!†¥ˆõ~		:ÊYŠ¥B7†"z¬şÿC`å~×¤X(´:MdãuçNGş]Rû”¦¦¡SÛãlîùÇ˜Èùw™UÜÁ]‰Úç†]TÀdWÃôè.5¢a¸ ™aÀ	€DˆGú/ú­J©9Ó´&ş£ûb¿‰uÿ¢şŸN¥jhÄôï}ßÁ|rşKÒÖ]OûİwW÷tÍgŸò ä?[U×æµ“¦||­`Å&7-N’‡üDĞ íÆ¼Óod‚~^q8?/¼YY~“–à>­E³ÁéL÷‡4ì¥¿'Zòq~V8 bQ EwxÊ5=â\§ÄHºOSn=i™˜¶ŸšsˆR÷Xz òú<>·áå°’gg‡…<6Ês²‚Èa²áb›5 ƒ½./ˆ}ğ¶Í…_¢\
-”^‰¥-«Ë|(·ƒU™g¾Dƒ8œºŞT]—Bİ*à33œÌİx{Û‰­í¸ş£­ßŞ¼nÿ¼ÕGoÖ¬Åä[Ï^FjŸÇİŸ/Xx _ûÁ{xaÇŒÎûKç·Ô\5bİÖc‰ŸZ&Wc3ĞãIĞ)9š,|@óûGTÕ^Á2~½¸M|[$"Gˆ$€t:Î=hVğMS§ iIZ&|\šõÃšõ‹·°HôŒîU„›ş(¤ğ"ãHËOÀ€†zC“a¾í×èŠÄ›{¦rS:(EÇHL›È yŠÆK4E„ÁĞSÂ‚òÉ£ä—£G»yî`÷ÓdÂ/ƒI{wÆ—/A±ğÀ ·öQù!t2¹½¦¿6©Ü^^‘ª‹KSuAaªå¥ê,ªvyR“ĞE¥"ÀmävsÀ­à´m@ÛPbKŠêÑgè,â,8¸1\jÖ†âÁ•ÆÏß2øù.ƒŸT%åñiøyœ}¯ñ"<`bÃŞpëâÍbİñRètÇróKG©‹c¬N~ÅLÖ|¢ª2Ìà‘Åü:Ã:3¯×$®C¢×‰=ªÄúMz}X…°D“B´gRfREJiH™nzDÕ’ÛR<`Å«j­·6YY+#mÚ2¥¿Íõã´^fÙŸI—oN¨KKtuEjÓK…¨é¬ª„h©îp¿İºùS†Ì.8Úøòm/ÇÛ\;–Xx+óóîÎ7fJi	¾7Šò4N¨~&§:*èûæ‹•|•x¥8YÃ¼Ïè–ˆ§˜S`ˆ¨ĞÌc·måe¿8‘Å•ì{,]Ñş¹ª·+˜ -Àuh—£z´ö…tÍÒ:K«´[ôø§j7´™—×_Ğ»İıAxõ¢^9†eœhã8ØâÁ{çEq„ÅD'	H"AßIúª¦RoãÚ¸#ÜçËè1©T‡à·éöÖ¨²ø5Hÿ¸`vPw>ÍC]İñæ.š9¢:)F(£èAêĞÓÙs¨]Ú| NPbBÜw¸ï^pß©oıAMc*¡IwÎ¶ËfŠ¯³ª ^1š+Å¨Tè)$* é©š÷¤}èÜ¡YŸxëå²tËñFA8>İï Ğå)Z%KTÈ±EYÕ¥hŞ— =¹ği¤7ÆÍâDÊı8ˆáOgŞ|”|€uİ‘Û’¨û‡³  
-Éûİ/œœù6‘zbÆEÚºÄ¹ªŒ	hA	4ÕIQM:Âü×Àÿá4ñÿá4‰§,JHƒvèàŸ@Pÿ¹KëËƒñ&è‹BNgæ?ĞšŒ³fã@A ÀÑå&’-ô4g’=ÂDĞKF$è‰(ñšü*iáıe¿&¼
-¢“Êé±ü”ËùKNÑiŠÚ#G”·ß>B“C‘HŠb(³*[§é$^+­dµ’ÓJr\ˆBDs.ÀlR›l¼‹Z©ËÏEY¶¶h€Ãr@´T˜´‚“„àš	à£ÑÓ»i€v“Cd² ®Æ©†´Ãg İÑIÈ¹àwÍ8ÄRƒ‰_à¿HŠ%½ê
-DL‚xv‰¼F~P)‘‡˜˜B6ÏĞËØÀ\Ã.1Üd\k$Â	QC•qÆÔ©Bá
-£ø yˆÙ¬Û,ì`Ññb2K9OÙ`(å y”iV!½(î7J§&K‹…X’È€ûìåB'î£Š²^¨ò
-	KaF,ÁÒ	A¼Ş¬hš¯`¥“Œ{1À5q-˜²£İL¤›®7ŒÇ\ÀiZœ°§gçt¢öÚØ%x –§Â¾ö-x‡
-ôï… ı7HNş
-<ø"É÷´}X›ç
-4`Hş´Ç(Ò£é…ïìF½‚ÚbıÕQcYµî+†£é‘FˆòANi~ ;œUÕ8f‡°ùAœ‹¯)u¸+ñ$ÌJŒÛhàşú{®ª˜9ÿË`öÍ_+ÙÏh²òèûlêã[öX¤Œ¿!¸d‡6/÷µ¤@ÀëPºÑ1Œ g	Ñë–	ğ<—±º\kÃ¥d	œÕ£1t< á€T/5Ió¥‰“ğ«5çÆ ıw6ûŸşMƒ}‘IÄ#šGÓ|îFËÃE£kYFuË$?´¬€i*•:—@…A…áÙ?8*¨e)°,ªKÃàın ËR =J­ç”BQÑ›•îŸÛo0+fh§àO{z”.¾Hx€ˆå˜úYØüÈ«9øêùl%»ÈÕòkK*†şÿ'Ü;Èˆ¼èµŞcÂ6Åfó:½^–UX›ä”¼ìNç~ã+FÆétyI K5°pª®A?^kdàœäçï½ÓùQÜ~†±ø%½=LWÔSoƒ’A—ñtt¦”"_GıŠ]f†MG	ÔÔ§%g™Â”ŠüEêÃíËDş©Ğ?Ñßu—¬ª„ğßªĞü&S5ï½ZAåeÈ\A üGSğ:\õ&ü\GbÿK'w¼†³Şÿ{—~sÏï“7ğ\üèÑÄS–Ø¶ï5<á·‰'pö¶cé¾Ä—©¸Ÿíş6 Ú«öšfc#Ã”a¶k”kl¬$ûAË §+÷YÂ‚–k”´şMÇA‚'àÁğçqş_ÃÁÿŒfİ³tş©9Ê@õ„)ï‚-ˆ§‘`ĞpOüN
-ï­»şŞÆï¯'Öá›?ŞgUâî Ñ2mÿÜC‰îîç¼~ÅÄÛí†ï4$ïæ¾Ş±£<Sİ4)¼5LÜ®j;‘|l6ÌlÙ¶_Ä;#á~\ÌÙ7<œîscCáyÜÍÌ2n=³Û„¶0O¢ç˜wÑ»/Ñ—Î/]AE\?s÷º6‡ß³y¢p…#ââ”=(4,<Nh0µOğMÈ—=>0>g7İ>'|sønßİá\‡İ’ÛAÇíõF]"Uã².›«ˆëË±„q0º‚°ËÁ!>ÈX=¡;ˆËõûMrı:½'luQZX3¼kÍøÎVÊÄ”ÖïR@Í£t±%@QK)
-†ACIZ&iü+¹ÿëÎõä»jµV:¾uF‘¹\y]y=Îh¡T37/ÈK-Ï¿(&¥\G«Òìm¦¼^ÎgÿµvAô±GŸøı«‰Ã»Ûğ ×)ËßĞ}fÇÜç€ÓO%¾ÀŞgN¼fÚ£ñÈÚèÍ×Á?<…§|9ñÔ‡ûŸİUG÷bñ¾Äû	¸8ñ‡ü~n ùvĞí»€÷](ŸWƒÉˆ-U¾	ÙÓ…¹Ù¬^[ş+h¥N+siCQ¦-Æ¥€œ¤`éL~ÑnñT@}¶='¿ÂL÷³ò+”tmJ×pşƒö¬pê<\¯¤kz^@q¨oh`´4Ñ7×·@“q©iµ¸Îô€a§©Óôµñ+“~NÀl²™Í&³IÖ[¼$èqˆ¼…®ßå\z½ÃéqûÔ„hËÍNÌÑ¤Ø|`üaã#|f¡;ŸP-ØÎÑÂn^K2Ç¹ós[r™Ü×+Ùüÿj‡B4,ø·DOZí¹O»ºz;Õ$<Bgt£%Ú:ÛÔ2[®gEÿE”RUQPMQ“Ò×léKÍnÖ|#X;j»dÍ¨ú¢
-8ùJN6l=†¦ñ¢tµÓá´†˜Ş”HHS(ÚšàvÒzì­eoœ¬+;<yîèØÆ‡ıo_½ùêH”rG¼¶ô‘÷²òr¯^œhÆ}V­¯‘tİ‹™òê¥WÎÔÖ­OL~Åş•;‰J‰]ÍŸÂLa2‹X6/¿’‰ú0CtÃ³eÌœ?šiÔMÌ_p‡Õ¢©'ŠïÜ—Â ?„4R¤.Ny œòi´?˜B†p.ÉeòóªL¡yƒJ&Æ…Ææ]/Í6Ì1N·Ms-•––™nQç.Ì[Ã´JwZMw)«soÏ»×°Ù´ÙîOûèÅÁ°ÅöèÃ…£B…-ëFÓ@¸ÅK½wx‰7Ïa(öççá<ÎÁQÅ’š·òëı~£Yºèˆx*F«¸6U\Ò•úzÕâ¼\£Aâ‚¾,¿WĞñ,Cxœ—›ÇxÎï-ö¨”í6€õér b-¹§yW
-àzÜ„çã˜Ç¸MµÓ&iÓĞã¡ú0*Ä…Ôpdl!íšş®ĞScÂauÛè)K†É-=Óc–1TÜ}ÒÉ¾xİi-ËĞ¥Í”\Há+İñõŒœ£#2;µÇ1é,I#Í>4_àbĞ…Öj?)/KçŸsµG^S‹ŒÓy~»Íé`“R}ø¢aÒk·Ì{vtıÄ~‰ëGÎšqë?îâç5ÜAÓ®mÛ£5øTCË²5¿>újâŸá÷•îÅÂƒf„œ“#ÕOL›÷òÔYo­4Şy÷ÊkF”—Ï)è·oÉâ}“ZûP
->ÁAm.òÕÀ? i¯“Ñw’…íÔŒŞ‹| “ºœ
-ã}8ûZ•4!¤µÃ?2Aë5q>£©à‰ŞQØÿĞÅñ«öğr÷éøE{)•ó×-Ğ¨¬‰,¶5áå»vıòÏT·ƒßGóŒ6tJÃ¦¶Ax]`”à?W°ı„ÁìPa‰éiîk“NFÄÜIuğz[˜d|sÒã›%äı\õiÁe<àÀG½ƒ49æ;ZŒÃ %|3¡€H/¢N©D1Ã-bJÙt@™R‰bJãvêš_P‰‘8M§“U)?Pós"(ËÍiÿOËVi‰+3Ûttjâ×wşøeşÑ+wİòŞ~îàù=Ÿ$Î?q76|ÃŒ8¿÷¥}×Õš¢oøãÓ5åø²ôªY‡‘ ùu"âô‡	WòÉqå“ãæòrÀz­6-ïUsK8\„
-˜<±D.•›ä;„;ôå#òYY
-Èõ2a‰$ô‚3=–!Œ†[ÖÖjs³ğkQ¯œM8LB8!œšú& B\:MÀÓˆ ¥)¢õn6
-°±j jAtÁÈVB=bpõ)…Xt#w„;Ëq®k—šv¤âÑfúİ\Jê90»ËUûoo-HOÛ ®Ü‹L@‰¿ïÕ[0­ ,×(µ°†ŸpY•~"íÅ š;NÉqy*š,Çäòî×ş„oéSŒ×¿Ò}"’÷[æßt[øË`Šs7Bº%Ô¿À©áB6ZÂ®(ª2G-U®!èJóË•®4ŞÜ`ïR4¥©–+ØãØ+¸
-y 7PfÃ‘¯±Oå¦Êsì‹¸EòÍvg§y‹ ÂF4:ÖÖjTsj”"ßÏ°Gx _NÔŒ&“l³Z,v‡Óåw2ÖÎ!W€Ö²ÅLku‚BOÄÑ ÆÈÅ	‚ßî²Ùí.‹¬×ûí -fÙd
-(f›¢˜-zYpÙ9“Y¹‚.qŒK1™ôzA Ğ'—Åb6#Áãtz”Ëõx$
- J;l*âğÈı:%êvwâ;÷¤œƒ¸Ç]×íquw{Üİ®«MxæÒ÷QÀ—úégÛ3 ê.N-\Z$Ñ§šA;–..€Ø& ¶™ò„E¤‹%S‹.p@:]a„#í²Ê©5)¦X†°¦ÂjÊZC˜.'Àø±ÄÍ¯~–ë©±óÛ?ùŠÏü.qÃ¡Ä›ù:§-ñ:Èjí›şšË|ÚíIüíŸwv0/@0_˜vå¯O ŒÌş±’}j!Ø$7vH¤ĞRh­ÁÕLP£¯1ô5VZª­¢ÅJÓÈZÓ¹cCº¾8§¬^O“ÊLÚùF|£DÂl¡®@*2†-Ul_¡¯Dïx•0†¥	Æ1–x;[˜#Í2N³,f—	Ô3¸Ñr£uÛªk7±Â‹–WØ×…÷Ù„SÆ÷,_±__ÏXzñÚSv²L±ƒ–’@K¶ŸÚ)ætIFv›âÍ<õ>¿VRxD —Ñ’”Ê`$SL~Öë1}¹ÆÆj2XQf‹Õ*ÎˆAbd«(a^!V½hµR/VaˆÁ›,3 “†«>JìØüU™ÈxÒ‹q£xDdÄNÜ¹oRZıtª"ß¡*õÊ	…Qà"U ·Í~4HÕOäês”kã®/İ]ñ®8 ãÆ/áÜµÜ%LJŸ™€ÉDù2&»¸Jñå±FÍ½MÅ¹=©DÍ­•h2ÅÅÔ¥uy£ºòÀµ¦*–.%÷F…o”¾7g¯&Ç¨Ù¾¨Ü_6ƒÑáŒY-gâ„Ã$ÑMoØr,QIÎ
-öÇ(+“D
-
-ÉV'³:á…@—xâŞÿò¿A]–ãº2#zR¿ÂâèPŸ8ÿdw7‰œMlÈö±'6’óä·‰u‹këÇãÕİuç&Rqe½?©,ğiû%ãÙû}_†íƒûªİâ¤Œı•j€uCÁĞBO£+—Æó¨ı ` ° «Eb‰‘‰gò3¥Oy–2/èô<¯ç½(ÓuQ²‰¢Ä3¼¡³ƒeƒéÂ¼,ñÜ!,u·ªEà+° ÆNâRõ²~”*¶ˆ8gŸj$9€˜Q#Èƒö©zĞ§¶Lü¤Jš‹$§İ¢/Òqí7Ó\õC*CG—£w§ª3ÔŠÑ÷µ˜SJpmïHD »ÆiK¢(´–.„R Öæuå£K Y/³“ç“<§-<nL­·£q“^›ØæÓ=n5ö1h¾@@3é×ıæßp°~Ğ×bßİ/’¹L]bğòå7âİçÛ»ïKùb…à;¶it’÷XŒ”ñLsÅUøJá*=#
-’>câŒ22°ä—Á:ùyôîXm÷±´GcË³z‘D1œ¬(ñÏàv0v‰$_¦¥q;Ô,¥µ•…Ÿp~O$Ñâ-ÂûèâU €éJŒ¡r­„%#‰Üê‚í©;rJ—ÄêÎ5Ç”ÓÊùõ1sTãoíÑòf*ÀF%m>4jO‘h³Lz’ŒbWJŞ§ûÜQ’£a"ÌJ\UM=X¬ÚÉ÷õWÿë9ÿz#³£ƒynêĞ]»Îëfì‚~Ş™˜E\šï=X°L…ã#Hg>Óñ/°\F|jB[¯'c©Ûı¼ğhú•N4µ›y‡Sf±ŒÕ´‡Ìåö;ñ]§N%féFnúùÔ¦­.<w?\ÍÅcÛƒà¨¡hÄpKb£š2óÈ}'Şù"ùĞŸ~â^tşã{N{à>1ş¼#ıÈ=´•Ÿ˜…;´qÕªN–‹èx…!ğ_x<ÏX&OG§§UQÛóú‡'hSˆÿÃ€p°²ÜªâÄÂS§ğ]‰Y›øüM´*²—¹ÆÃ£ÉšÑVí0"Õ“B	ˆ*‡ùÄ‚ÓT'áb,Šaúò,¡†ı˜¹|Œgé„Ã¸ñKx%¢xî‡s§Í–şÑ’”OYÒÕ¥Ğ4CèfM-üş |²ïGh:xş3è:ÂÉ?'fAˆòW@§¸–¾I¹Ù—_´4»O)ÌÍîLÌºí6Ú÷FöYüGî(ü¦I•˜§»‚¨&sh‡š`W=wE=®gˆÊÔ#Za¼€N2z/^Ãt’¦vâf›à”biDİômPÚrfMQ‡˜rüÇ{¾ú;4é¢¹Ï¡É¯Y{*@Õ¤Xí¥7è‹ÜOQ¡¡¨(j¨²W{û)ŠâE³³ŠšJ[k
-·8öì4Ø2³ôùÚ»(ô´ûÙ‚ıîCÇÜ'
-şdÿ¤@èÀ~]›iğc±\X¶ZI=’±Êvf»"½Š*¢l´×öª^ã„ÆÈtaVd‰¼V~]şÙğsÄ\]aÄ¬R’[á,Ú\“
-ç’B_‰±Ö¸Á¸Õ˜4r[»ß£œ~Ê·™w¢œSíôiy£öœ‹‘§ÏÁ>ÆÙIİïÚdóù(ßS=ZX:(_,ó1Ráde2â5ÕœÌ¥1b:ó·TŒ˜ËR.Í¥k„èÓX¹4ûGÇK—H´¹\­¡ÜL¼›ÛI®Qù*}v9.ïsQšM¤ù…pgò½ıĞ'ªMùøC¥Ñ#Q²-Š£NÚ·Ëéy®œ’Ü—ø<ÉækyÂµÔf@x—–³ÓãµÔ:oÔòwÚª$¾OÍE¯& †ˆ( Â´'{ÏXwäË/i¼y:’y,:s}s*5íYÁ¯ñGÍ©Û4UQ­}++òSä/#ZîÂa§¯
-…ºR>õ\ÄÄ¦˜½ûğ•¯ªœóá\>hİŠ¥Ym®Ş¾cİ³õŠŞ™sØç¼îØ¼‰esgÍ|<œuûØÁÏ­¾zåÕ6£Á“›'ŞPÜ¿±ÙÕ|ç0uòĞŞ7ıuuÿüIO)¨+¹ªéšıoÔòùk€§é¼}ÇG‹ú0ædS.WÉâ¸Úì¶l’ã+÷]á›Ÿ½1›ïk9báá¸74˜âk=³…ë3M78nğÉ>%èüĞı…õoÎ¿¹ÿ’õyv2ÛàJL%¶R®Ö¤rÃMõÜtîÃ¬±¿(²b7²`Í¼>ğuD»Ï(¹rß–°"©R“Ô"±©”’Æ¥’+=işC&‡|6³â%õÚ‰>6ª%Û)”PŠJ‹°¹±©?-RÎärãxnÃg1›kñÌ`šb¡l‹éc|Y”Á°Æ,XKp`e¬1õÉ;(i—:hÓØ¥-Ó–c·ÿÊêKÒ”/ĞUmpä´Ò}á`:õ_«­N9ÍPs¹ª¼ÌOì
-
-åä36çEOÃ?Ó±`Ïu»›ÕÄ?~sx©{Ï’çŸZ¼äyî`÷¿6ŒØğÆÂÄ÷‰÷Å›_{çñ7ß~å¸fOê“_3] ³<xB:ŸQa\aÂ&	ÓePóéÿ°ø$ËÇJØh×	tü:mü:í©3BÇ¯Ó¸üø;¯¤òuÇâet£i+õ2Îö°p¶v6Y›œ“‡™-†'•'=²`p‹³É,f6·Xoh1<-ïÓï÷É²C^#ÿ…0ÆœI¦y¦&Æ„AÍ¨KKµµYMĞ-jW?Gg!´3™$t¡>èz®QĞtTÆ—+E²Ácºt’HÕès•FF•!>{î	ÎÖÕêˆÎ¨Í>Šô"¦bu}¼ÇÒY5ºö&µqAúµ£Úï5]ÎEºdV%š£%Jü4üiÙI \#v¦ N?‘ÉDj/ôŠíÉúş…?.øæ]gïv¯˜°îÙ'WÍ¾¯v¾xgañyLVîŞîsıïN¾wô6*“ƒfŸ¥ÖÍã±ê“"ay†
-Ã@Wi«ô'cÄQ¶Ñ¾d*7M?ÅÖä;’ı÷®õ÷—Ö/mß;ÿêşR“=GvvÄCv˜‡J¯®7É5ôvô%•†ada°mˆo¼8Î0Ãğ%ÿ•ã|Î¨`;c”È¤¤3#JFr•ÓgMyŠò¶+fÕÜdn1ƒpRH‰¨ÙBeÇ¬.*¬frYY³–,¤7)ÆÍ™µ"fšÚ»B{ r‘%÷%İ	İgº¤¥$¡ct~å4]­ó§XQ#›fštšÒ¹ıõ¯æm®ëê¾Xì´W;ÅNk©Aº]4ºŞ!XyÉ4t‰ÒÅ¡ÖL;¶âİÅ³ß¹½isI{wàùÅKÚqóMÛ×<¶ş×'¶b¦uäåÄøË`byë—_ùğ­c”fÃ@úAÎì@³Ñª3ùìÅ¹¸~¬4™ÃÍÓO“{êcN«£(”åÓˆ·œâ~ù?í}{|ÅõøÌìŞ}İÇî}ä>ror7{ó¸@	‘lx’BxK0	„$$á¥ˆ±>ğ-µß*Ú*øøYµVB1 –|‹ÕµÒõW­Š•úU[*íÏRE“|ÏÌîµŸï÷óû·793ggggwÎÌœ9sÎYß™T~¼§<4>Rå™“Z™ï©-ˆÔ{6¤ÖG¶
-[SÎ3Aù±êæù©”•óGÔ]Ú^h(":D =6ÉÏ`4 İ5?ğÂè	°Äı»:“N,œI@¶ú•sòKºØ™¥ªX¼„ÆF}ÕFqÔ_¬e‹Fv~I²¥ôQ-a-e°k#¦7J[j4W\˜3xr®SÃ3GÄ·TeÒ2ú¬ÜXaYMZFL›,9ÄÌM}Ÿ˜Á$»8ƒYâÜå‡
-şzğã¡O±ï¯cşê#¥ç†Õ·¾Eæ;&-¹yûãxIàá>vïÀ¹Cï}¡éû­Å?¸qÚÚGŸôB#vÁœ8€FºOÆj¨04.d„ÚB?tüÈù¸SJuæ:»C!>D)’›-I“œœC(8…$|^²Ç‡}Ã^ƒÄxÄ‘»0SNé?‰ÍOD$Z²áAJÈpÂ@±º¹l‘›I‡*°–º·6
-}ÖFá'ìÕÃÆ˜ó¥şá³ÌÏz8zBèVPr=œle\ÁlO-7—ÅÔ7O™ÛT¦öinA	æIšì	#· †q›.Fa¤´Ó%D1µêƒŒòµê=¤gÏoêu›¿ST´`úk¯q÷İ¶q}ÉÅ—zîW.^¹ê¶¯ÖÀ˜˜:4ŸûÆµµn5VÚí6_=æû}†OÓBiö¸¯ «Ì>Ñ7Û~±o‰¸Ô¾Ö~VùGŠklVAÎ”¬)9ßÉÙU°·@œ˜11¯²àbûÅ3òe,ÊkWg¬Î[YĞUğVÎGÍú4Çğ)ıd_nÄ+²w‰¦£qìMÒ…Ğ1XNõ“«"[$¢*32#ÅŸR+VbÁà± ÖF`e +À ÉÉâÆØŒ±F[€16ê8‚¥~b26š‹:’°[€Nf3ß*¡Ìhöaõ5õ=uXå£j¥Z¯:6fÔTÚ¶j&seÀöOL7(*ãnj(QĞ™A\bî(÷Ù)í7xòõ8rÒ2š>inƒl„×R€šl°idi+M9]`BRw´Íıš}ö¢iWßtáÍİoŸnùÍíÏ]ùhãÛ{öÉ½^½ı±Ÿ^¹õ±¥©ócEËJ»oÅïìÆø¶İ]_­ûüµ­?áò3pø•#/¡ch'BµéğaXWú¡ã§J˜_#6Éñ¸Ü!'Ï’Êa±Ü·³a¤Fl¢Ï®8b²Q<±dXÆ2ö³·Œß`F4¹,ôÑ&éòÂÍÌiØüNN¥ùd&+bã|´IdúŠa®E¨;>s€©<Îe^’‰%İşÓ~Òæßëïöûy?ñÅLe2á4]÷ëĞsNP·ÂÃg“Jšg ¥|RY~”JÙYsNˆ–„M;ç¦Ìœ7JO‡ù<cze‰Q³D–ÌDlJH%Vltº—s	0vJ0.•^‹`P›
-õ¦s%w–›5£âŞÙ·c`óSÕ}›ÖÏ»½¦…¿kù#?\AÜyÕÂ;®|ÆäMô{]LÇ^D¯—Ëijä]ò^¹[ß“OË"’£r›Ü%ï±’NÈÃ²•a–%ò„“nF‚MàAŒÙ¿‡ßËwóü	^àOóñ:xŞœ/“ÅüİxF7^¡wågã“œOîuòt)”†ü\éBêµ3ßå”R£½–/oß˜`vë@•›úúúø?¿öÚ—)|üË·¨ÍèCCóq9«³½nÌàm1Ûd¾Øv£Íl6‘ç	oó"ì´Îçàİ6»HkhÄˆ[İ=€QéŒ)Ê.;Ú+í5vªğ¥´F–J/[,ØÙÊÒÎV'Z)»ÄÖ%llÛC^ßO3fÕlS«—¹•„oD•s˜JÇR	27nŠ‹wj’iÏå’45.iJË.1ŒÌAİL§`Óóİõ¤ö½7ö­Íœ-ØW\uÏ%üÇ¿ùÍWİëºä.¾îË½/Ìi ãú÷9ÕÑ'õFX0gWÂa™Ì©Îÿg;#prÒÔÒTÚQ’ˆœD˜f'SúYÌmQˆGĞ½Lš|º×“C¥Ë§û öØXÛb9m\)ÏÛx¡T	M!ŒQ–*[¸MÊ[Ü‚ø¨€³„¸“Ê„Ir¥³ÆYË×
-KÅZùj~›í^ùEá·üÂIácñŸÂRŠGQlÇªİ/Kp KRÌÔéçx>fêù+ĞayºÙÊÛèŸİ¾«†lã™Œ%S¢G:[h¦*â.˜ÙcˆÄ`½ˆp%ª‘Cí+Æ³±ÏZ™æ ¬'#ã lAØâ…Î÷3f®İÖ¬©™öÃÆ3Lû!qN—&¨2*ä“jşÌå04»TÁ±Ğ;«e•¯çˆtReSX}˜ÁE.H+“¥´´
-ª§ß“FÕõ÷è,ÚŸaùÿbº¾‘µ?"ôd0¥Ô?ŞíÑ˜’?DìÈÁ¢ıö¤®0íÒ[yŞá±äóÃİ|¾
-PÕ¨ ½ø/ûÃfv¼¼Ö”PµÓ€moˆ0Bñ­Ã‡ßzğÛ¡¯ÃİC›HôÊ¡Ëh¿¼‚R6^?8`cŠö”N2|J&˜ñ¸ñfl~aÀˆÁëFµEm{lïÙøNÛ¸¨­ÍÖe¶ñÀÍÂ™–Ä}
-Ìlö < M2šÛ~Û§âöf[›ó1ÉšŒ%Õ3†‡“
-ïBsùóye^LòÌŒ‚0;¢?J™ëú˜yùâ0gÊÂ/QîÏ’ùŸ%ı¢ş_cİYãOò'å÷Òm¯ÛÎè$ éYr0¬Ë—•Rè”BÄBVjHSÅğ®ØŞ‰sÅv¹±›gk6¦èèfÂ:¶fó1/3ÌS&­¨›°•ccn&¦s'õPİI~w?^n8‚±]afÅ…GŠ³âÂÔ.ÂM‹³·d˜-½Ãt,±—sØA'åaZ‘â¬>†0“®Gi_Œã"¿õş*9GşÌğ±W±Ù.sHfÇúñÖŞ9°)£<9Jl3Jàƒl—rc»i‘Sibw`´M¢ËáóÆ}w{œ)Éµµx¡Şö˜ŠR€ù>b¯k6ıâ~°èÑu›ï‰î8úÀ½YuSÚş£oiÃw®-çã?˜»bÕÒCûæû›W”ÿà‘Á{HÏÖ­óîûŞàï“s®¡¿øñÕ†×Æ	^ò˜Ö¯}Àı—÷4wÆ+ğ”åV@‡Ù¦áİÚ±à‰àp×%ŸËç÷Àœ~§ât9\ÙA6Ï
-²9—Í¶ìl¶e™mÙÙ °g²”Âl¶eg³-8şÂlP»bIäÎŒÚÙ„Îáß>7È¤ótæ<$mÁ½Áîà@r¤8ÅÏÆæ™>·Û2ãùÆ	—rÁ„Ë=jÂÅ[#qÀğ\8›`î…F~l»„IwG§&˜áSô‡wğÈ,Ì/¸eERD…´¸[p…±ªx¬F¦&£)f­lÉrG5ñÎ‡6½³òÁyšÒ—¿~VÇùø=ûf´Í)ºz°ƒÜØ²¡ê®W-»òéÃñ9ĞNÂë¤-ãØ0£^ÏŒŠ…Ø	¨„3…YÒ¡VºBh’¤­ÜSîŸœ¡U{ªı3‚u¶:y¶Ü³Ü¿ ¸Á¶AnĞ6x6ø‚[pŠ,Øœ—q‹l‹”ËÍ\£­Qiv(/ºiø²ÃlõfAq ,2%L
-`biñ›®Ğ,M†ŞìXÉ8#Qu‘Ç¿\‚¦_BÅ	€»²‘ÃE¾ÌƒbòFa-ÌÄÖ¸e1ÓFd@‘”!4>•Š,'ífÛiËÏ,¥ø:b!@e>lßq¡m¡¼Ê¶JæéÛ‰fñ2§}Èrá7zY4ı‘›ñ6ö_õç[ß:u°gç=½7ìì!^œsÇæ¡÷_ıówq:v¾òò+¿ùÅËGYîjâ3 =(¯2îphc´‹´j¯Ô»uÕóYiE)EiSÓÚô]ºT(ÏÌ×J—9êuáuÒzG“¶!°>< ÿÎ÷NğÔß¥ŸôL?¡ëş,>¡%R&ğåÚÅülm™ö'ûŸÓ†4»ÛÅù#T„.ø#.;r…²)XSe¥Ò¥ğ:kDİ°Ôì>4÷Ò•`Rí.9©±ä2Åé
-ímYL¯{‹I±'†Ğ7KÎ“sm”À\;O`~æB9ÛÒ6ÉæÑ™¥A|Ä<)0¿P\nªÊ—––{“ŒÕŸâc.ÀrÜÜ¨öÛùHù]ko:¶nÓ{W-»s¬ûÑÍ[òãÎıCM¶ço™?ÿ¶áİ}yëwÊ¿äyõ…—_ùè›´g5q' 5Á;ì$Aòƒ“I5Ùæ*S*CÕ¡]é{Óm%Ş’peútïôğBïÂğjïêğÊô®ôãÂë…Ÿµ<’éH¤”‘	KÈÅe¤‰üŞñvğÿÇ¡Ã_óN_jÄ.º_„‡†¸Š•²ªXSu¥Ú¥òéL‘ÎZOeÂuD¡2a„Ê„*{™2q‚ŸÒZ5-3{%ãî¯KY³ÙXfr‘É!D¿9ù5¥viéçK ¾AÂ:øYÅ×mÄnK>Ñ9œ'[-È¿gñóCŸ¶şnÇ/6>4˜ñäÖG÷mŞôğP‘&ÏÅc±¸wèºGï8;ûé«¯yéø/™{ğ7@ã¼íâF¿2&z±Æã,¾„ŸÆ/ä×ğ¼ »%Y’^·ìDœ„ílP EÎİ%a)S÷b/Étûú~dÆ÷¹áõº3:o^a.ñ…QSı¹™/|m‰R[şY;õÌ@‰S–tç‹´_ÑïQRµSÏf6åj"¼.nxhJSåe—O™:uòå¾t>şàÆYå?Î™Y¹²}ğ¸I‡Êá¸ı@‡q\À¸ŠÏôe–Ë³åéÙK23·ËwÈ×g?êıIÁÏ9§HÆU¼°…ÉbB´"¬ë¤:¹N©³×9êœë¤uò:e}c³/Ş—£Ruêì¼‰ÙË”Z{C¼!·3«3»+ûûÊwåŞSğƒq(;Îy$·7ş‹¸?79#ÍL"YI$;‰äš«D+E²’HvI£êTô²eRNÌ¡ğ©z<…·MK¥"¼ÌPÛgU†jB+BûB¯…5µ†ŞñÑĞ!zZ'z“z>š]£f>>¶ëOçû>‰)w¹K0[—ÖœFÒ")"onH3Å‡I!Ä‡†—61k¦âÔìá–ÑË™Ü6h†tÄ„ØwB:½2¤Ó«Blb’ïP?¹¬GÌÎ§ß‹”ËÇùô.ôŠü¤EI~r¬ò	ó+šŸÊn•‘“_²²h ˆTu‘"*ÁÏFAsŞË:nRØ;EèèÌû)}=[eLXe§ê—8kèŒw0Ë_KÜ˜ù^ryo‰éa '” 4ˆÚçZá‰ÄÆQşæX‚:¬ßÈ6Âéš†*òÓhÄoGÀœE9cÒ³l¾‚¸[óh^2zÉ¹bÛÆ@îƒÃWVef9RÆ¹9²"$ø0Šjit¾•8÷E,ëKX×^{-Å’¨hùˆSåœxÎXB?Àó5€õY,úÒ¨ìQo¾jûÖ	±ï¿xoMÕ¤üï-¼úùeînGGÓöu~aøúÃ÷,izñê×~/Š¬ooœ~QV0VtÉµsgnË&f]uEpAİ‚Ò¬HšWÉ.®Ú^·lÏ¥OÒqš=üw’o»¨O…º©ˆ—°ÏóUÒÂ;œ
-æ_“ª¯oÎ®j™(;=1¥òŒ•b›Ø%îyó§½b·8 fViÙW~Æz‘HØÆ­¹.³Ëâò,ëtfFßÿTÄcMĞÌ¹¥xˆ¬CA<qÿš«ìC)ƒÚIÊåOU²ïÛy¨0ŠyŠ„YV,`n¢Ñw)ó)Îôí‰–úŠUÍ×_ßûôÓŞDnúƒ{´)‘Õ·a±yèöÛ¿?§ •­ó— ß€Ç5Q*İ}‚<Ñ½~jŞuÚ(öøJ^œ-yıìõÛ»L¨Øè²"•­Ylµğ0ñüˆêI€1ğÀÈ:%à³õ–T8ÀºNqRzğ@ æ¦2¹ ]¢¤N%m©{S»S‡SùTGLyuĞ/èò1ù„ÌËÉW‡<òê°¤Ò
-“E3ÅH&fk™	…å¹¡óDTøûõÅHÅ Û½¬¬HºşƒA”Êk.§ê¤ºêÔ©,HxG9%·)
-ÌÏ¿ÖTµö7sâL8ç¾ƒ«Üşúå×hö>»»eşü;&÷ı¨oÖ†š	ä®ÁŞÛÇÏœ¿ğÎ›H›Bû¤Ry>´‚?±t6	)’€…Sˆlf±]˜mÁ"™`Ã(Ó]¦Pït—É°à,‘h@€×õBŒ­X¡B9=£åBÀfŸrf¬ù!€£·Œ¹cKêÈC¹r\)C”Yh¦²/!µÒRy^Cš¤&y+Ú‚·mÒVy‹²ï$7r7‹7I·È÷£İò÷”'ÑCÊóèq¿ò+ôå-ôºòôò%úL)€ê(AäWru¹ZƒE¶‰:KIò#ÔD “
-Ú©Tf˜‚¥´ ilRK©ÂR‰Íæ°S¡w@€W¯&PáˆÁH©"JRLV|²¬ ˜iI`S¤˜f‚¨ÈÂ¶BvdJ†a˜ßøÄá§[—Ø 3d8ÓşÉoi:•\>¸<5xêärËñìˆ„Ñ]v¾cªÛjé'û™vLMß[ŒñSCÍ?;‹98ÔÂÇ¯¿¢uÑfrë–®ñ3Ğ?<|ZÒ?†‡ÎP2ÕÂk­qœ}6ƒg–OsëóÄ@ŸËÜ €×+ÅÜ;VÜF˜aAz8L—ÓáÆ„Wx·bIªLfç¦´_ÕŞxU;Î\eXÖ¬~ôGDF¡çóy
-™í¾Ì}‡›sëæ',Wô|qSÖ#G3J´Hš)Ã6‰f—ğ‚Cö
-a9ä±ñˆì²İ%y4äå|bD
-ÛÓ`-ó¥„«MË¥É®éÜLÁçHÕöiêL÷lÏeêÏz±AºÂ³M¸Rì”
-‡Ô_Ê¹vw.Êuæ¸rÕO¡o*õl‘n”vs÷8~Œ#Ùu<‡\¿äß~/Ä¤ş—ç3á¬±3ëS5ÁTÜc¯uz¬V\*ïAnI”b¢sÑåœKäœØsö¿a”RNå„ş—ÏÖlNìó
-ŠİWîEü¥ÎİìŞî¾Å­¸z#m³a.4¤)L|VhšğiôS©Ö şÃ†c6¢MV	Ö*Šæv¯îµ!Ì[.1Ö(ªK?â%]t{<	›è³ÙD´sÌéò9.	–=	EòÁåÔêÆ+ˆ`ÑÃKªÛár²Çó /§äèàñ¨Ô&_ñÑœ˜º¬êrrÎ~ücCÑkÜª\CõÏÉbC®qãV÷5njì¶Ø°k6¼’ÉŒ9^?~ŸñYÃ¦E¡9Ÿ-_„¹üÓa¶<øÍ7Ö¸s³ğ`pC¿'Ha§¥(]İ]¸´Ï©;tòÜğ	˜×@®ác}hœª{ xU¯­î.YÈ<ÒÛ/R?Ù±°º»˜©-IÃ'ö‹º™ê±¼‡P3ßc`:e¿:Ö#£%ö Iäy§‘ÂG®°ëÜÃ'z×Ñ$ËšÇ2>~ÀS†
-<ÌÔ~¿÷œN¼)Û¦Ãy¡,…qo€™ıp9®zöĞã•|ñã÷L¸èÀ¾¡¾gÏ{XÌOº’–Áİ/¿JÖ|ùÙşôW¯1^£Â»èoÀk4üë]”¢b»ÀY ‚ú¤Êæåja‚uKæ2üŒêÁjfÈt\4/T¶L½›¿[º×uŸ:`Ä—UY5üe©œWNq¦jp¹ıZ|‡]*ô\Ê×Šµö¥®{ğne·ıÒïø¥ı¨ëí-îuù7Î·µ?)Ï9Ë[:µ¤eÅTf™£(DøºeÎAàLÛAfÖ9ªªQãUuj#–9š"¨DU´Ñ‹2Ñb#¶9/:±36Ú<GĞ˜yRãÁKœ;™ŠZ/È;ŞÏÂ<¡‹¹ f¸tnÉ¬Z^âŞş‚õÅ&öÂ€÷…ö'í³S_³Ä›Xnõ×åÖçK¨!³¾yÁ!bÄ”*¬nÑç
-¦•1#{Z™#3PÆĞãŒ2Ù‚¦”áÌŒ2ÙˆŒ8ªe"T¶cDMaôõSJ÷Š¸¬âë‡î}ÿá±‘‚Xï›CßÃ·¾óVùĞÇ$}1sÜÔâ/‡ƒ¿Æ³k‡–C½2†æs…>’Šÿiõ‘4Å§rv.R=‚]ğU·İê+¡ÂDê;©ÁWSCØb½8Â½j«´"e¹¾%ê>…3œ4ˆ;®D£è=~gĞ“cÏqä8':&:'¸îuÛs=¹ŞYşZO­·6¥ÉÓämJÙ&lvns_é»2åç-îÛ<·yoöíV³?§=ë>äûDù/ß?œƒÚ¾áHz²Gù½öH˜W§«×«œy|S˜à1[,UU‡Üf!Ÿ×ó(>8PÀcvÃŠ—ª‘ÛZ ŠhR9!‘~Rù´
-´0|ıd‘a¯ô²ÂsØC<ıxêg¢a…bÔ2tÇ8Gƒ›çfv_S{U ©ìëÛ5ñ©/bèDÔ«QPûìdˆ~çíTjP;Å0¤Ë‡d’FopÒ.eYtUw»€ßß<‹Ã!ûğGx4·ñ¿{ ´LÉ,-sÁ({:¥Ìm9&¨¥³fêjº7ÇÔy)ef†Ö4†~B,+óßä‚ŠYwÜfÚğów™ÑÄ}CÍUÙã¶/)ºâq-7;¼^MãsïİtíöÍdı—¿Ü7µv!å=¹À{C¿rá}†ÓÓO~%.2Mª~mÈ€à)élßûçÆl@òH®\¨•á2å|1¹XºD®Ñêğ"²HZ&ÏÓšñj²ZZ'_…;¥«ä[ñÒÍòø3ê =ó¤„\&ıéM,ÒÑòŒ–RB€ÁÊÔ—I,§I¹¬IQb˜À`êššÔS3A©w"óktì}p)¤«}ğ:´	Ïê®_¤â+&¸Ïtîuaä2\+]]®Ó.ÓÿÏ¦§\HÙñ>„kP+FbÎLPHÕ:3(Û ò@k'{"'L¿Œ¹…OTh‚…âŸ˜²¥5İÔ\/XË6.g2hÍ§óp\¢¢“z¥%ıüJEJJÓ=çÆZf{Eßfïö¨ÌVÈŒ>z&\&KşğEtzÖ(c‹/Å_F| ©şsŒ¥x²Ls¢‰Å)¹ä‘¥C5\Ãà¶n[‡ÿ|'	wm¼ü*ù‡´Ë†æ“í¶ß¡|t•1g¦Šs=ª»„Ğ@Ú]%1ş?ÊËÏwDcº±xoT*ìqÇl¡òp,Î•ÛÊÏ)?•Ÿ¿İ‰jJ´™VG02èÿ û
-ƒe­“ü"Ûk2+íB<¥SHéÄbXQg
-Ô[»éš.ãhRÎXB`mW6§^'6yü¬Iñ%“¢k§Û=—.oYÍKU+¢“V‹BD¯ŸCHÍ-xî„Ek.Ò”û«¿;tvÆúÎ1cŸóHlúÄûµÀàµ·Ì#æ|ş¹¡ù¸–Ù9DŞaa9ò !ÉïŠ"j„ü û@)•Q9=Ôê¯Ti…ÚO»Ÿ»h¾øİÏw@Y…@ËvFËk©¬¿öóúÍ˜~F¯h)ÑÍá2@¹”‡±Se¸]1§7C×]Î§<©å‘X¯ÜrÊsŸÂ|¹ğš‡» Û7üğvæ	½âMO~¦î$MS\„ĞOYY˜hˆ~kªÿæÄã,)N<~?i¿€¤²¶riÇå6q4IIÃÃdŞÍC=7^¤Ùï¯¾îì´Öb¥O¿y$>mÂıšíC»oÇèy)Ã/á6!?ZLe“¼?l÷ùy§pLVŠuÄtã şHÓåãtÜ§sıd©áp8©@ûP`£ùy ú¹TH?êK?ŞJ…§ÌÏb°me¶º/M1?
- =æÒuOV\åŒYU·N4®[P±áT±‘ŒyukVIšgîäã#ëJ™]L¥ïüÙ©şüjÅ?¤0ıP1B}“Oã#|Û®³û¯Ğä€C™å·ìáÄ)CsÑ4İwöJœIşV
-DÊ…nò&ºœï@) —ˆih‹m	ZŠw¢eä	´—†şIÔyŸ€ã*ˆÑk!ÿb€÷ * – ¤Zis êÒcÈ{^e´ÑrXÜ–IQÔj[2<÷»ÛöZğ àñ Ç„2´ëó•Ò<pÍİÂh7¤ÿÎ¯†´ ^
-Ç^×³pY¼…h @z”s«Ußî?ÑD¾cø}¨K-”9àF¸Ç<ˆ/¨†<^ˆ§ìÄ/¡›ğKÃÁyˆÑupÿ4`ºÏ‚rn€ó•p]6_x*<‡ ±
-KDÀûĞsBı/…6ğÃ_3Àw‘7¸'ø½ü6Ş¶ÔöKÛWÂ$¡N¸Rèw‰C²A=ö]íßº"êDµA}A´)Úwµ¯Ü_y~ë}ÀWá;‘25åÿÿ'ºÀ±à_BE©¿?™y.í@ú_ô©ú}f	Ù·ÅVÆQ|b¼9ş@üñ¯`È>’÷ù-‰Y¹¿stì
-ı…ûëøæ¢ë‹×–ÌP0áó‰Û'Í›ôÇ²òŸW|>E©œhäOÇªT=dö3´ıU û‘ŒTC…h	ô‹µ|²Q}TN~Æ¾3@ë²pŒvÄ±=Yê´p]¾ká<ä9aá6”>±pŞñ’…‹èö[¸„Æác.£[Hò^Nò¹e¤ÿO°•X8ğM[“…$ÚZ,œC…¶MÎCG,Ü†TÛã.@ş~ÑrÛa—PPˆX¸ŒfÉ{9ñba”ŒauNCü5Ã)…4ñ-†,ı†3JŠg.Q\.SJ~J]4”n±p ¡´ÛÂ†ÒÊÈÂ†rº…åÊZ8ĞPIŞh¨ìe¸BŸÓ9›ávúlÎ%w°ô5w1¼á}6ç†{÷8oc¸åy€á)¬œ'îgé‡b×¾Èğ0Ësœái,ÏI†G~šáÙ,ÿWÏ§¸Kaø†).±çwÅÎîå*¢¸ÃLŸÂpV×lô8ÒQ[„Ö¢FˆçÀœ« mCm,eµNÃzHob9ÆÂ™*ßÍ/€´+àúNÔÁ!n„Ü›!l€œU€7ÁµÍìÜh`õvá½ÊGåÔ/È[#–Ùaİ_G äqh<`¹PRZg[á|+Z%æ*ëÛ®õß:*ß Âè'hbõ©èduo€r6°§Yiô>ÿ{ºÑR[X‰æu‹á¨	(¥t´°zvdŞ¹RY	:+{-«‰umÊ´°çjb¹Çş¯Ÿäëù`ÓYÎ-ìY¯€ã¨ëFczvkV´ÊªË\vf-¤Ğ¶ê@6İ©ib4\á&V#³5th24	Ú –ÕFg´İñ&ÖL™m°†=k'Kk…°¥·±ûm¡”)íì™:-µ0ZšÇõ¬¤6v÷ŒæIª¯be$[¤ÙªgËÈS˜W$Ÿ£}TŞ6Öçà‰W³{˜ôØÂ›Rä›ë`Ó¼«án›EØˆºôŠf†åBş<ˆi\e=÷7—İòÿQ÷s¥7Œ´};ë_É¶LöoªÁè¾}şsMÕF´&f]:Ùı’ı’–oÖµR¶°š·²Q÷¯zBıy­Şh”Ç¥j'äÛÄ®¤O»y¤7›åĞœÍã_õ¡±ëEãÆMÔ­mÔç´¶´vnkkÔ§µ¶·µ¶×w6µ¶ŒÕ«š›õMW¬íìĞ4v4¶onl[ÕŞTß¼ ñŠMÍõíÉ«ÊY¢n¥–/ilï€ëõ	cÇ×sç4­noíh]Ó™Çr>9¶h+K›³È, ©C¯×;Ûë7Ô·¯×[×|ë³éM-z'œ[ÜÒÔÙØ /ì¬ïl„‹[
-[ÛõV8Ó®¯nİÔÒÙŞÔØ1öÛ
-I[Dƒéíõ[šZ®ĞkÖ¬iZİ¨Ñ´®‚»ÌmZ½¶µ¹¾£@ŸWÅ­nª×Öoji€jèãË&Õ¶nÒ7ÔoÓ7u4ÂAÖ´¶tê­zCSG[3œ€‡ÒÛÚ› q5œi„¸¾CoklßĞÔI}Õ6V‘f¸g-NĞ2ÚYj[{kÃ¦Õ´¶[ÖÂƒŒºÄM-«›75@›èÉ‡hmiŞ¦ç6åéVAÙ£r·üË»³ì´öí´–”<çn`RÛ*k2«QnÜ¥³q¥e{Üµ¡uKKsk}ÃùD¨7«Í1Ò.­›:Û6uê›)™!ÏÚÆæ¶ó)4xp+ÛõlÔÀ¨ÆNèµë ß~Ì¸|òœù†¡#‘¸î>n?÷<wà wˆ{òß³‚Ï
-ş=+ø÷¬àß³‚ÿù¬à<Ş{¯g}æ›Î½^¾f(g4Wf|ù[Êl†<ÛFóéüx¾šŸÉ_aÙywhr¿­”¹nfT4ÇúZÜäk[ÊëÚ->Rÿ/JøfÜ”… áú•¯ÿ¢E\no<=ö—‡N .¯'‘=Èåpi=“£F?—ÕëI)R«ÆpÔeV!u[öàÑ
-~ÃMƒğ€.€} ‡AHÏê ­ { NĞ3\éÑ£ZU‚ké*\åèS€a E!,¨Xp'À å£)­ × 8ÍÎ\ ç®bxö@Ï­,ê]×\ÄëÍÃºåì°÷ÒZ33ßŒ§_bf+7³/1“ÇN5ãœ3öÄŠºh¬8‹ªüœ*I—÷mbòR1FQ´—KAİ „¬ƒóôfÇ‹öæx„9Âahğèğ ‡{œî¢*…“O‘EÉ_É)ó9Õërí©šMşˆöàÈáï}ò>º†œ 4‡°`Àa€× >È	ø{şŞ%ï"•¼ƒ
-*V ì8ğ)€HŞP# ò#R¼€?@¨‘·¡ZoC¨’· {‹¼ö»Ò²¢ƒIZH4f!°…xüEıä·=_äAŠCKCz–ËDSP1—Ùíç‚=MÑ~òA¯ˆî­G£n Orî|é ó V´€½Ø¨`À^€n èej :9
-ğ
-Àh€0@"Çzà6ıäµøÔh•Ÿüš¼„@ñWÉ/Yü
-y‘Å/“_°øW§C|”¼Ø“EUv8àbâB8o#ÿÙ›í‰W¹	•ÌE!,¨¨Xp'€@“Ì†¨
-y•äìA³øQô„ŒuQ#>: NƒxùE€A°Gß'Füî{áñ;îŒñëoŒñ+¯ŒñæÍ€Ñ Ş°0Ä—­ ŒñšE€AĞOx&;'ZZ³ëU*ÙTÚTÚTÚ‚x²…ş¡/xúl?ìÉÏŠİg$òò£]‡p×s¸kîzw5â®¸ëZÜU».Ç]	ÜÁ]é¸ËÀ]ÏâI@Š.lôwXfq×QÜõSÜÕ»â¸+†»²q—K~’ÑsI1‹f°¨·Š:ˆ/šÜG%@ÑèóÀCøÀ0;2 “if¥Ó8³7¿Ò<[^ÔZ5‹@3AïğĞ@G B@*„• +  >&ôsŞï‘Lxğ;Y¨BXP	°à€Oö8ŸÔj=â>ö`…ÖC×Ğ#rş2á/ƒdiZDKh³¸;#XMÇ5éÃé¤ù©pÙã–ÜıØyàŸÎÏÿéDr•Lî w¢4hˆ]V|gÏiÑ~¼»'şl´*ßƒÒyèu¸ÅqâI¨ƒO@‰Æ%(B~qQOd	\¦öÄ¢‡°‹^u úEädôãH?ô£È³Ñ7õ~÷D_‡”ŸˆÜıUa¿)ÏÅû1D‡t–õ`dRô§GYÖkáÄ}=Ñ4:½:23º>ÂN4š'.ï€#C.ˆ/‹Î‚ò¦GVE(ó@´2ry´ÂÌ5^s :!a¢ùğ°yvÓ¬tVàâÒ~¼Ö(ï—Š5âD±H,3Ä¨˜&†EŸä‘4É%9$E’$Aâ%"!ÉGwÓTöîØ¦İ"Áˆg¸F ²MÊô°DĞlÔíåªIõÂ©¸º{`5ª^¥wŸY˜Õ•ùËºmYSq·§U/šÚ=)Qİ//è.MTw‹ó.[ºã;j!µ›ÜÔÑ¢¥ıx˜&İîöL££°û†ÛÃ4Î½áöÚZôo®Vz¦¸Ë.şÁJ+¥„<Oë¾»záÒî'Òj»‹(2œV[İıı…zİÒƒøïøôŒéñßhT»ô 7ÿ}ÆšÎM™^[[İ—°|HÇƒ|ĞcşÆòIğb¦ù.¥›ùî3óÅàzÈ—M#È'Ë(ÆòÅd™åã1Í·¿#{ÆôıÙÙ,O@G,OG@çhòÄb,¿eyú»hî),K$YÒ#,NE–%‚SY–%ç²ZYnÉr3»‡Ïå‰˜yœ'’yœ' OâúkœšHàŞÉµ«ëf4fÍX™5£`e÷­›×»»VéúşÕµô„ŞÍÅW®Z½–ÆõİµYÓ»WgM×÷O®û†Óuôôä¬éûQİŒEK÷×Ó{&“gdÕO¯í9¯¤ô¼{İ<r¯’yßPØ<ZX	½×ÌÒo8]JOÏ¤÷*¥÷*¥÷šiÌd÷B¬Ï[º_BSk§Õ™q/±+Ğ_W†3j§úµ¶)¬óNÎî‚ÙÊcÈ¨ívdMívĞScªÆTÑS0¦è)$«Ö©àÉáCø1ë”Éî¬©(Ñ¹©c
-ÎhšnşwÀ’:7Q‚›a¢ãÛ~pnF·Q?½£¡êîü…Õİ•ó—-İ/Šº’V©»<™f·Ïè0ÇBb9Mä¸‘Œ4­‚¦É²•ñëí¿ÉŠ™¶Iy¶é¸uÔrİéÕ‹°‚EË ®uË–‚¹}=tÔB;pw$Ë°;ù»¢uNBç&³hÑiÅæ•pIG’$#?J¬ÄÅ:¡@ôßØ€}
-endstream
-endobj
-37 0 obj
-<<
-/Filter /FlateDecode
-/Length 668
->>
-stream
-xœmÕÍjÛP†á½®BË–.œãùkÁÒ¤,Ò–&7àÈrjˆe!;‹Ü}çóg’ÓR=¯8’xv3»º½¾¶ÇvösÚw÷ı±İl‡õÔö/S×·ıÓvhÊ¼]o»ãùîôßíVc3Ë—ï_Ç~w;löÍbÑÎ~åáá8½¶.O×§Ëi»z¾{øØÌ~Lë~ÚOÿ9ºÇç~×Çö¢Y.Ûu¿Éß­Æï«]ßÎş~şıôáuìÛùé¾×í×ıa\uı´úfqq±lq³lúaıÏY™æ;›î÷j:?{‘×2»T=¯ZªÖª­j¯:ªş\õ—ª/«şZõUÕ×U«úæ½Kå/•¿TşRùKå/•¿TşRùKå/•¿TşRùKå/•¿TşRùçôÏOMlúsdÓŸ#›şÙôçÈ¦?G6ı9²éÏ‘MlúsdÓŸ#›şÙôçÈ¦?G6ı9š…Ğ/ğı¿Ğ/ğı¿Ğ/ğı¿Ğ/ğı¿Ğ/ğı¿Ğ/ğı¿Ğ/ğı¿Ğ/ğı¿Ò¯ğ+ı
-¿Ò¯ğ+ı
-¿Ò¯ğ+ı
-¿Ò¯ğ+ı
-¿Ò¯ğ+ı
-¿Ò¯ğ+ı
-¿Ò¯ğ+ı
-¿Ò¯ğ+ı
-¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ıĞğıĞğıĞğıĞğıĞğıĞğıĞğıĞğıçqŞØXoo¨{™¦ÜM§xZ<X9Û¡[“ã~Ä[øıÍšÁ
-endstream
-endobj
-38 0 obj
-<<
-/Author (Megha Neelamana)
-/CreationDate (D\07220261102120017\05300\04700\047)
-/Creator (anonymous)
-/Keywords null
-/ModDate (D\07220261102120017\05300\04700\047)
-/Producer (ReportLab PDF Library \055 \050opensource\051)
-/Subject (Updated projects and skills)
-/Title (Megha Neelamana \055 Resume)
-/Trapped null
->>
-endobj
-39 0 obj
-<<
-/Length 5654
->>
-stream
-q .066667 .094118 .152941 rg BT/F2+0 18 Tf 1 0 0 .92 227.4697 759.96800 Tm (Megha Neelamana)Tj ET .2 .254902 .333333 rg BT/F3+0 8 Tf 1 0 0 .92 196.5313 749.59040 Tm (meghakn230@gmail.com | 07553990493 | LinkedIn | Portfolio)Tj ET .098039 .223529 .333333 rg BT/F2+0 10 Tf 1 0 0 .92 43.44 732.29440 Tm (PROFESSIONAL SUMMARY)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 723.07728 Tm (AI and software engineer with an MSc in Data Science and Artificial Intelligence and experience building full-stack AI products, agentic workflows, and)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 43.44 716.56180 Tm (scalable backend systems. Skilled in Python, TypeScript, cloud infrastructure, machine learning, and observability, with a track record of shipping production)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 43.44 710.04623 Tm (features as a sole developer and early team member.)Tj ET .098039 .223529 .333333 rg BT/F2+0 10 Tf 1 0 0 .92 43.44 698.44537 Tm (EXPERIENCE)Tj ET 0 0 0 rg BT/F2+0 8.1 Tf 1 0 0 .92 43.44 688.83096 Tm (HyperionWave)Tj ET BT/F3+0 8.1 Tf 1 0 0 .92 101.9554 688.83096 Tm (Sep 2025 - Present)Tj ET .2 .2 .2 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 682.39495 Tm (AI Engineer)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 46.44 676.03833 Tm <012044657369676e20616e6420696d706c656d656e7420616476616e636564206c6f67696320616e6420616c676f726974686d73207573696e67204d6f64656c20436f6e746578742050726f746f636f6c20284d43502920746f20656e68616e636520746865206465636973696f6e2d6d616b696e6720616363757261637920616e64206175746f6e6f6d6f7573>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 669.52276 Tm (behavior of AI agents.)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 662.68937 Tm <0120417263686974656374656420616e6420646576656c6f706564206120637573746f6d204149204f62736572766162696c6974792044617368626f617264207468617420616e616c797a657320616e64206964656e746966696573207061747465726e7320696e204d435020746f6f6c2063616c6c732c20656e61626c696e672070726f61637469766520646574656374696f6e206f66>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 656.17388 Tm (logic loops and anomalous agent behaviors.)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 649.34050 Tm <0120436f6c6c61626f72617465206f6e2074686520656e642d746f2d656e642074657374696e6720616e64206f7074696d697a6174696f6e206f662041492070726f647563742066656174757265732c207574696c697a696e67207061747465726e2d626173656420696e73696768747320746f2064657369676e20736f6c7574696f6e7320746861742070726576656e742073797374656d>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 642.82493 Tm (failures.)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 635.99154 Tm <0120526566696e6520414920726561736f6e696e67206672616d65776f726b7320746f20656e7375726520686967682d706572666f726d616e636520657865637574696f6e206f6620636f6d706c657820746f6f6c2d63616c6c696e67207461736b732077697468696e207468652070726f647563742065636f73797374656d2e>Tj ET BT/F2+0 8.1 Tf 1 0 0 .92 43.44 627.96637 Tm (Hedgwork)Tj ET BT/F3+0 8.1 Tf 1 0 0 .92 84.84571 627.96637 Tm (Jan 2025 - Aug 2025)Tj ET .2 .2 .2 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 621.53028 Tm (Software Engineer, AI Engineer)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 46.44 615.17366 Tm <01205370656172686561646564207468652064657369676e20616e6420696e746567726174696f6e206f662066756c6c2d737461636b20414920736f6c7574696f6e7320666f722061207370656369616c697a656420485220706c6174666f726d2c20696e636c7564696e672041492d706f776572656420617373697374616e747320616e64204e4c502d64726976656e2063686174626f74732e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 608.34027 Tm <0120446576656c6f70656420616e64206d61696e7461696e6564205245535466756c204150497320616e64206261636b656e64206d6963726f7365727669636573207573696e6720507974686f6e2c204e6f64652e6a732c20616e6420417a75726520436c6f75642e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 601.50689 Tm <01204d616e6167656420616e64206f7074696d697a6564206c617267652d7363616c652064617461626173652061726368697465637475726573207573696e6720417a7572652053514c20616e642044796e616d6f44422c20656e737572696e67206869676820617661696c6162696c69747920616e6420717565727920706572666f726d616e63652e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 594.67350 Tm <0120427269646765642074686520676170206265747765656e2066726f6e74656e6420616e64206261636b656e64207465616d7320746f2064656c69766572207365616d6c6573732c207363616c61626c6520736f66747761726520657870657269656e63657320666f7220656e746572707269736520636c69656e74732e>Tj ET BT/F2+0 8.1 Tf 1 0 0 .92 43.44 586.64833 Tm (Shink AI Tech)Tj ET BT/F3+0 8.1 Tf 1 0 0 .92 99.2501 586.64833 Tm (Dec 2023 - Jul 2024)Tj ET .2 .2 .2 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 580.21223 Tm (Software Engineer)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 46.44 573.85561 Tm <0120456e67696e656572656420637269746963616c206261636b656e6420616e642066726f6e74656e642073797374656d7320666f722061205361615320706c6174666f726d20616e64206d6f62696c6520646174696e67206170706c69636174696f6e2e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 567.02222 Tm <0120496e7465677261746564204157532052656b6f676e6974696f6e20746f20646576656c6f70206120726f62757374207573657220766572696669636174696f6e20616e642062696f6d6574726963206964656e7469747920746f6f6c2e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 560.18884 Tm <0120496d706c656d656e746564206175746f6d617465642043492f434420706970656c696e657320616e6420636f6e7461696e6572697a6564206d6963726f73657276696365732076696120446f636b65722c207369676e69666963616e746c7920696d70726f76696e67206465706c6f796d656e74206672657175656e637920616e642073797374656d2073746162696c6974792e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 553.35545 Tm <01204f726368657374726174656420646174612073796e6368726f6e697a6174696f6e206163726f7373204d6f6e676f444220616e642044796e616d6f444220696e7374616e6365732c206d61696e7461696e696e672031303025206461746120696e74656772697479206163726f73732064697374726962757465642073657276696365732e>Tj ET Q
-endstream
-endobj
-40 0 obj
-<<
 /Type /XObject
 /Subtype /Form
 /BBox [ 0 0 612 792 ]
 /Matrix [ 1 0 0 1 0 0 ]
 /Resources <<
-/Font 32 0 R
+/Font 33 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Length 13848
@@ -1145,69 +798,447 @@ BT 1 0 0 1 43.44 24.19000 Tm /F3+0 6.6 Tf (Splunk HEC, SIEM Integration, Securit
 
 endstream
 endobj
+33 0 obj
+<<
+/F1 34 0 R
+/F2+0 23 0 R
+/F3+0 35 0 R
+>>
+endobj
+34 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+>>
+endobj
+35 0 obj
+<<
+/Type /Font
+/Subtype /TrueType
+/BaseFont /AAAAAA+ArialMT
+/FirstChar 0
+/FontDescriptor 36 0 R
+/LastChar 127
+/Name /F3+0
+/ToUnicode 38 0 R
+/Widths [ 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 277.832 277.832 354.9805 556.1523 556.1523 889.1602 666.9922 190.918 333.0078 333.0078 389.1602 583.9844 277.832 333.0078 277.832 277.832 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 277.832 277.832 583.9844 583.9844 583.9844 556.1523 1015.137 666.9922 666.9922 722.168 722.168 666.9922 610.8398 777.832 722.168 277.832 500 666.9922 556.1523 833.0078 722.168 777.832 666.9922 777.832 722.168 666.9922 610.8398 722.168 666.9922 943.8477 666.9922 666.9922 610.8398 277.832 277.832 277.832 469.2383 556.1523 333.0078 556.1523 556.1523 500 556.1523 556.1523 277.832 556.1523 556.1523 222.168 222.168 500 222.168 833.0078 556.1523 556.1523 556.1523 556.1523 333.0078 500 277.832 556.1523 500 722.168 500 500 500 333.9844 259.7656 333.9844 583.9844 750 ]
+>>
+endobj
+36 0 obj
+<<
+/Type /FontDescriptor
+/Ascent 728.0273
+/CapHeight 716.3086
+/Descent -210.4492
+/Flags 4
+/FontBBox [ -664.5508 -324.707 2000 1005.859 ]
+/FontFile2 37 0 R
+/FontName /AAAAAA+ArialMT
+/ItalicAngle 0
+/MissingWidth 750
+/StemV 87
+>>
+endobj
+37 0 obj
+<<
+/Filter /FlateDecode
+/Length1 45456
+/Length 29972
+>>
+stream
+xœ¤}|GöğÌlÑjw%­zµ,Y¶\„±qˆxJBq0İ&(˜Ğ!LK $˜„‡R 	)@*$!lˆ)w!—Î‘;ÒH¿!åÎ	wÇ¥bé{³’Üıÿßï¾ß'ygŞíÌ¼şŞÌ®FPbPıˆÑ%eJY|!ù¶¦)s'Ï×ál)K¶ûŞÿ+BdBü˜éógÌ}­ÿƒ%	;â¾›qıÒé“¯~ïJ„Œ"tûÀ™Ó&O}ÿµÓº‡Ş¯j&°”ëº×û¹3ç.ºióŠökàş-×Ï›2ùáèò·º¯Î;ù¦ùÜÜgİ¿ö7L;í¹WØG`6³mş¼…‹’Eh3BOµÑóóL›Ÿ÷^İK°ÿ6BÒoÃ¬Ã‡nW-xS5óG4XH<Kè‡ı% ›À]ô°¡1uHEäyîdb$.×]†÷ª'“I„Ø0wˆ¶†X(1¢øCHF<5¨ıÿ~0"@úÍ# G"’ 2"RYÙ9¹yùPò£lèWå ÊEy(ŒòQ*DE(‚z¡bÔ• RÔ•¡rT*QªF5(Šú¢~(†ú£ËP-Œúrt€¢Ah0º]…† ¡hêĞÕhªG#Ñ(4AcÑ845 F4]ƒ&¢8ºM¢à"7lîäfÃĞC”ü
+¶¯i˜•üš§5ù.îLoí@»ğ,´½„â³ğ«İè ê@¯Á¢GĞrt?Z™ Gî€ŒüD÷cw²Fµ0¶‡kÇ£[ÑAäÀ®ä7hZÍœ„_­ÜåÀ¸êÑ<t\½ıŒ½F?İ€æã–dCòîä½É'ÑSè óZ²ğíASà{<ù÷AòcÀİD´	=„>Ã÷ê÷Æ0¢hgqrFòèAİ}`SÇñ»OC_a^Î€»<‘lKƒ«|€©™h:ˆ+ñ•$ÈMLÖ%-‹ÑMp×‡Ğ^´¾è7èC,sg“O&Ï{V >ş€0‰î•‰ZŠhÀR!ĞoŒë·èUô6á—É<NæÊ8•[–|¸¤Ği<z~yÿHn…ï
+ævpò
+à¦ÕèŠmô{ôgìÁ%xG
+É<ò³ ø®ü¶šŠf¾„»Š#x?‘É	æ	ö9öW>+ñyÒ	£‡Ñ£èel€‘ğB|~ÿ… “ÈÃäæ~v'û'İdõµh.º=‡~Ä\ƒGâkğL¼¯Å÷à‡ğqü6şš\NÆ9ä{f&ÓÌü†½¾£Ù…ìíÜîNşëDCâXâ‰“eÉ5ÀƒËÑJèı&ôŒì :NÁ÷3ôæ°„ğà ‹o†ï­ø.ü8ŞwâhåmüşÿÿÿJ@ĞO¼$Hrà"Èä~ò9ß·ÉßÈÏŒ“Éa"L%c™yĞ«µÌFøîcşÌzØlğ\Æmæ¶r;¸ç¸£ÜY^Öİ& á­óOtuš@‰u‰Í‰½‰äŸAZ©œú@BcĞûÉğôŞ·Ä2àÎƒ‹ğex8`f›ñM€ÉUx~Jëûø0`é}ü=ôÙ@|ZŸ{“JrßkÉ4ÒL6’{IyüÂè‰11v¦ˆ¹’‰3Ó˜EÌRf3ÓÆ¼Å|Â|ÁüÀœ‡o’Ùl6‡³öJv»˜}ŒıŠıŠ›È½É}É‹ü\~ßÉÿ]W¥»LW¯©‹ë6èöëŞš€;‡ö¡/QZŸ3+™AÌ>t7)gİääÀÏ“ĞT¦ §’x¹w\î&¾é‡¯FgÙ0àú²•ü@ú1uxf“>©»ñ6öY¨bìïP{Æö¸óM¼Œo%ßó2Ú*2
+mş)e#Ì›èCæ3¬c·£X;qy†©.ø{×€‚Ì#è¦ß‚ö‘A‰¿
+ë¯ÆÏ‚^ƒËğOL1äjà¢jæ/èv4‡|€º@×¡ğTvº•ãåè+ô4HE!w_ÄÛñëdÛJ¬¸v'Œ.Šs1ÃÙĞ*g¶ğß“Sh1:ÁŠèSæyèı	òSÇåFá™ · 5¨9¹-åØ?áˆÁãP ûÑr¦ŒB½´ÊDĞiûAº‚¸œ©ƒ#.àœáÀcAClïƒ 'Xà Y ããA‹ıuğcH'šÁ1h°So&F¡	É§ÑCÉè†ä½¨ôÁÚär¸ãô%Ú€vàÕ‰›Ñ|°§@¶‡sƒÉ	np²˜´’Sd4Ù|)}ÛyØ…¾…ï°sØÀVö}°µÉõÉw»@Ã>„®[qFù´ps•'®&{’ƒ™ù0ŞÏĞÈä3Él°“3“×ƒ%9ŒÒqh².4nÃ‚ñŞŒ¦‘QÉEÌ´Ä,ÀÃÀ‚
+ØZúçuÀØ1—«µ—õõë­©®¬(/ëSZÒ»¸W¤¨° ?œ—Ê	²ıY>¯Çír:ì6«Å¬˜ŒYõ‚çX†`ÔkPhpS -ÜÔÆ†CW]UL÷C“áÀä‹4µàĞàK¯i4i—.½R…+§ÿÛ•jêJµçJ¬b(VÜ+0(h;>0èÄF6 |×ÀPc ­Kƒë4x£ áA®™m¸)0¨mğ’™­ƒšÂíöHâ€Ğ€ibq/´G” ” js†æïÁÎË°ç ¾{Ğ©6Ohà 6wh íA“7hòÔ¶ú‘ƒzƒÁÆâ^mxÀ”Ğum(tE›)¢]‚hÍ´ñÚtZ3Yt4èÎÀ^GZ×w*èº¦ˆ<54uòÄ†6fr#mÃv¶9—v]Ø…›[4¬½ø¬—iäš »­­kmÛF6\|6HËÆF¸ü–änjM¯$€ÖÈêÆ†6¼šĞ‘ĞQ¥Æ7-4ˆišhÓ‡®Ílİ¤ñ´¶¡QKƒ{=õ@òsähÓ
+¶ÕzC“úöØPë¨¥ín5à¾ôLq¯=Š9…Ø=FSÓzÎiv9…†êÁ,¦=
+†hL	@OB0¦ZL«A­Sjà2ø4bøUÛT È¬6ı€¦V¥/=NßÆå)¡@ë¿p@¨ëo—™œ>Âç)ÿB¤|ÒÃjp>·E"mEE”Et€¦ĞÇË´ıÊâ^K:I(4_	@èCõ€ÛÉ}K ıÁ %ğ*ºvÚZF6¤öè:ï^¤–DÛH=s$sÆ>–iÉœéùyS8¹Cs“ímB¸çÏ¤8¬ƒfömÃÿËéi©óÃF‡†œĞÔÚ”Æí°1—ì¥Î×ôœKCmÖŒ—¤!âe´³À”{.¦;r›¼ÆÔS;up¥v·)MW¥ÊF1ü/Ô™<K¥U~–îf[ßÈ¥ûı.Ù¿¤{r+S9lÌ„ÖVñ’sÀj©‡¤+àx4¦!Ğ†Æ‚dæÁ_gòHİ½m* l ½ ø/u(½{É…Ş4ÜÊÅ½ƒ¢km
+nmjÜ™l¹.PB­ÈQr´uş ¦ãt&Şém¼¾p5÷¡ èŠ=!¼nä¯=¡á€QÓº1{	&š®h¤ˆ$Æ4\L=M$‹Ö\Â5ˆ‚PĞ4çAÁè0GÎ«úØ#Ô4ñŞ qÑÒ-{xzÛ½qd·*	1^Ô÷ec|_ŒKNwŸFµİgj½{|ÚÙ0œ%ˆ¥7}_®†¡¸‰À¿)ŠÒÊàö]‘ÈÕÊ¹x¬NéRNÃ-N+ß¡ÚÚ:¥ûÌ°Ñí‹0VbJ¬±±O©•1—›¦²ÜşUõgOœÀ×3z<(qèü‰û§}½–i'7j}•ĞâıÔ“WÁu&RsÂ…/‚Yd1â8^úN/CNˆ‰&}‹è8ªİ`ªĞŠ6F°j0W`·ÜüŒ‹v1«ë)İ‘x¬;†jc´Sİ1(°ÙÒ­O)D¬´{L¹Vn,;^üIŸã¥L;v=›ø&UÒ~Ú“_±ÜIˆ-³qumAVMÑ³ú,2Şô¢õEß«ÖW}?eñ˜Ø‘elHÏñf¶VAzI§xEY§¸&â4Zx³ÓhelN£ƒØF7±»b÷Š>Ææ³›ËàçÍ.C6oöŠ¢×›‡ô6Ä.WÓhs:v’gc¤èòÌ|'Ş¯Öƒ(ê‘×år:‘h·ÙÌÊeFÏ3ä2äºßà¼ßgTÍÑÆ­Fb\ï÷êï‡ûòö™£P7d{{`çLWDù!é:­œî©ÏQ|¥Ê4S¥Ò¨4GK \ËõÜ¢[ÛÛE+Ó¿} Åñx³Óª,·+ƒÖr†nåö´™5ÈXƒÖàŒñ;_šø—Œß<÷ÿÀø]oÃÄ[ã7K¼2~1î;,ñ{7~v³	ïJŒ¦Û¦Ä¦M‰qøÙÄ8R‹ç *C’Å¬•¿"ü>¨¿£æ-÷c¶´WUUÉààØ`}I¼j63¥dscpaÉÍUkƒ-%wW)}:“Ÿ¾(Eı@nE¯Îäçj¯@¨b¶PSä«¢Ò „ìruŸÒ ²WKKß«m²\]*«YgßIÜ_Ïa®û’'‘—ìjwfŸŒtâJU´Ù-N§CE¸z/ËàhGáIlğÄ5péƒ{+†)‹–hiX·„™p'¥šŠNgvv PSSVVX¿¾Ou  k$Ò§$‰b)x‚-èmşN"«z®÷ÂyÊ
+…(ñİˆÇ5ª©–Á­à6p,ç¾z§&ñº®sÍ]Tl•ßî‹w€Ì@ôs]¨ö\7%y--”îÓÚ_ü´ÙâŒ®5ö¬5Şr,EX×€¥êĞ`µlÍÍååä1¼%l4L„¯VÀåPô²öJe(ªòjFà` º¦"¿l*/+6GàtÄj+1õKúÈ¢}ˆ¤‹TÒ‰EŠV®Eâ8ÎUö&ùÕ§Ãiç‡Ã•ÕUÕ ¸ô€.Î7;œ~b·ñ:;Ãóv›Ãi­ªª¬çãÄÚ7‹ûì•ÃgÏ[4.¾îšöÙN\â:¨LkX×kÌìèw¿™=kéŒ›gÏºcò=';Ìã®Ï¹g`“DúÛ//}öú#7Ö[Æ3Õ]÷œov³¥ûçkŞì{ÇúE¿Ÿ/PÖÅ'.ÏëvYxİ%ZÂİ˜|ƒß
+ºBBNĞù3éTq£{£‡Ì<^o'Ù¢š\n›Ëåvyí&·§OÄr˜lEzUd²U•ÛÍ`ç¼z<÷&[÷æI¾ÃdŠ€-èC¶´ç<_ÉÓ};ì›à–z*É‹+ÆOĞÄ©ü Q³«»«GnîQ~k5±M‘q./ôG²Qy O6.T’˜²‘“µgc³U ¨(« —¡è•ß;•† 0b9;8(É’l:(P$ıÁ`%[+ªÊË áC9aœC)T^F	ÄàrŒÿ—s7>¶¹uß‹kVïÁÑ®“sïù?ã/{ N¬…}éÁAØ	~üû—¾ş
+şı¢‡ïZ¸hËİYÈëşßıØGôÄ«øØ¢‡×/¢'@_4$?åòNÙ¨ªÂıÕ×–Ù88—õ^V²ÆñtÉ'HØœõ„ƒÜQr{¹İ·*H:¸É99HvÕ11Ïú?t…¾…Yd±g—,F7;H«óv/ÙiÁAn÷·H«x»¼x%Ÿwõ’ƒWldVÕA™åœVN¦•àqå«Èàò	Ù¤Îq…—”z¢Ù$ìÍT\ì/î-ŠÈëpdÙG pP,¶‰bq¸PÁ…ş¾Œä]“º¶É:ßºÍÊ”XU+±~œµÁ…]d‚ês_æ_ÈÂY55…×n3`Ã¶>×tX7»ºùÁ4‡Ä©>8}®+Ààœîªí¢BnÎĞck´Rb iòÿø tÇİòA «ª©X¦HÉáªj'¯£²‰5AitubÌ§éËoüÓ²?¯š³û…)WœxtóK‰¿b]±ûPé¨i-Kç&ü‹MºrÈäP×%öß;ıîÛFîÚ5eÊƒËZ÷Ñèw_±êw+ÿxbOÃ¢‚#Ë×\³a0³zĞÌÚa“®˜3¬¨»?4~ÓÆ#Ó´,ò0éùšŸVíˆc0÷AÌÊ Şˆ	ÍSâÄ§<ƒ”[°®·æXşõ¯ÄwÚ}–'F’&àõWÅ|FŠE'(J'.oG[ÔªY·Õx-b&À0ÌóæG×k·îş
+$ÑÚÅ$3U^å¼¾vãÏ6ı¡nÂá•Kóû‡@f#ãŸ°ñ»»}»±uó¡ß$²KÚŸ¦Ê¤@!zQÁÈ¢§=·2ê´•¹Öşv‡¢± üÔa2iÀéƒAş¦šD‘Œ5³Á%xŞ’î#•Òë§5„Ìù kóËAÉÚÒMuqNÿüe+O¨;‘‰?Ç>|`së„?ıÚıáw‰$O*3…¼ıt¡5êP	K¢{EVÔËF“bÖñ&.š—Ğ!–œƒNÇs4S¡%*²dcuŒ€E“R6l{‰ñ)px6©î)¤š­Èí¿>åèÕ£l¬;—üasª¦UŸR·‚Õ€Ağº–ÌçuùÀ­jï­WYñ=ŒmÆêŞ+–õŸwSßCk–,*[Éîº»¦pßÀ)›*zİ]d¬\7vÄº»†İĞÛMÇ· u±}Ùı ãkÔltƒü,07p:^ŒògßPKFBÜ2ÕÇšı=ëŠ)§c1Tr¼¦s}JóÌà™àD3Şğ,ŞhîÂ÷î õÄĞÎ³‰Oñíè8ÑÕûDpşŸÔ«aÍ)Ç"!‘0°ƒø]ßhš‡V mÀåÛ$ê¨C»çN+]š÷Ö¥ %eú”–{Û(ªª÷¯_Y<Ş|g¸Î=ùh÷rÜIf“¹ %{©îùd>Cêp4BÄÃÍ‡Üìü»èÈNÇ•3¨¤®pÜìR´_N
+qç¾}©Ù›ƒP¬…ş3(OuÚİXª“»»Îoc·§Ô‘&{©n<NcLgHHxˆA£ &ùé^[”€·¦lÑL˜­Ìn†0K¤®™¯ùd`'4Ï¶/sQ?,aŠŸ©§¿%¥É";µ9;7&ÜÜß~±Q,øøfîÈV»‡Ğ¸I=~–³ù'_krDÕMIoF2=‚²¥L¡¢ãP‡ñĞySØ¥w:wâéÎ€DjÀwª[’xzK…AŠ,Ó’ë¹å…{vğ·âßKÒo“Ÿ#lØLàÁ^ÇòkÉ:iéu#§×I.2È:Ü>Ô=À;Æ:Ñ>Ñ=Ê;G7Gšb½Ş>Çİä]Jnä—HËLkùu›•×]’÷ø÷¤Lî.Ô«ÁPE©#½1×ÆlóB;¨F8J'	Úè§^¦4@ÑéJwÇ›QÕĞ†­±ÑªX¨epX@‘höÂªP+`VÀ2èø±sNn[²wÑ³Ongé=v._¾sç­Ë‡ÆÉIÌâşÏOjO$?L$¿Ûõà‹øÑÄßŸÅ3ñìïf­¡¼òğW ˆv«†ÆsØdyH`Ÿg±ñaô–	~CÔz/Ò1!¬…?ÉÏ5M	À·ªY#¨O#¨Q#(`YuSreh¢ÑÇ#s*D\¥p*G8·tÇğj”æà%í ÁH!X¦ê‰FŸ`>#Á™çu• ‡åä×ËOyà‹’EìÍ—-Ï~áÊ7&Ñ±Å€—u06?~5ÍKz³bpY­üXe%³Y¾SõŠßÆù)‹:é~?=ë÷áŒ_¦=÷w’CªLD§3­˜!´Ï}PòÎqZG%]´§µ´<VF™—ô4([,DkPÕ›Ì$ÓÎçªd±’±~=Fï½nMEE’ÈX'µ4ÿ§Ö(?ÓöhkZcjU?®ˆ{‰?¤{Uxİ§"7ÊcŒsä©Æe–eÖ;,‡-_z¾ôõÈ/I/Z‰Wñ)YŠ_á›<‹tÀüÔz –Ç/*Ï¿áóØ|>àó€¶<>ÆàW `kaÆæNìÚGG€4t˜0‘Å…Î“€mÊëøY‰HXJ6ï«%“È<²‚°ä Éo|Ã³S;BÕµ<1ğ³SAÎDJÔ‰JéZ”‘€1Ì‚ÆÆ<{0\Ï8ET§œ_px«;_MœyOlù~ÇC7ßö>`ıé'¸ê™£OôïÚuylÊ‘[}9}Î}´ZOœúvWÃ³‡Ÿ\7¹¦oÇ%Ï°à•nL“Nr»TJ—aÊ¬vpaH4˜d“_í~ë/ôq…†Av¹Á™(”ıº0¥#½<\BõÏñúE–hm-’. `×+Ê+–¨r,RF7JÁÎà02¬1°ƒÌãÍK¼Ì(ÇõÊlÛTÇbÃRÛC«íïS‘0çH²ÁÈê0´‹)aTÀ!L§q*Ë²uÑ¨ÚMfªùĞKºi°,œ˜ åå@‹naXÓNaŒÂJ˜@Ï½HÏ„7»:qÍ^÷IL£m—.è«^øŞ=•¥Ñ‘j­s‘xJsuŸ¦ìÙ•
+{Sa‚¼âæFp%Ò±	h­ê0CEJF-D2ã:²7ÍY±ûñ[Ê‡Û,ÒÂÎ5³g­·u¿}á¦7æLŸzÛÆÄ×ï½œÄ·»ZÛvÛòí¶ÇÈM·L¹mÕªÀ¾Wgì:é‘ŞşßÜ}$ñ¯3Z^Ïz@Vô„Õ*Kƒ<SŞ"ï”_—¹áÌpÃı,c>G2Ïè8QbtHƒamÃ2DdxU‡È!$ ‚·©"bY¸½!²dú‹'ªYÙbFŠ)ã¤ßiVJìÄÕªA§æ„*t-ÁJİF¡%lˆ($@BLÀéıô7dŸ±¯×pı7Ğ€š2<GULL9£hºP9û!fFq:(eSY$@ø€‰ì¾%
+jçU*29ÅQ†ÍÊŠÑ[49àÕ&«RTn©Êj8*çø .j·1>.7—ÛCfÆŒÉæîUäÑû^y¥#Q‰'=Åì??ô©ÄvìMİs€õ¨ırOƒ—’Ãøt@Øgıv»ÏBÕ…dbY¿Ï`ÄHç›¡y ÉÕkTN('uÙ ¢QhÑô¯I+‡y–fµfm¶>cıüü‘WĞ[]Æ"£/åJ¥ƒ ËÅ*Ú-VëF“ÍhµMÕJ;¢·ãn4©vœîÔ‹&Ÿ¤šMĞî™')4/´Aa—&&.Œ\Š‹¸2bâÚ°Æ•È„7SÕì5îûŸÄ%ûRq¹ 0qêW‚”h›a£9áµBïTDšòÓônëÁi±Ò H²Ût4êûûC×ßÖ±kıøõ;ï&§º_±ê#XXt×¹×ºq‹Òzç±Ç·ìQë >±dbâ‡?¾zÏŞÏS9ï: ô^*Â#Òš/Û„³ñ$Ì`o_…Ø ËËåømÑQBM™æÇ)~§BièÔôSóãœi§ëø;Ç•ßgh	Qò±8¥eñ7¨Síİ,cs˜©º©ÂlËÔÀ"a±oµ°Æ÷ğÃ¬P$ç§¤‚Ò”…‚Ú	=‘‚ô„™ö²Ş@ Ÿ^|r’–—©ê3}¯¶Fµ }y”õ) §0Š³/R¿DÙØK¤´óã¨ê¨uNrÎs®p²N=çtĞæœ$·=’rÕ@»zÈ˜Özš¶ƒ1¦i¦%o@Ä1ÄJšƒÁËBÍT(™•jªî°í"¢2¿¶»z™3îò±×‘ËÏèè¾ñíUNœ~ô¯w}Ò]=âî«<ùøÍËeGg—Ö•^öİÇSš?ş©µëV</Ç;_Şqôü'ñg;{p÷nÍMçàA4_53`şˆÀêAŸQI,%˜ÕË†…C(RFh¦š!“°PÿW4¨?‰0µPÍÃ+À‰tÓœL#²æXİ¹®«•¨WF#jÅ£æhÊdÃÒX†G¯UY,Õ“™}ë]ÃªL˜ÛşyûË®õ›–Ä¯íÂßâW¡ùçÑÀƒnàA'
+¡R‚R\Ø!#¯¿7Õ“à‘±½{[‚~+ğ[~½LÙFûµh"b¢1;eDSÆ¢€vÒäb2=“¹Šéa`&×.ÓËíÚíÛ/D—†$Ôóê¢)tdò¢Ö>Ó>Õ‘ÓZ„bÊèñtûô çÕz6Ki×Tš]é…ñeƒ¶pIº™ÊPu¥:†8†„ÏÈß”rúR|º/g	ÍÒy±a™óNÔŠ×³k„•Ò*yá.ç[æW¬–•½¾€‡V@	­Ša*@şÂ€Œü.$C7¶õÆazáKz¬ï$3T%²Ğ¤@zL™1uâ{ö—¹¶Aç÷æ.´÷„6vÕNìûô„6©|™¦öºÒc‹kƒKO%Õ¤?àá5£æÆF|!Öã 8bµ]$/=ÿú3/ùvÎÜµw%~8u*ñÃ=×­™3sõÓg¬ë;dãè•;vİ¶âÆ[øàìm~¶mú…½­;œDÙğ23sÕí“¦¬]u>Y·qÄÓ-·=»#ÓRôƒ^|!Mo)Ì@ŒÀA©5Ğô“‹†:”¢.³FR³ñ˜]æ^©ÀO³E#ŒŒÑhCõkÎ¤AèSk“CiŠ•c‘x™¦FÊ4Ä µ)û)T~òûˆâ¢N\°Ÿj‘f@Íÿ/­^ÚÖ¿5UrqCjE_Ïp‡ºÆ1>4¹Ş1×3#´Ìs‹½çNÿÇNÏaÏ·3ÖşÇ»LßÂ©<É§¶7Ìä
+ø@„q5´>Ú$>YŸRÊ´ÙqI “Í—šÖ½¨¦î ŠÚÜÃKfÕLÌ#¯^ìsRVêºØ~f/Š7ãxcÚZ^F*+ò©¾…3YÌZèÆ™l*°Ïü]å“GßR_…«Íİë^ÙĞuó²¿?şü‡äÍ§İ´wçò[¶ãÑÊ²†¯ø`¾ì7|†•-‰¿$ş‘ø*ÑşÂKLÅÃû=²*]‚€â]Ã†µ¹æğ%8Äëô„±Ló¬HbàÛ B#çíB:ËÔLõ'ÄRùSš>…íÀñãÇ™ÆãÇÏ?sü8Ü[Ëgi÷6¢ÕjÉBévé>é	é¬Ä.Ãbµ8X'N÷‰_ˆ:I4êh›ºÏsFVzN¤¹¯cµn¬Dˆãu1V¬‘úr%l-K,f·›2]Š;šá¢}SºSÓ Jº“Hy*y´ 9ÓÑdØñt:,ÓëLRL³GóÑl?öwtí­*o`Z8Âp<#î™ 2a/Qùƒ¸\ìzÕÃÏXâØ˜–jX¬KÏÏÄ¨åAîO]|\t¿Ò¹ÊJlÇØ>Ÿyó|‚!då¼¥=q,ñr{Ê×Y€·³}Y^£Ï•j>ÇcV§GyÎcˆ.eù<0‹[É	BÈKòè±[He!O§Ru@-Š‡˜ÖdLÕ^4	Û÷|óİ˜kwt?¼ã?ÆÜB6°à1cˆ13F,Œ™S13—3ÿ\€ab<òsé1Ÿ‰Ãˆcu]tĞÿÃ˜1®¤l¿ó•>ŸdŞ$+“Ûq-µ'¦§Æ=|™;	º,­RK@½d¹g¹—\ç™æ%säÉF2Ac$UÆFâu:)ùf32Ú°Ñ¡`N0–-fÇrr±`Ğ®õß ^ëœ«\0cóìPföL›;£ÜSºµÔé1MFO›µP0=óSTD/Ä,å$#ÑQÂ`¿£Oî¡š'o\¸ÅuÀıã›ïc4áö†*é<gåZf×õíyêº¾³¶n|ÈqüÃoŸnz|ÑÕC›®O<@S 0æy‰‘ºw¹wÑ•h<úQÏ•€#Ì«4”‡¸çrå¸1Æe…FG^!ë‹²Â…•ªè€¼q®Æ¬k‚ã
+Çi7Í5-ozáÏ²¬¹«]«<ë³î®»J½1£©+%šòK¥z‰H:Ç!r€†‘Cú2b6.úâ@d~„Dâ:”Oí/¹*×¤ÃºNr»jRê/C¹–m¦ÜRe¾6½yÉcµ5E¹p½…Ècª>P‰+İã×gf£»i ï:§Í.w¡’®®8hôÓÀµñÓ€ê´F&ÚÜ5¦ZòĞY]Î¤ô^u•¥²‚ä†rXb·YØò@nu9Ï³¡œÜ\:UmAÁ2–NZhÑE~ÛÒúˆe$ì—oÙ¸cÖÿX0ş±hNûFaVå¸«ŸKì:şmâ–wßÅ÷ıóøº†}å?%ıû§‰;?3u~«?á;L~kÿƒÆÚ	Çmcj–7_µv²Ú<[}bØ53?X¹×n»&şp÷äõ&o~ÿzlØğÎyá£ÄŒoÿ•xlgÛ­³>\±àËM¿ùèÜ'Ø„o¾¾ëÍÄ§~£(ß‡ßñà€UoN_·ùò ú'»AÉ5BÌ¯CF<c?6š-¸şGGøI3Ü„z‚š§9dœV–(¥Êa¦¾IYÇlT^ç^á(gIàñ8R¯Ì”Ú”Êÿ4üÓ¨geÖÀIÔs,+Œ¯ÓÉ ¼¬ÃÑÕ8&-#ĞÉ68E†³ÓcL€•mğ+½Ÿã?Ïğd¾ªG‚üJ0!±Š¤Zä š¦cFÕ³'ØÏXf#¨êNŒU©^>¢ûLf6ÊX¦ûŠIwBGVèZtDwŸé½÷SªÜü¹€;<n¬¦«6ænÑ´‹æõ3KP"é¤Õjk•cÇŒÇ­åR5Èí°6iô°6ÿÈ	¬‰t“gé’#jtñ‚æx*OÂå8ÄĞ•)$bHùIÃ'Ïu?¼ışûCƒs|åÜÁ_ãÃ‰dŞ|àÆ»îDÚú“Í Ÿ¾Z™µ(Ôz ±@•+iŸe‡Æ…¦‡êWéùYÅÜ|=X>îv‰ÏwèW~‘ß‘¥×[-ş¢¢ÂBäËòæ²ı~3\a^¦N?ß™<£–SG‰·P'‰ç)îyŞ×¨ÍÛ('ğcòÂ²şBéu2å;½JöôÊò4+Hg»Ğ</HgºéĞÈœøTî[ÔòİñH¿‰®\6]Ruµ¶S×u.ŞNçAaEI—DKÌt¥N¥Ïh®»Ü¼(?f$!,K%AÃ!0?e)U
+ğfŞñæÂé3VoßòòúÄ}¸ÿÊš¡ÃßöXâ#<÷Úğ€	}ÇlZŸØÅl<0íÚ§Ëó·ÌØÓÔ‡evL¯2¯ğ×m:¹fÎàQKûPû5=ù·ìF:¹o
+™Ep*¼ÒÆ÷µ:‰BTf˜–nQVZ•µmác2`:¯ŞF§³ş™e6Z²ÌYYL_`.ò²¯4Œ³·sÏäædİl¹Ó²…yÈ¸Å·?Iv˜ß5Òg’<ŠMñ°tÊjoATs—‹¢Š	aÖkõËŒ×Ïê•°i(
+ÓÕulg8 `A¦½Üş)SS› *ÑtùN*èH   [ }vj*gÉëC×Á€-¢‘º†lÇÑş‰ß}Ù•xÿáİxÀÑq¯~/•½oç_&Î=³æ‰/éóı¯/ãşô%»çó7‹·İûxâû{%¾i=œ²¹ş™ <mì}©–²ñ !ÅŸfÅoBtZ³µ³^c+½¨Í‘¹´#óijÉ“¥ü×Ì÷c†ù~Ê0Ÿÿß™/Ç/0]ŸÒKÕ*Æ«xXåİ.‹ğ’’ ‚ÉpØVÃ{g[ŒP¸_;Dsi«TŠà³Ç):N‡Ån#À¡yÁ²t>øò1üósnm\´ğêe÷_Øƒ£÷<ÕgPİ×_½+ñwĞ5üºÄ‰cÏ$;'—íªê3è›§ÏüXä‡Q?º>ë%¡Mªçü‚ Ó!†¥ˆõ~		:ÊYŠ¥B7†"z¬şÿC`å~×¤X(´:MdãuçNGş]Rû”¦¦¡SÛãlîùÇ˜Èùw™UÜÁ]‰Úç†]TÀdWÃôè.5¢a¸ ™aÀ	€DˆGú/ú­J©9Ó´&ş£ûb¿‰uÿ¢şŸN¥jhÄôï}ßÁ|rşKÒÖ]OûİwW÷tÍgŸò ä?[U×æµ“¦||­`Å&7-N’‡üDĞ íÆ¼Óod‚~^q8?/¼YY~“–à>­E³ÁéL÷‡4ì¥¿'Zòq~V8 bQ EwxÊ5=â\§ÄHºOSn=i™˜¶ŸšsˆR÷Xz òú<>·áå°’gg‡…<6Ês²‚Èa²áb›5 ƒ½./ˆ}ğ¶Í…_¢\
+”^‰¥-«Ë|(·ƒU™g¾Dƒ8œºŞT]—Bİ*à33œÌİx{Û‰­í¸ş£­ßŞ¼nÿ¼ÕGoÖ¬Åä[Ï^FjŸÇİŸ/Xx _ûÁ{xaÇŒÎûKç·Ô\5bİÖc‰ŸZ&Wc3ĞãIĞ)9š,|@óûGTÕ^Á2~½¸M|[$"Gˆ$€t:Î=hVğMS§ iIZ&|\šõÃšõ‹·°HôŒîU„›ş(¤ğ"ãHËOÀ€†zC“a¾í×èŠÄ›{¦rS:(EÇHL›È yŠÆK4E„ÁĞSÂ‚òÉ£ä—£G»yî`÷ÓdÂ/ƒI{wÆ—/A±ğÀ ·öQù!t2¹½¦¿6©Ü^^‘ª‹KSuAaªå¥ê,ªvyR“ĞE¥"ÀmävsÀ­à´m@ÛPbKŠêÑgè,â,8¸1\jÖ†âÁ•ÆÏß2øù.ƒŸT%åñiøyœ}¯ñ"<`bÃŞpëâÍbİñRètÇróKG©‹c¬N~ÅLÖ|¢ª2Ìà‘Åü:Ã:3¯×$®C¢×‰=ªÄúMz}X…°D“B´gRfREJiH™nzDÕ’ÛR<`Å«j­·6YY+#mÚ2¥¿Íõã´^fÙŸI—oN¨KKtuEjÓK…¨é¬ª„h©îp¿İºùS†Ì.8Úøòm/ÇÛ\;–Xx+óóîÎ7fJi	¾7Šò4N¨~&§:*èûæ‹•|•x¥8YÃ¼Ïè–ˆ§˜S`ˆ¨ĞÌc·måe¿8‘Å•ì{,]Ñş¹ª·+˜ -Àuh—£z´ö…tÍÒ:K«´[ôø§j7´™—×_Ğ»İıAxõ¢^9†eœhã8ØâÁ{çEq„ÅD'	H"AßIúª¦RoãÚ¸#ÜçËè1©T‡à·éöÖ¨²ø5Hÿ¸`vPw>ÍC]İñæ.š9¢:)F(£èAêĞÓÙs¨]Ú| NPbBÜw¸ï^pß©oıAMc*¡IwÎ¶ËfŠ¯³ª ^1š+Å¨Tè)$* é©š÷¤}èÜ¡YŸxëå²tËñFA8>İï Ğå)Z%KTÈ±EYÕ¥hŞ— =¹ği¤7ÆÍâDÊı8ˆáOgŞ|”|€uİ‘Û’¨û‡³  
+Éûİ/œœù6‘zbÆEÚºÄ¹ªŒ	hA	4ÕIQM:Âü×Àÿá4ñÿá4‰§,JHƒvèàŸ@Pÿ¹KëËƒñ&è‹BNgæ?ĞšŒ³fã@A ÀÑå&’-ô4g’=ÂDĞKF$è‰(ñšü*iáıe¿&¼
+¢“Êé±ü”ËùKNÑiŠÚ#G”·ß>B“C‘HŠb(³*[§é$^+­dµ’ÓJr\ˆBDs.ÀlR›l¼‹Z©ËÏEY¶¶h€Ãr@´T˜´‚“„àš	à£ÑÓ»i€v“Cd² ®Æ©†´Ãg İÑIÈ¹àwÍ8ÄRƒ‰_à¿HŠ%½ê
+DL‚xv‰¼F~P)‘‡˜˜B6ÏĞËØÀ\Ã.1Üd\k$Â	QC•qÆÔ©Bá
+£ø yˆÙ¬Û,ì`Ññb2K9OÙ`(å y”iV!½(î7J§&K‹…X’È€ûìåB'î£Š²^¨ò
+	KaF,ÁÒ	A¼Ş¬hš¯`¥“Œ{1À5q-˜²£İL¤›®7ŒÇ\ÀiZœ°§gçt¢öÚØ%x –§Â¾ö-x‡
+ôï… ı7HNş
+<ø"É÷´}X›ç
+4`Hş´Ç(Ò£é…ïìF½‚ÚbıÕQcYµî+†£é‘FˆòANi~ ;œUÕ8f‡°ùAœ‹¯)u¸+ñ$ÌJŒÛhàşú{®ª˜9ÿË`öÍ_+ÙÏh²òèûlêã[öX¤Œ¿!¸d‡6/÷µ¤@ÀëPºÑ1Œ g	Ñë–	ğ<—±º\kÃ¥d	œÕ£1t< á€T/5Ió¥‰“ğ«5çÆ ıw6ûŸşMƒ}‘IÄ#šGÓ|îFËÃE£kYFuË$?´¬€i*•:—@…A…áÙ?8*¨e)°,ªKÃàın ËR =J­ç”BQÑ›•îŸÛo0+fh§àO{z”.¾Hx€ˆå˜úYØüÈ«9øêùl%»ÈÕòkK*†şÿ'Ü;Èˆ¼èµŞcÂ6Åfó:½^–UX›ä”¼ìNç~ã+FÆétyI K5°pª®A?^kdàœäçï½ÓùQÜ~†±ø%½=LWÔSoƒ’A—ñtt¦”"_GıŠ]f†MG	ÔÔ§%g™Â”ŠüEêÃíËDş©Ğ?Ñßu—¬ª„ğßªĞü&S5ï½ZAåeÈ\A üGSğ:\õ&ü\GbÿK'w¼†³Şÿ{—~sÏï“7ğ\üèÑÄS–Ø¶ï5<á·‰'pö¶cé¾Ä—©¸Ÿíş6 Ú«öšfc#Ã”a¶k”kl¬$ûAË §+÷YÂ‚–k”´şMÇA‚'àÁğçqş_ÃÁÿŒfİ³tş©9Ê@õ„)ï‚-ˆ§‘`ĞpOüN
+ï­»şŞÆï¯'Öá›?ŞgUâî Ñ2mÿÜC‰îîç¼~ÅÄÛí†ï4$ïæ¾Ş±£<Sİ4)¼5LÜ®j;‘|l6ÌlÙ¶_Ä;#á~\ÌÙ7<œîscCáyÜÍÌ2n=³Û„¶0O¢ç˜wÑ»/Ñ—Î/]AE\?s÷º6‡ß³y¢p…#ââ”=(4,<Nh0µOğMÈ—=>0>g7İ>'|sønßİá\‡İ’ÛAÇíõF]"Uã².›«ˆëË±„q0º‚°ËÁ!>ÈX=¡;ˆËõûMrı:½'luQZX3¼kÍøÎVÊÄ”ÖïR@Í£t±%@QK)
+†ACIZ&iü+¹ÿëÎõä»jµV:¾uF‘¹\y]y=Îh¡T37/ÈK-Ï¿(&¥\G«Òìm¦¼^ÎgÿµvAô±GŸøı«‰Ã»Ûğ ×)ËßĞ}fÇÜç€ÓO%¾ÀŞgN¼fÚ£ñÈÚèÍ×Á?<…§|9ñÔ‡ûŸİUG÷bñ¾Äû	¸8ñ‡ü~n ùvĞí»€÷](ŸWƒÉˆ-U¾	ÙÓ…¹Ù¬^[ş+h¥N+siCQ¦-Æ¥€œ¤`éL~ÑnñT@}¶='¿ÂL÷³ò+”tmJ×pşƒö¬pê<\¯¤kz^@q¨oh`´4Ñ7×·@“q©iµ¸Îô€a§©Óôµñ+“~NÀl²™Í&³IÖ[¼$èqˆ¼…®ßå\z½ÃéqûÔ„hËÍNÌÑ¤Ø|`üaã#|f¡;ŸP-ØÎÑÂn^K2Ç¹ós[r™Ü×+Ùüÿj‡B4,ø·DOZí¹O»ºz;Õ$<Bgt£%Ú:ÛÔ2[®gEÿE”RUQPMQ“Ò×léKÍnÖ|#X;j»dÍ¨ú¢
+8ùJN6l=†¦ñ¢tµÓá´†˜Ş”HHS(ÚšàvÒzì­eoœ¬+;<yîèØÆ‡ıo_½ùêH”rG¼¶ô‘÷²òr¯^œhÆ}V­¯‘tİ‹™òê¥WÎÔÖ­OL~Åş•;‰J‰]ÍŸÂLa2‹X6/¿’‰ú0CtÃ³eÌœ?šiÔMÌ_p‡Õ¢©'ŠïÜ—Â ?„4R¤.Ny œòi´?˜B†p.ÉeòóªL¡yƒJ&Æ…Ææ]/Í6Ì1N·Ms-•––™nQç.Ì[Ã´JwZMw)«soÏ»×°Ù´ÙîOûèÅÁ°ÅöèÃ…£B…-ëFÓ@¸ÅK½wx‰7Ïa(öççá<ÎÁQÅ’š·òëı~£Yºèˆx*F«¸6U\Ò•úzÕâ¼\£Aâ‚¾,¿WĞñ,Cxœ—›ÇxÎï-ö¨”í6€õér b-¹§yW
+àzÜ„çã˜Ç¸MµÓ&iÓĞã¡ú0*Ä…Ôpdl!íšş®ĞScÂauÛè)K†É-=Óc–1TÜ}ÒÉ¾xİi-ËĞ¥Í”\Há+İñõŒœ£#2;µÇ1é,I#Í>4_àbĞ…Öj?)/KçŸsµG^S‹ŒÓy~»Íé`“R}ø¢aÒk·Ì{vtıÄ~‰ëGÎšqë?îâç5ÜAÓ®mÛ£5øTCË²5¿>újâŸá÷•îÅÂƒf„œ“#ÕOL›÷òÔYo­4Şy÷ÊkF”—Ï)è·oÉâ}“ZûP
+>ÁAm.òÕÀ? i¯“Ñw’…íÔŒŞ‹| “ºœ
+ã}8ûZ•4!¤µÃ?2Aë5q>£©à‰ŞQØÿĞÅñ«öğr÷éøE{)•ó×-Ğ¨¬‰,¶5áå»vıòÏT·ƒßGóŒ6tJÃ¦¶Ax]`”à?W°ı„ÁìPa‰éiîk“NFÄÜIuğz[˜d|sÒã›%äı\õiÁe<àÀG½ƒ49æ;ZŒÃ %|3¡€H/¢N©D1Ã-bJÙt@™R‰bJãvêš_P‰‘8M§“U)?Pós"(ËÍiÿOËVi‰+3Ûttjâ×wşøeşÑ+wİòŞ~îàù=Ÿ$Î?q76|ÃŒ8¿÷¥}×Õš¢oøãÓ5åø²ôªY‡‘ ùu"âô‡	WòÉqå“ãæòrÀz­6-ïUsK8\„
+˜<±D.•›ä;„;ôå#òYY
+Èõ2a‰$ô‚3=–!Œ†[ÖÖjs³ğkQ¯œM8LB8!œšú& B\:MÀÓˆ ¥)¢õn6
+°±j jAtÁÈVB=bpõ)…Xt#w„;Ëq®k—šv¤âÑfúİ\Jê90»ËUûoo-HOÛ ®Ü‹L@‰¿ïÕ[0­ ,×(µ°†ŸpY•~"íÅ š;NÉqy*š,Çäòî×ş„oéSŒ×¿Ò}"’÷[æßt[øË`Šs7Bº%Ô¿À©áB6ZÂ®(ª2G-U®!èJóË•®4ŞÜ`ïR4¥©–+ØãØ+¸
+y 7PfÃ‘¯±Oå¦Êsì‹¸EòÍvg§y‹ ÂF4:ÖÖjTsj”"ßÏ°Gx _NÔŒ&“l³Z,v‡Óåw2ÖÎ!W€Ö²ÅLku‚BOÄÑ ÆÈÅ	‚ßî²Ùí.‹¬×ûí -fÙd
+(f›¢˜-zYpÙ9“Y¹‚.qŒK1™ôzA Ğ'—Åb6#Áãtz”Ëõx$
+ J;l*âğÈı:%êvwâ;÷¤œƒ¸Ç]×íquw{Üİ®«MxæÒ÷QÀ—úégÛ3 ê.N-\Z$Ñ§šA;–..€Ø& ¶™ò„E¤‹%S‹.p@:]a„#í²Ê©5)¦X†°¦ÂjÊZC˜.'Àø±ÄÍ¯~–ë©±óÛ?ùŠÏü.qÃ¡Ä›ù:§-ñ:Èjí›şšË|ÚíIüíŸwv0/@0_˜vå¯O ŒÌş±’}j!Ø$7vH¤ĞRh­ÁÕLP£¯1ô5VZª­¢ÅJÓÈZÓ¹cCº¾8§¬^O“ÊLÚùF|£DÂl¡®@*2†-Ul_¡¯Dïx•0†¥	Æ1–x;[˜#Í2N³,f—	Ô3¸Ñr£uÛªk7±Â‹–WØ×…÷Ù„SÆ÷,_±__ÏXzñÚSv²L±ƒ–’@K¶ŸÚ)ætIFv›âÍ<õ>¿VRxD —Ñ’”Ê`$SL~Öë1}¹ÆÆj2XQf‹Õ*ÎˆAbd«(a^!V½hµR/VaˆÁ›,3 “†«>JìØüU™ÈxÒ‹q£xDdÄNÜ¹oRZıtª"ß¡*õÊ	…Qà"U ·Í~4HÕOäês”kã®/İ]ñ®8 ãÆ/áÜµÜ%LJŸ™€ÉDù2&»¸Jñå±FÍ½MÅ¹=©DÍ­•h2ÅÅÔ¥uy£ºòÀµ¦*–.%÷F…o”¾7g¯&Ç¨Ù¾¨Ü_6ƒÑáŒY-gâ„Ã$ÑMoØr,QIÎ
+öÇ(+“D
+
+ÉV'³:á…@—xâŞÿò¿A]–ãº2#zR¿ÂâèPŸ8ÿdw7‰œMlÈö±'6’óä·‰u‹këÇãÕİuç&Rqe½?©,ğiû%ãÙû}_†íƒûªİâ¤Œı•j€uCÁĞBO£+—Æó¨ı ` ° «Eb‰‘‰gò3¥Oy–2/èô<¯ç½(ÓuQ²‰¢Ä3¼¡³ƒeƒéÂ¼,ñÜ!,u·ªEà+° ÆNâRõ²~”*¶ˆ8gŸj$9€˜Q#Èƒö©zĞ§¶Lü¤Jš‹$§İ¢/Òqí7Ó\õC*CG—£w§ª3ÔŠÑ÷µ˜SJpmïHD »ÆiK¢(´–.„R Öæuå£K Y/³“ç“<§-<nL­·£q“^›ØæÓ=n5ö1h¾@@3é×ıæßp°~Ğ×bßİ/’¹L]bğòå7âİçÛ»ïKùb…à;¶it’÷XŒ”ñLsÅUøJá*=#
+’>câŒ22°ä—Á:ùyôîXm÷±´GcË³z‘D1œ¬(ñÏàv0v‰$_¦¥q;Ô,¥µ•…Ÿp~O$Ñâ-ÂûèâU €éJŒ¡r­„%#‰Üê‚í©;rJ—ÄêÎ5Ç”ÓÊùõ1sTãoíÑòf*ÀF%m>4jO‘h³Lz’ŒbWJŞ§ûÜQ’£a"ÌJ\UM=X¬ÚÉ÷õWÿë9ÿz#³£ƒynêĞ]»Îëfì‚~Ş™˜E\šï=X°L…ã#Hg>Óñ/°\F|jB[¯'c©Ûı¼ğhú•N4µ›y‡Sf±ŒÕ´‡Ìåö;ñ]§N%féFnúùÔ¦­.<w?\ÍÅcÛƒà¨¡hÄpKb£š2óÈ}'Şù"ùĞŸ~â^tşã{N{à>1ş¼#ıÈ=´•Ÿ˜…;´qÕªN–‹èx…!ğ_x<ÏX&OG§§UQÛóú‡'hSˆÿÃ€p°²ÜªâÄÂS§ğ]‰Y›øüM´*²—¹ÆÃ£ÉšÑVí0"Õ“B	ˆ*‡ùÄ‚ÓT'áb,Šaúò,¡†ı˜¹|Œgé„Ã¸ñKx%¢xî‡s§Í–şÑ’”OYÒÕ¥Ğ4CèfM-üş |²ïGh:xş3è:ÂÉ?'fAˆòW@§¸–¾I¹Ù—_´4»O)ÌÍîLÌºí6Ú÷FöYüGî(ü¦I•˜§»‚¨&sh‡š`W=wE=®gˆÊÔ#Za¼€N2z/^Ãt’¦vâf›à”biDİômPÚrfMQ‡˜rüÇ{¾ú;4é¢¹Ï¡É¯Y{*@Õ¤Xí¥7è‹ÜOQ¡¡¨(j¨²W{û)ŠâE³³ŠšJ[k
+·8öì4Ø2³ôùÚ»(ô´ûÙ‚ıîCÇÜ'
+şdÿ¤@èÀ~]›iğc±\X¶ZI=’±Êvf»"½Š*¢l´×öª^ã„ÆÈtaVd‰¼V~]şÙğsÄ\]aÄ¬R’[á,Ú\“
+ç’B_‰±Ö¸Á¸Õ˜4r[»ß£œ~Ê·™w¢œSíôiy£öœ‹‘§ÏÁ>ÆÙIİïÚdóù(ßS=ZX:(_,ó1Ráde2â5ÕœÌ¥1b:ó·TŒ˜ËR.Í¥k„èÓX¹4ûGÇK—H´¹\­¡ÜL¼›ÛI®Qù*}v9.ïsQšM¤ù…pgò½ıĞ'ªMùøC¥Ñ#Q²-Š£NÚ·Ëéy®œ’Ü—ø<ÉækyÂµÔf@x—–³ÓãµÔ:oÔòwÚª$¾OÍE¯& †ˆ( Â´'{ÏXwäË/i¼y:’y,:s}s*5íYÁ¯ñGÍ©Û4UQ­}++òSä/#ZîÂa§¯
+…ºR>õ\ÄÄ¦˜½ûğ•¯ªœóá\>hİŠ¥Ym®Ş¾cİ³õŠŞ™sØç¼îØ¼‰esgÍ|<œuûØÁÏ­¾zåÕ6£Á“›'ŞPÜ¿±ÙÕ|ç0uòĞŞ7ıuuÿüIO)¨+¹ªéšıoÔòùk€§é¼}ÇG‹ú0ædS.WÉâ¸Úì¶l’ã+÷]á›Ÿ½1›ïk9báá¸74˜âk=³…ë3M78nğÉ>%èüĞı…õoÎ¿¹ÿ’õyv2ÛàJL%¶R®Ö¤rÃMõÜtîÃ¬±¿(²b7²`Í¼>ğuD»Ï(¹rß–°"©R“Ô"±©”’Æ¥’+=işC&‡|6³â%õÚ‰>6ª%Û)”PŠJ‹°¹±©?-RÎärãxnÃg1›kñÌ`šb¡l‹éc|Y”Á°Æ,XKp`e¬1õÉ;(i—:hÓØ¥-Ó–c·ÿÊêKÒ”/ĞUmpä´Ò}á`:õ_«­N9ÍPs¹ª¼ÌOì
+
+åä36çEOÃ?Ó±`Ïu»›ÕÄ?~sx©{Ï’çŸZ¼äyî`÷¿6ŒØğÆÂÄ÷‰÷Å›_{çñ7ß~å¸fOê“_3] ³<xB:ŸQa\aÂ&	ÓePóéÿ°ø$ËÇJØh×	tü:mü:í©3BÇ¯Ó¸üø;¯¤òuÇâet£i+õ2Îö°p¶v6Y›œ“‡™-†'•'=²`p‹³É,f6·Xoh1<-ïÓï÷É²C^#ÿ…0ÆœI¦y¦&Æ„AÍ¨KKµµYMĞ-jW?Gg!´3™$t¡>èz®QĞtTÆ—+E²Ácºt’HÕès•FF•!>{î	ÎÖÕêˆÎ¨Í>Šô"¦bu}¼ÇÒY5ºö&µqAúµ£Úï5]ÎEºdV%š£%Jü4üiÙI \#v¦ N?‘ÉDj/ôŠíÉúş…?.øæ]gïv¯˜°îÙ'WÍ¾¯v¾xgañyLVîŞîsıïN¾wô6*“ƒfŸ¥ÖÍã±ê“"ay†
+Ã@Wi«ô'cÄQ¶Ñ¾d*7M?ÅÖä;’ı÷®õ÷—Ö/mß;ÿêşR“=GvvÄCv˜‡J¯®7É5ôvô%•†ada°mˆo¼8Î0Ãğ%ÿ•ã|Î¨`;c”È¤¤3#JFr•ÓgMyŠò¶+fÕÜdn1ƒpRH‰¨ÙBeÇ¬.*¬frYY³–,¤7)ÆÍ™µ"fšÚ»B{ r‘%÷%İ	İgº¤¥$¡ct~å4]­ó§XQ#›fštšÒ¹ıõ¯æm®ëê¾Xì´W;ÅNk©Aº]4ºŞ!XyÉ4t‰ÒÅ¡ÖL;¶âİÅ³ß¹½isI{wàùÅKÚqóMÛ×<¶ş×'¶b¦uäåÄøË`byë—_ùğ­c”fÃ@úAÎì@³Ñª3ùìÅ¹¸~¬4™ÃÍÓO“{êcN«£(”åÓˆ·œâ~ù?í}{|ÅõøÌìŞ}İÇî}ä>ror7{ó¸@	‘lx’BxK0	„$$á¥ˆ±>ğ-µß*Ú*øøYµVB1 –|‹ÕµÒõW­Š•úU[*íÏRE“|ÏÌîµŸï÷óû·793ggggwÎÌœ9sÎYß™T~¼§<4>Rå™“Z™ï©-ˆÔ{6¤ÖG¶
+[SÎ3Aù±êæù©”•óGÔ]Ú^h(":D =6ÉÏ`4 İ5?ğÂè	°Äı»:“N,œI@¶ú•sòKºØ™¥ªX¼„ÆF}ÕFqÔ_¬e‹Fv~I²¥ôQ-a-e°k#¦7J[j4W\˜3xr®SÃ3GÄ·TeÒ2ú¬ÜXaYMZFL›,9ÄÌM}Ÿ˜Á$»8ƒYâÜå‡
+şzğã¡O±ï¯cşê#¥ç†Õ·¾Eæ;&-¹yûãxIàá>vïÀ¹Cï}¡éû­Å?¸qÚÚGŸôB#vÁœ8€FºOÆj¨04.d„ÚB?tüÈù¸SJuæ:»C!>D)’›-I“œœC(8…$|^²Ç‡}Ã^ƒÄxÄ‘»0SNé?‰ÍOD$Z²áAJÈpÂ@±º¹l‘›I‡*°–º·6
+}ÖFá'ìÕÃÆ˜ó¥şá³ÌÏz8zBèVPr=œle\ÁlO-7—ÅÔ7O™ÛT¦öinA	æIšì	#· †q›.Fa¤´Ó%D1µêƒŒòµê=¤gÏoêu›¿ST´`úk¯q÷İ¶q}ÉÅ—zîW.^¹ê¶¯ÖÀ˜˜:4ŸûÆµµn5VÚí6_=æû}†OÓBiö¸¯ «Ì>Ñ7Û~±o‰¸Ô¾Ö~VùGŠklVAÎ”¬)9ßÉÙU°·@œ˜11¯²àbûÅ3òe,ÊkWg¬Î[YĞUğVÎGÍú4Çğ)ıd_nÄ+²w‰¦£qìMÒ…Ğ1XNõ“«"[$¢*32#ÅŸR+VbÁà± ÖF`e +À ÉÉâÆØŒ±F[€16ê8‚¥~b26š‹:’°[€Nf3ß*¡Ìhöaõ5õ=uXå£j¥Z¯:6fÔTÚ¶j&seÀöOL7(*ãnj(QĞ™A\bî(÷Ù)í7xòõ8rÒ2š>inƒl„×R€šl°idi+M9]`BRw´Íıš}ö¢iWßtáÍİoŸnùÍíÏ]ùhãÛ{öÉ½^½ı±Ÿ^¹õ±¥©ócEËJ»oÅïìÆø¶İ]_­ûüµ­?áò3pø•#/¡ch'BµéğaXWú¡ã§J˜_#6Éñ¸Ü!'Ï’Êa±Ü·³a¤Fl¢Ï®8b²Q<±dXÆ2ö³·Œß`F4¹,ôÑ&éòÂÍÌiØüNN¥ùd&+bã|´IdúŠa®E¨;>s€©<Îe^’‰%İşÓ~Òæßëïöûy?ñÅLe2á4]÷ëĞsNP·ÂÃg“Jšg ¥|RY~”JÙYsNˆ–„M;ç¦Ìœ7JO‡ù<cze‰Q³D–ÌDlJH%Vltº—s	0vJ0.•^‹`P›
+õ¦s%w–›5£âŞÙ·c`óSÕ}›ÖÏ»½¦…¿kù#?\AÜyÕÂ;®|ÆäMô{]LÇ^D¯—Ëijä]ò^¹[ß“OË"’£r›Ü%ï±’NÈÃ²•a–%ò„“nF‚MàAŒÙ¿‡ßËwóü	^àOóñ:xŞœ/“ÅüİxF7^¡wågã“œOîuòt)”†ü\éBêµ3ßå”R£½–/oß˜`vë@•›úúúø?¿öÚ—)|üË·¨ÍèCCóq9«³½nÌàm1Ûd¾Øv£Íl6‘ç	oó"ì´Îçàİ6»HkhÄˆ[İ=€QéŒ)Ê.;Ú+í5vªğ¥´F–J/[,ØÙÊÒÎV'Z)»ÄÖ%llÛC^ßO3fÕlS«—¹•„oD•s˜JÇR	27nŠ‹wj’iÏå’45.iJË.1ŒÌAİL§`Óóİõ¤ö½7ö­Íœ-ØW\uÏ%üÇ¿ùÍWİëºä.¾îË½/Ìi ãú÷9ÕÑ'õFX0gWÂa™Ì©Îÿg;#prÒÔÒTÚQ’ˆœD˜f'SúYÌmQˆGĞ½Lš|º×“C¥Ë§û öØXÛb9m\)ÏÛx¡T	M!ŒQ–*[¸MÊ[Ü‚ø¨€³„¸“Ê„Ir¥³ÆYË×
+KÅZùj~›í^ùEá·üÂIácñŸÂRŠGQlÇªİ/Kp KRÌÔéçx>fêù+ĞayºÙÊÛèŸİ¾«†lã™Œ%S¢G:[h¦*â.˜ÙcˆÄ`½ˆp%ª‘Cí+Æ³±ÏZ™æ ¬'#ã lAØâ…Î÷3f®İÖ¬©™öÃÆ3Lû!qN—&¨2*ä“jşÌå04»TÁ±Ğ;«e•¯çˆtReSX}˜ÁE.H+“¥´´
+ª§ß“FÕõ÷è,ÚŸaùÿbº¾‘µ?"ôd0¥Ô?ŞíÑ˜’?DìÈÁ¢ıö¤®0íÒ[yŞá±äóÃİ|¾
+PÕ¨ ½ø/ûÃfv¼¼Ö”PµÓ€moˆ0Bñ­Ã‡ßzğÛ¡¯ÃİC›HôÊ¡Ëh¿¼‚R6^?8`cŠö”N2|J&˜ñ¸ñfl~aÀˆÁëFµEm{lïÙøNÛ¸¨­ÍÖe¶ñÀÍÂ™–Ä}
+Ìlö < M2šÛ~Û§âöf[›ó1ÉšŒ%Õ3†‡“
+ïBsùóye^LòÌŒ‚0;¢?J™ëú˜yùâ0gÊÂ/QîÏ’ùŸ%ı¢ş_cİYãOò'å÷Òm¯ÛÎè$ éYr0¬Ë—•Rè”BÄBVjHSÅğ®ØŞ‰sÅv¹±›gk6¦èèfÂ:¶fó1/3ÌS&­¨›°•ccn&¦s'õPİI~w?^n8‚±]afÅ…GŠ³âÂÔ.ÂM‹³·d˜-½Ãt,±—sØA'åaZ‘â¬>†0“®Gi_Œã"¿õş*9GşÌğ±W±Ù.sHfÇúñÖŞ9°)£<9Jl3Jàƒl—rc»i‘Sibw`´M¢ËáóÆ}w{œ)Éµµx¡Şö˜ŠR€ù>b¯k6ıâ~°èÑu›ï‰î8úÀ½YuSÚş£oiÃw®-çã?˜»bÕÒCûæû›W”ÿà‘Á{HÏÖ­óîûŞàï“s®¡¿øñÕ†×Æ	^ò˜Ö¯}Àı—÷4wÆ+ğ”åV@‡Ù¦áİÚ±à‰àp×%ŸËç÷Àœ~§ât9\ÙA6Ï
+²9—Í¶ìl¶e™mÙÙ °g²”Âl¶eg³-8şÂlP»bIäÎŒÚÙ„Îáß>7È¤ótæ<$mÁ½Áîà@r¤8ÅÏÆæ™>·Û2ãùÆ	—rÁ„Ë=jÂÅ[#qÀğ\8›`î…F~l»„IwG§&˜áSô‡wğÈ,Ì/¸eERD…´¸[p…±ªx¬F¦&£)f­lÉrG5ñÎ‡6½³òÁyšÒ—¿~VÇùø=ûf´Í)ºz°ƒÜØ²¡ê®W-»òéÃñ9ĞNÂë¤-ãØ0£^ÏŒŠ…Ø	¨„3…YÒ¡VºBh’¤­ÜSîŸœ¡U{ªı3‚u¶:y¶Ü³Ü¿ ¸Á¶AnĞ6x6ø‚[pŠ,Øœ—q‹l‹”ËÍ\£­Qiv(/ºiø²ÃlõfAq ,2%L
+`biñ›®Ğ,M†ŞìXÉ8#Qu‘Ç¿\‚¦_BÅ	€»²‘ÃE¾ÌƒbòFa-ÌÄÖ¸e1ÓFd@‘”!4>•Š,'ífÛiËÏ,¥ø:b!@e>lßq¡m¡¼Ê¶JæéÛ‰fñ2§}Èrá7zY4ı‘›ñ6ö_õç[ß:u°gç=½7ìì!^œsÇæ¡÷_ıówq:v¾òò+¿ùÅËGYîjâ3 =(¯2îphc´‹´j¯Ô»uÕóYiE)EiSÓÚô]ºT(ÏÌ×J—9êuáuÒzG“¶!°>< ÿÎ÷NğÔß¥ŸôL?¡ëş,>¡%R&ğåÚÅülm™ö'ûŸÓ†4»ÛÅù#T„.ø#.;r…²)XSe¥Ò¥ğ:kDİ°Ôì>4÷Ò•`Rí.9©±ä2Åé
+ímYL¯{‹I±'†Ğ7KÎ“sm”À\;O`~æB9ÛÒ6ÉæÑ™¥A|Ä<)0¿P\nªÊ—––{“ŒÕŸâc.ÀrÜÜ¨öÛùHù]ko:¶nÓ{W-»s¬ûÑÍ[òãÎıCM¶ço™?ÿ¶áİ}yëwÊ¿äyõ…—_ùè›´g5q' 5Á;ì$Aòƒ“I5Ùæ*S*CÕ¡]é{Óm%Ş’peútïôğBïÂğjïêğÊô®ôãÂë…Ÿµ<’éH¤”‘	KÈÅe¤‰üŞñvğÿÇ¡Ã_óN_jÄ.º_„‡†¸Š•²ªXSu¥Ú¥òéL‘ÎZOeÂuD¡2a„Ê„*{™2q‚ŸÒZ5-3{%ãî¯KY³ÙXfr‘É!D¿9ù5¥viéçK ¾AÂ:øYÅ×mÄnK>Ñ9œ'[-È¿gñóCŸ¶şnÇ/6>4˜ñäÖG÷mŞôğP‘&ÏÅc±¸wèºGï8;ûé«¯yéø/™{ğ7@ã¼íâF¿2&z±Æã,¾„ŸÆ/ä×ğ¼ »%Y’^·ìDœ„ílP EÎİ%a)S÷b/Étûú~dÆ÷¹áõº3:o^a.ñ…QSı¹™/|m‰R[şY;õÌ@‰S–tç‹´_ÑïQRµSÏf6åj"¼.nxhJSåe—O™:uòå¾t>şàÆYå?Î™Y¹²}ğ¸I‡Êá¸ı@‡q\À¸ŠÏôe–Ë³åéÙK23·ËwÈ×g?êıIÁÏ9§HÆU¼°…ÉbB´"¬ë¤:¹N©³×9êœë¤uò:e}c³/Ş—£Ruêì¼‰ÙË”Z{C¼!·3«3»+ûûÊwåŞSğƒq(;Îy$·7ş‹¸?79#ÍL"YI$;‰äš«D+E²’HvI£êTô²eRNÌ¡ğ©z<…·MK¥"¼ÌPÛgU†jB+BûB¯…5µ†ŞñÑĞ!zZ'z“z>š]£f>>¶ëOçû>‰)w¹K0[—ÖœFÒ")"onH3Å‡I!Ä‡†—61k¦âÔìá–ÑË™Ü6h†tÄ„ØwB:½2¤Ó«Blb’ïP?¹¬GÌÎ§ß‹”ËÇùô.ôŠü¤EI~r¬ò	ó+šŸÊn•‘“_²²h ˆTu‘"*ÁÏFAsŞË:nRØ;EèèÌû)}=[eLXe§ê—8kèŒw0Ë_KÜ˜ù^ryo‰éa '” 4ˆÚçZá‰ÄÆQşæX‚:¬ßÈ6Âéš†*òÓhÄoGÀœE9cÒ³l¾‚¸[óh^2zÉ¹bÛÆ@îƒÃWVef9RÆ¹9²"$ø0Šjit¾•8÷E,ëKX×^{-Å’¨hùˆSåœxÎXB?Àó5€õY,úÒ¨ìQo¾jûÖ	±ï¿xoMÕ¤üï-¼úùeînGGÓöu~aøúÃ÷,izñê×~/Š¬ooœ~QV0VtÉµsgnË&f]uEpAİ‚Ò¬HšWÉ.®Ú^·lÏ¥OÒqš=üw’o»¨O…º©ˆ—°ÏóUÒÂ;œ
+æ_“ª¯oÎ®j™(;=1¥òŒ•b›Ø%îyó§½b·8 fViÙW~Æz‘HØÆ­¹.³Ëâò,ëtfFßÿTÄcMĞÌ¹¥xˆ¬CA<qÿš«ìC)ƒÚIÊåOU²ïÛy¨0ŠyŠ„YV,`n¢Ñw)ó)Îôí‰–úŠUÍ×_ßûôÓŞDnúƒ{´)‘Õ·a±yèöÛ¿?§ •­ó— ß€Ç5Q*İ}‚<Ñ½~jŞuÚ(öøJ^œ-yıìõÛ»L¨Øè²"•­Ylµğ0ñüˆêI€1ğÀÈ:%à³õ–T8ÀºNqRzğ@ æ¦2¹ ]¢¤N%m©{S»S‡SùTGLyuĞ/èò1ù„ÌËÉW‡<òê°¤Ò
+“E3ÅH&fk™	…å¹¡óDTøûõÅHÅ Û½¬¬HºşƒA”Êk.§ê¤ºêÔ©,HxG9%·)
+ÌÏ¿ÖTµö7sâL8ç¾ƒ«Üşúå×hö>»»eşü;&÷ı¨oÖ†š	ä®ÁŞÛÇÏœ¿ğÎ›H›Bû¤Ry>´‚?±t6	)’€…Sˆlf±]˜mÁ"™`Ã(Ó]¦Pït—É°à,‘h@€×õBŒ­X¡B9=£åBÀfŸrf¬ù!€£·Œ¹cKêÈC¹r\)C”Yh¦²/!µÒRy^Cš¤&y+Ú‚·mÒVy‹²ï$7r7‹7I·È÷£İò÷”'ÑCÊóèq¿ò+ôå-ôºòôò%úL)€ê(AäWru¹ZƒE¶‰:KIò#ÔD “
+Ú©Tf˜‚¥´ ilRK©ÂR‰Íæ°S¡w@€W¯&PáˆÁH©"JRLV|²¬ ˜iI`S¤˜f‚¨ÈÂ¶BvdJ†a˜ßøÄá§[—Ø 3d8ÓşÉoi:•\>¸<5xêärËñìˆ„Ñ]v¾cªÛjé'û™vLMß[ŒñSCÍ?;‹98ÔÂÇ¯¿¢uÑfrë–®ñ3Ğ?<|ZÒ?†‡ÎP2ÕÂk­qœ}6ƒg–OsëóÄ@ŸËÜ €×+ÅÜ;VÜF˜aAz8L—ÓáÆ„Wx·bIªLfç¦´_ÕŞxU;Î\eXÖ¬~ôGDF¡çóy
+™í¾Ì}‡›sëæ',Wô|qSÖ#G3J´Hš)Ã6‰f—ğ‚Cö
+a9ä±ñˆì²İ%y4äå|bD
+ÛÓ`-ó¥„«MË¥É®éÜLÁçHÕöiêL÷lÏeêÏz±AºÂ³M¸Rì”
+‡Ô_Ê¹vw.Êuæ¸rÕO¡o*õl‘n”vs÷8~Œ#Ùu<‡\¿äß~/Ä¤ş—ç3á¬±3ëS5ÁTÜc¯uz¬V\*ïAnI”b¢sÑåœKäœØsö¿a”RNå„ş—ÏÖlNìó
+ŠİWîEü¥ÎİìŞî¾Å­¸z#m³a.4¤)L|VhšğiôS©Ö şÃ†c6¢MV	Ö*Šæv¯îµ!Ì[.1Ö(ªK?â%]t{<	›è³ÙD´sÌéò9.	–=	EòÁåÔêÆ+ˆ`ÑÃKªÛár²Çó /§äèàñ¨Ô&_ñÑœ˜º¬êrrÎ~ücCÑkÜª\CõÏÉbC®qãV÷5njì¶Ø°k6¼’ÉŒ9^?~ŸñYÃ¦E¡9Ÿ-_„¹üÓa¶<øÍ7Ö¸s³ğ`pC¿'Ha§¥(]İ]¸´Ï©;tòÜğ	˜×@®ác}hœª{ xU¯­î.YÈ<ÒÛ/R?Ù±°º»˜©-IÃ'ö‹º™ê±¼‡P3ßc`:e¿:Ö#£%ö Iäy§‘ÂG®°ëÜÃ'z×Ñ$ËšÇ2>~ÀS†
+<ÌÔ~¿÷œN¼)Û¦Ãy¡,…qo€™ıp9®zöĞã•|ñã÷L¸èÀ¾¡¾gÏ{XÌOº’–Áİ/¿JÖ|ùÙşôW¯1^£Â»èoÀk4üë]”¢b»ÀY ‚ú¤Êæåja‚uKæ2üŒêÁjfÈt\4/T¶L½›¿[º×uŸ:`Ä—UY5üe©œWNq¦jp¹ıZ|‡]*ô\Ê×Šµö¥®{ğne·ıÒïø¥ı¨ëí-îuù7Î·µ?)Ï9Ë[:µ¤eÅTf™£(DøºeÎAàLÛAfÖ9ªªQãUuj#–9š"¨DU´Ñ‹2Ñb#¶9/:±36Ú<GĞ˜yRãÁKœ;™ŠZ/È;ŞÏÂ<¡‹¹ f¸tnÉ¬Z^âŞş‚õÅ&öÂ€÷…ö'í³S_³Ä›Xnõ×åÖçK¨!³¾yÁ!bÄ”*¬nÑç
+¦•1#{Z™#3PÆĞãŒ2Ù‚¦”áÌŒ2ÙˆŒ8ªe"T¶cDMaôõSJ÷Š¸¬âë‡î}ÿá±‘‚Xï›CßÃ·¾óVùĞÇ$}1sÜÔâ/‡ƒ¿Æ³k‡–C½2†æs…>’Šÿiõ‘4Å§rv.R=‚]ğU·İê+¡ÂDê;©ÁWSCØb½8Â½j«´"e¹¾%ê>…3œ4ˆ;®D£è=~gĞ“cÏqä8':&:'¸îuÛs=¹ŞYşZO­·6¥ÉÓämJÙ&lvns_é»2åç-îÛ<·yoöíV³?§=ë>äûDù/ß?œƒÚ¾áHz²Gù½öH˜W§«×«œy|S˜à1[,UU‡Üf!Ÿ×ó(>8PÀcvÃŠ—ª‘ÛZ ŠhR9!‘~Rù´
+´0|ıd‘a¯ô²ÂsØC<ıxêg¢a…bÔ2tÇ8Gƒ›çfv_S{U ©ìëÛ5ñ©/bèDÔ«QPûìdˆ~çíTjP;Å0¤Ë‡d’FopÒ.eYtUw»€ßß<‹Ã!ûğGx4·ñ¿{ ´LÉ,-sÁ({:¥Ìm9&¨¥³fêjº7ÇÔy)ef†Ö4†~B,+óßä‚ŠYwÜfÚğów™ÑÄ}CÍUÙã¶/)ºâq-7;¼^MãsïİtíöÍdı—¿Ü7µv!å=¹À{C¿rá}†ÓÓO~%.2Mª~mÈ€à)élßûçÆl@òH®\¨•á2å|1¹XºD®Ñêğ"²HZ&ÏÓšñj²ZZ'_…;¥«ä[ñÒÍòø3ê =ó¤„\&ıéM,ÒÑòŒ–RB€ÁÊÔ—I,§I¹¬IQb˜À`êššÔS3A©w"óktì}p)¤«}ğ:´	Ïê®_¤â+&¸Ïtîuaä2\+]]®Ó.ÓÿÏ¦§\HÙñ>„kP+FbÎLPHÕ:3(Û ò@k'{"'L¿Œ¹…OTh‚…âŸ˜²¥5İÔ\/XË6.g2hÍ§óp\¢¢“z¥%ıüJEJJÓ=çÆZf{Eßfïö¨ÌVÈŒ>z&\&KşğEtzÖ(c‹/Å_F| ©şsŒ¥x²Ls¢‰Å)¹ä‘¥C5\Ãà¶n[‡ÿ|'	wm¼ü*ù‡´Ë†æ“í¶ß¡|t•1g¦Šs=ª»„Ğ@Ú]%1ş?ÊËÏwDcº±xoT*ìqÇl¡òp,Î•ÛÊÏ)?•Ÿ¿İ‰jJ´™VG02èÿ û
+ƒe­“ü"Ûk2+íB<¥SHéÄbXQg
+Ô[»éš.ãhRÎXB`mW6§^'6yü¬Iñ%“¢k§Û=—.oYÍKU+¢“V‹BD¯ŸCHÍ-xî„Ek.Ò”û«¿;tvÆúÎ1cŸóHlúÄûµÀàµ·Ì#æ|ş¹¡ù¸–Ù9DŞaa9ò !ÉïŠ"j„ü û@)•Q9=Ôê¯Ti…ÚO»Ÿ»h¾øİÏw@Y…@ËvFËk©¬¿öóúÍ˜~F¯h)ÑÍá2@¹”‡±Se¸]1§7C×]Î§<©å‘X¯ÜrÊsŸÂ|¹ğš‡» Û7üğvæ	½âMO~¦î$MS\„ĞOYY˜hˆ~kªÿæÄã,)N<~?i¿€¤²¶riÇå6q4IIÃÃdŞÍC=7^¤Ùï¯¾îì´Öb¥O¿y$>mÂıšíC»oÇèy)Ã/á6!?ZLe“¼?l÷ùy§pLVŠuÄtã şHÓåãtÜ§sıd©áp8©@ûP`£ùy ú¹TH?êK?ŞJ…§ÌÏb°me¶º/M1?
+ =æÒuOV\åŒYU·N4®[P±áT±‘ŒyukVIšgîäã#ëJ™]L¥ïüÙ©şüjÅ?¤0ıP1B}“Oã#|Û®³û¯Ğä€C™å·ìáÄ)CsÑ4İwöJœIşV
+DÊ…nò&ºœï@) —ˆih‹m	ZŠw¢eä	´—†şIÔyŸ€ã*ˆÑk!ÿb€÷ * – ¤Zis êÒcÈ{^e´ÑrXÜ–IQÔj[2<÷»ÛöZğ àñ Ç„2´ëó•Ò<pÍİÂh7¤ÿÎ¯†´ ^
+Ç^×³pY¼…h @z”s«Ußî?ÑD¾cø}¨K-”9àF¸Ç<ˆ/¨†<^ˆ§ìÄ/¡›ğKÃÁyˆÑupÿ4`ºÏ‚rn€ó•p]6_x*<‡ ±
+KDÀûĞsBı/…6ğÃ_3Àw‘7¸'ø½ü6Ş¶ÔöKÛWÂ$¡N¸Rèw‰C²A=ö]íßº"êDµA}A´)Úwµ¯Ü_y~ë}ÀWá;‘25åÿÿ'ºÀ±à_BE©¿?™y.í@ú_ô©ú}f	Ù·ÅVÆQ|b¼9ş@üñ¯`È>’÷ù-‰Y¹¿stì
+ı…ûëøæ¢ë‹×–ÌP0áó‰Û'Í›ôÇ²òŸW|>E©œhäOÇªT=dö3´ıU û‘ŒTC…h	ô‹µ|²Q}TN~Æ¾3@ë²pŒvÄ±=Yê´p]¾ká<ä9aá6”>±pŞñ’…‹èö[¸„Æác.£[Hò^Nò¹e¤ÿO°•X8ğM[“…$ÚZ,œC…¶MÎCG,Ü†TÛã.@ş~ÑrÛa—PPˆX¸ŒfÉ{9ñba”ŒauNCü5Ã)…4ñ-†,ı†3JŠg.Q\.SJ~J]4”n±p ¡´ÛÂ†ÒÊÈÂ†rº…åÊZ8ĞPIŞh¨ìe¸BŸÓ9›ávúlÎ%w°ô5w1¼á}6ç†{÷8oc¸åy€á)¬œ'îgé‡b×¾Èğ0Ësœái,ÏI†G~šáÙ,ÿWÏ§¸Kaø†).±çwÅÎîå*¢¸ÃLŸÂpV×lô8ÒQ[„Ö¢FˆçÀœ« mCm,eµNÃzHob9ÆÂ™*ßÍ/€´+àúNÔÁ!n„Ü›!l€œU€7ÁµÍìÜh`õvá½ÊGåÔ/È[#–Ùaİ_G äqh<`¹PRZg[á|+Z%æ*ëÛ®õß:*ß Âè'hbõ©èduo€r6°§Yiô>ÿ{ºÑR[X‰æu‹á¨	(¥t´°zvdŞ¹RY	:+{-«‰umÊ´°çjb¹Çş¯Ÿäëù`ÓYÎ-ìY¯€ã¨ëFczvkV´ÊªË\vf-¤Ğ¶ê@6İ©ib4\á&V#³5th24	Ú –ÕFg´İñ&ÖL™m°†=k'Kk…°¥·±ûm¡”)íì™:-µ0ZšÇõ¬¤6v÷ŒæIª¯be$[¤ÙªgËÈS˜W$Ÿ£}TŞ6Öçà‰W³{˜ôØÂ›Rä›ë`Ó¼«án›EØˆºôŠf†åBş<ˆi\e=÷7—İòÿQ÷s¥7Œ´};ë_É¶LöoªÁè¾}şsMÕF´&f]:Ùı’ı’–oÖµR¶°š·²Q÷¯zBıy­Şh”Ç¥j'äÛÄ®¤O»y¤7›åĞœÍã_õ¡±ëEãÆMÔ­mÔç´¶´vnkkÔ§µ¶·µ¶×w6µ¶ŒÕ«š›õMW¬íìĞ4v4¶onl[ÕŞTß¼ ñŠMÍõíÉ«ÊY¢n¥–/ilï€ëõ	cÇ×sç4­noíh]Ó™Çr>9¶h+K›³È, ©C¯×;Ûë7Ô·¯×[×|ë³éM-z'œ[ÜÒÔÙØ /ì¬ïl„‹[
+[ÛõV8Ó®¯nİÔÒÙŞÔØ1öÛ
+I[Dƒéíõ[šZ®ĞkÖ¬iZİ¨Ñ´®‚»ÌmZ½¶µ¹¾£@ŸWÅ­nª×Öoji€jèãË&Õ¶nÒ7ÔoÓ7u4ÂAÖ´¶tê­zCSG[3œ€‡ÒÛÚ› q5œi„¸¾CoklßĞÔI}Õ6V‘f¸g-NĞ2ÚYj[{kÃ¦Õ´¶[ÖÂƒŒºÄM-«›75@›èÉ‡hmiŞ¦ç6åéVAÙ£r·üË»³ì´öí´–”<çn`RÛ*k2«QnÜ¥³q¥e{Üµ¡uKKsk}ÃùD¨7«Í1Ò.­›:Û6uê›)™!ÏÚÆæ¶ó)4xp+ÛõlÔÀ¨ÆNèµë ß~Ì¸|òœù†¡#‘¸î>n?÷<wà wˆ{òß³‚Ï
+ş=+ø÷¬àß³‚ÿù¬à<Ş{¯g}æ›Î½^¾f(g4Wf|ù[Êl†<ÛFóéüx¾šŸÉ_aÙywhr¿­”¹nfT4ÇúZÜäk[ÊëÚ->Rÿ/JøfÜ”… áú•¯ÿ¢E\no<=ö—‡N .¯'‘=Èåpi=“£F?—ÕëI)R«ÆpÔeV!u[öàÑ
+~ÃMƒğ€.€} ‡AHÏê ­ { NĞ3\éÑ£ZU‚ké*\åèS€a E!,¨Xp'À å£)­ × 8ÍÎ\ ç®bxö@Ï­,ê]×\ÄëÍÃºåì°÷ÒZ33ßŒ§_bf+7³/1“ÇN5ãœ3öÄŠºh¬8‹ªüœ*I—÷mbòR1FQ´—KAİ „¬ƒóôfÇ‹öæx„9Âahğèğ ‡{œî¢*…“O‘EÉ_É)ó9Õërí©šMşˆöàÈáï}ò>º†œ 4‡°`Àa€× >È	ø{şŞ%ï"•¼ƒ
+*V ì8ğ)€HŞP# ò#R¼€?@¨‘·¡ZoC¨’· {‹¼ö»Ò²¢ƒIZH4f!°…xüEıä·=_äAŠCKCz–ËDSP1—Ùíç‚=MÑ~òA¯ˆî­G£n Orî|é ó V´€½Ø¨`À^€n èej :9
+ğ
+Àh€0@"Çzà6ıäµøÔh•Ÿüš¼„@ñWÉ/Yü
+y‘Å/“_°øW§C|”¼Ø“EUv8àbâB8o#ÿÙ›í‰W¹	•ÌE!,¨¨Xp'€@“Ì†¨
+y•äìA³øQô„ŒuQ#>: NƒxùE€A°Gß'Füî{áñ;îŒñëoŒñ+¯ŒñæÍ€Ñ Ş°0Ä—­ ŒñšE€AĞOx&;'ZZ³ëU*ÙTÚTÚTÚ‚x²…ş¡/xúl?ìÉÏŠİg$òò£]‡p×s¸kîzw5â®¸ëZÜU».Ç]	ÜÁ]é¸ËÀ]ÏâI@Š.lôwXfq×QÜõSÜÕ»â¸+†»²q—K~’ÑsI1‹f°¨·Š:ˆ/šÜG%@ÑèóÀCøÀ0;2 “if¥Ó8³7¿Ò<[^ÔZ5‹@3AïğĞ@G B@*„• +  >&ôsŞï‘Lxğ;Y¨BXP	°à€Oö8ŸÔj=â>ö`…ÖC×Ğ#rş2á/ƒdiZDKh³¸;#XMÇ5éÃé¤ù©pÙã–ÜıØyàŸÎÏÿéDr•Lî w¢4hˆ]V|gÏiÑ~¼»'şl´*ßƒÒyèu¸ÅqâI¨ƒO@‰Æ%(B~qQOd	\¦öÄ¢‡°‹^u úEädôãH?ô£È³Ñ7õ~÷D_‡”ŸˆÜıUa¿)ÏÅû1D‡t–õ`dRô§GYÖkáÄ}=Ñ4:½:23º>ÂN4š'.ï€#C.ˆ/‹Î‚ò¦GVE(ó@´2ry´ÂÌ5^s :!a¢ùğ°yvÓ¬tVàâÒ~¼Ö(ï—Š5âD±H,3Ä¨˜&†EŸä‘4É%9$E’$Aâ%"!ÉGwÓTöîØ¦İ"Áˆg¸F ²MÊô°DĞlÔíåªIõÂ©¸º{`5ª^¥wŸY˜Õ•ùËºmYSq·§U/šÚ=)Qİ//è.MTw‹ó.[ºã;j!µ›ÜÔÑ¢¥ıx˜&İîöL££°û†ÛÃ4Î½áöÚZôo®Vz¦¸Ë.şÁJ+¥„<Oë¾»záÒî'Òj»‹(2œV[İıı…zİÒƒøïøôŒéñßhT»ô 7ÿ}ÆšÎM™^[[İ—°|HÇƒ|ĞcşÆòIğb¦ù.¥›ùî3óÅàzÈ—M#È'Ë(ÆòÅd™åã1Í·¿#{ÆôıÙÙ,O@G,OG@çhòÄb,¿eyú»hî),K$YÒ#,NE–%‚SY–%ç²ZYnÉr3»‡Ïå‰˜yœ'’yœ' OâúkœšHàŞÉµ«ëf4fÍX™5£`e÷­›×»»VéúşÕµô„ŞÍÅW®Z½–ÆõİµYÓ»WgM×÷O®û†Óuôôä¬éûQİŒEK÷×Ó{&“gdÕO¯í9¯¤ô¼{İ<r¯’yßPØ<ZX	½×ÌÒo8]JOÏ¤÷*¥÷*¥÷šiÌd÷B¬Ï[º_BSk§Õ™q/±+Ğ_W†3j§úµ¶)¬óNÎî‚ÙÊcÈ¨ívdMívĞScªÆTÑS0¦è)$«Ö©àÉáCø1ë”Éî¬©(Ñ¹©c
+ÎhšnşwÀ’:7Q‚›a¢ãÛ~pnF·Q?½£¡êîü…Õİ•ó—-İ/Šº’V©»<™f·Ïè0ÇBb9Mä¸‘Œ4­‚¦É²•ñëí¿ÉŠ™¶Iy¶é¸uÔrİéÕ‹°‚EË ®uË–‚¹}=tÔB;pw$Ë°;ù»¢uNBç&³hÑiÅæ•pIG’$#?J¬ÄÅ:¡@ôßØ€}
+endstream
+endobj
+38 0 obj
+<<
+/Filter /FlateDecode
+/Length 668
+>>
+stream
+xœmÕÍjÛP†á½®BË–.œãùkÁÒ¤,Ò–&7àÈrjˆe!;‹Ü}çóg’ÓR=¯8’xv3»º½¾¶ÇvösÚw÷ı±İl‡õÔö/S×·ıÓvhÊ¼]o»ãùîôßíVc3Ë—ï_Ç~w;löÍbÑÎ~åáá8½¶.O×§Ëi»z¾{øØÌ~Lë~ÚOÿ9ºÇç~×Çö¢Y.Ûu¿Éß­Æï«]ßÎş~şıôáuìÛùé¾×í×ıa\uı´úfqq±lq³lúaıÏY™æ;›î÷j:?{‘×2»T=¯ZªÖª­j¯:ªş\õ—ª/«şZõUÕ×U«úæ½Kå/•¿TşRùKå/•¿TşRùKå/•¿TşRùKå/•¿TşRùçôÏOMlúsdÓŸ#›şÙôçÈ¦?G6ı9²éÏ‘MlúsdÓŸ#›şÙôçÈ¦?G6ı9š…Ğ/ğı¿Ğ/ğı¿Ğ/ğı¿Ğ/ğı¿Ğ/ğı¿Ğ/ğı¿Ğ/ğı¿Ğ/ğı¿Ò¯ğ+ı
+¿Ò¯ğ+ı
+¿Ò¯ğ+ı
+¿Ò¯ğ+ı
+¿Ò¯ğ+ı
+¿Ò¯ğ+ı
+¿Ò¯ğ+ı
+¿Ò¯ğ+ı
+¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Ñoğı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ı¿Óïğ;ıĞğıĞğıĞğıĞğıĞğıĞğıĞğıĞğıçqŞØXoo¨{™¦ÜM§xZ<X9Û¡[“ã~Ä[øıÍšÁ
+endstream
+endobj
+39 0 obj
+<<
+/Author (Megha Neelamana)
+/CreationDate (D\07220261102120017\05300\04700\047)
+/Creator (anonymous)
+/Keywords null
+/ModDate (D\07220261102120017\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (Updated projects and skills)
+/Title (Megha Neelamana \055 Resume)
+/Trapped null
+>>
+endobj
+40 0 obj
+<<
+/Length 5654
+>>
+stream
+q .066667 .094118 .152941 rg BT/F2+0 18 Tf 1 0 0 .92 227.4697 759.96800 Tm (Megha Neelamana)Tj ET .2 .254902 .333333 rg BT/F3+0 8 Tf 1 0 0 .92 196.5313 749.59040 Tm (meghakn230@gmail.com | 07553990493 | LinkedIn | Portfolio)Tj ET .098039 .223529 .333333 rg BT/F2+0 10 Tf 1 0 0 .92 43.44 732.29440 Tm (PROFESSIONAL SUMMARY)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 723.47374 Tm (AI and software engineer with an MSc in Data Science and Artificial Intelligence and experience building full-stack AI products, agentic workflows, and)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 43.44 717.23852 Tm (scalable backend systems. Skilled in Python, TypeScript, cloud infrastructure, machine learning, and observability, with a track record of shipping production)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 43.44 711.00321 Tm (features as a sole developer and early team member.)Tj ET .098039 .223529 .333333 rg BT/F2+0 10 Tf 1 0 0 .92 43.44 699.90134 Tm (EXPERIENCE)Tj ET 0 0 0 rg BT/F2+0 8.1 Tf 1 0 0 .92 43.44 690.70048 Tm (HyperionWave)Tj ET BT/F3+0 8.1 Tf 1 0 0 .92 101.9554 690.70048 Tm (Sep 2025 - Present)Tj ET .2 .2 .2 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 684.54131 Tm (AI Engineer)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 46.44 678.45811 Tm <012044657369676e20616e6420696d706c656d656e7420616476616e636564206c6f67696320616e6420616c676f726974686d73207573696e67204d6f64656c20436f6e746578742050726f746f636f6c20284d43502920746f20656e68616e636520746865206465636973696f6e2d6d616b696e6720616363757261637920616e64206175746f6e6f6d6f7573>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 672.22280 Tm (behavior of AI agents.)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 665.68334 Tm <0120417263686974656374656420616e6420646576656c6f706564206120637573746f6d204149204f62736572766162696c6974792044617368626f617264207468617420616e616c797a657320616e64206964656e746966696573207061747465726e7320696e204d435020746f6f6c2063616c6c732c20656e61626c696e672070726f61637469766520646574656374696f6e206f66>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 659.44811 Tm (logic loops and anomalous agent behaviors.)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 652.90866 Tm <0120436f6c6c61626f72617465206f6e2074686520656e642d746f2d656e642074657374696e6720616e64206f7074696d697a6174696f6e206f662041492070726f647563742066656174757265732c207574696c697a696e67207061747465726e2d626173656420696e73696768747320746f2064657369676e20736f6c7574696f6e7320746861742070726576656e742073797374656d>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 646.67334 Tm (failures.)Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 640.13388 Tm <0120526566696e6520414920726561736f6e696e67206672616d65776f726b7320746f20656e7375726520686967682d706572666f726d616e636520657865637574696f6e206f6620636f6d706c657820746f6f6c2d63616c6c696e67207461736b732077697468696e207468652070726f647563742065636f73797374656d2e>Tj ET BT/F2+0 8.1 Tf 1 0 0 .92 43.44 632.45391 Tm (Hedgwork)Tj ET BT/F3+0 8.1 Tf 1 0 0 .92 84.84571 632.45391 Tm (Jan 2025 - Aug 2025)Tj ET .2 .2 .2 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 626.29466 Tm (Software Engineer, AI Engineer)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 46.44 620.21146 Tm <01205370656172686561646564207468652064657369676e20616e6420696e746567726174696f6e206f662066756c6c2d737461636b20414920736f6c7574696f6e7320666f722061207370656369616c697a656420485220706c6174666f726d2c20696e636c7564696e672041492d706f776572656420617373697374616e747320616e64204e4c502d64726976656e2063686174626f74732e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 613.67200 Tm <0120446576656c6f70656420616e64206d61696e7461696e6564205245535466756c204150497320616e64206261636b656e64206d6963726f7365727669636573207573696e6720507974686f6e2c204e6f64652e6a732c20616e6420417a75726520436c6f75642e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 607.13255 Tm <01204d616e6167656420616e64206f7074696d697a6564206c617267652d7363616c652064617461626173652061726368697465637475726573207573696e6720417a7572652053514c20616e642044796e616d6f44422c20656e737572696e67206869676820617661696c6162696c69747920616e6420717565727920706572666f726d616e63652e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 600.59309 Tm <0120427269646765642074686520676170206265747765656e2066726f6e74656e6420616e64206261636b656e64207465616d7320746f2064656c69766572207365616d6c6573732c207363616c61626c6520736f66747761726520657870657269656e63657320666f7220656e746572707269736520636c69656e74732e>Tj ET BT/F2+0 8.1 Tf 1 0 0 .92 43.44 592.91311 Tm (Shink AI Tech)Tj ET BT/F3+0 8.1 Tf 1 0 0 .92 99.2501 592.91311 Tm (Dec 2023 - Jul 2024)Tj ET .2 .2 .2 rg BT/F3+0 7.6 Tf 1 0 0 .92 43.44 586.75385 Tm (Software Engineer)Tj ET 0 0 0 rg BT/F3+0 7.6 Tf 1 0 0 .92 46.44 580.67065 Tm <0120456e67696e656572656420637269746963616c206261636b656e6420616e642066726f6e74656e642073797374656d7320666f722061205361615320706c6174666f726d20616e64206d6f62696c6520646174696e67206170706c69636174696f6e2e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 574.13119 Tm <0120496e7465677261746564204157532052656b6f676e6974696f6e20746f20646576656c6f70206120726f62757374207573657220766572696669636174696f6e20616e642062696f6d6574726963206964656e7469747920746f6f6c2e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 567.59174 Tm <0120496d706c656d656e746564206175746f6d617465642043492f434420706970656c696e657320616e6420636f6e7461696e6572697a6564206d6963726f73657276696365732076696120446f636b65722c207369676e69666963616e746c7920696d70726f76696e67206465706c6f796d656e74206672657175656e637920616e642073797374656d2073746162696c6974792e>Tj ET BT/F3+0 7.6 Tf 1 0 0 .92 46.44 561.05228 Tm <01204f726368657374726174656420646174612073796e6368726f6e697a6174696f6e206163726f7373204d6f6e676f444220616e642044796e616d6f444220696e7374616e6365732c206d61696e7461696e696e672031303025206461746120696e74656772697479206163726f73732064697374726962757465642073657276696365732e>Tj ET Q
+endstream
+endobj
 41 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/BBox [ 0 0 612 792 ]
+/Matrix [ 1 0 0 1 0 0 ]
+/Resources <<
+/Font 33 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Length 14617
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.098039 .223529 .333333 rg
+BT 1 0 0 1 43.44 551.84500 Tm /F2+0 9.2 Tf 11.04 TL (PROJECTS) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 543.19467 Tm /F2+0 6.81 Tf (ClauseGate | Contract Renewal & Approval Workspace) Tj ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 537.18040 Tm /F3+0 6.81 Tf (https://github.com/meghakn03/ClauseGate) Tj ET
+0 0 0 rg
+BT 1 0 0 1 43.44 531.16613 Tm /F3+0 6.81 Tf (Retrieves and cites controlling renewal clauses from synthetic contracts with Mastra, TypeScript, and pgvector on PGlite.) Tj ET
+0 0 0 rg
+BT 1 0 0 1 43.44 525.15187 Tm /F3+0 6.81 Tf (Requires explicit approval for reminder writes, retries safely with idempotency keys, and compares prompt versions with regression tests.) Tj ET
+0 0 0 rg
+BT 1 0 0 1 43.44 518.62762 Tm /F2+0 6.81 Tf (BenchTrace | Embedded Telemetry Capture & Replay Workbench) Tj ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 512.61336 Tm /F3+0 6.81 Tf (https://github.com/meghakn03/BenchTrace) Tj ET
+0 0 0 rg
+BT 1 0 0 1 43.44 506.59909 Tm /F3+0 6.81 Tf (Captures ESP32 temperature readings over USB serial with Arduino C++ firmware, a TMP36 sensor, and a Python/FastAPI recorder backed by SQLite.) Tj ET
+0 0 0 rg
+BT 1 0 0 1 43.44 500.58482 Tm /F3+0 6.81 Tf (React/TypeScript dashboard flags missing readings and disconnects, replays traces at new alert thresholds, and supports deterministic fault simulation.) Tj ET
+0 0 0 rg
+BT 1 0 0 1 43.44 494.06058 Tm /F2+0 6.81 Tf (SentinelBridge | Security Event Ingestion & Splunk Connector) Tj ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 488.04631 Tm /F3+0 6.81 Tf (https://github.com/meghakn03/SentinelBridge) Tj ET
+0 0 0 rg
+BT 1 0 0 1 43.44 482.03205 Tm /F3+0 6.81 Tf (Normalizes security events and forwards them to Splunk HEC with Python and FastAPI. SQLite checkpoints enable resumable ingestion and deduplication.) Tj ET
+0 0 0 rg
+BT 1 0 0 1 43.44 476.01779 Tm /F3+0 6.81 Tf (Honors Retry-After with exponential backoff and exposes Prometheus metrics.) Tj ET
+0 0 0 rg
+BT 1 0 0 1 43.44 469.49354 Tm /F2+0 6.81 Tf 8.172 TL (AssetOps | Enterprise Asset Management & Knowledge Graph Assistant) Tj T* ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 463.47927 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/EnterpriseKnowledgeGraphAgent.git) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 457.46500 Tm /F3+0 6.81 Tf 8.172 TL (Models assets, work orders and technician dependencies with RDFLib; Python/FastAPI and authenticated MCP tools power a JavaScript dashboard. FAISS + BM25 retrieval) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 451.45075 Tm /F3+0 6.81 Tf 8.172 TL (cites maintenance sources; role-based writes and transactional audits; pytest and DeepEval tool-correctness checks.) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 444.92650 Tm /F2+0 6.81 Tf 8.172 TL (StockFlow | Order & Inventory Management System) Tj T* ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 438.91223 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/StockFlow.git) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 432.89797 Tm /F3+0 6.81 Tf 8.172 TL (Manages products, customers and order fulfilment with ASP.NET Core, C#, Blazor, EF Core and SQL Server. Transactional stock reservations prevent overselling;) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 426.88370 Tm /F3+0 6.81 Tf 8.172 TL (cancellation restores availability; role-based access, audit history, SQL reports, and SQL Server integration tests.) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 420.35946 Tm /F2+0 6.81 Tf 8.172 TL (DeployPilot | Kubernetes Application Deployment Platform) Tj T* ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 414.34519 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/DeployPilot.git) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 408.33093 Tm /F3+0 6.81 Tf 8.172 TL (Simplifies Kubernetes application deployment with a Go dashboard and HTTP API. Custom Kubernetes controller reconciles Deployments and Services; bearer-token) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 402.31666 Tm /F3+0 6.81 Tf 8.172 TL (authentication and namespace/image allowlists; Prometheus metrics, Grafana dashboard, and Kustomize manifests.) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 395.79241 Tm /F2+0 6.81 Tf 8.172 TL (Folio | Financial Document Intelligence) Tj T* ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 389.77816 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/Folio.git) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 383.76389 Tm /F3+0 6.81 Tf 8.172 TL (Helps users find evidence in company filings and financial reports. PDF/HTML ingestion with source-linked passages; RAG using FAISS with hybrid semantic and keyword) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 377.74962 Tm /F3+0 6.81 Tf 8.172 TL (retrieval; retrieval quality measured against labeled passages.) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 371.22537 Tm /F2+0 6.81 Tf 8.172 TL (LedgerLens | Personal Finance Transaction Monitor) Tj T* ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 365.21111 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/LedgerLens.git) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 359.19685 Tm /F3+0 6.81 Tf 8.172 TL (Helps reviewers investigate unusual synthetic card transactions through a local fintech dashboard. Rules flag large purchases and rapid activity with review notes;) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 353.18258 Tm /F3+0 6.81 Tf 8.172 TL (Kubernetes/Helm deployment; health checks, observability, CI, and rollback guidance.) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 346.65834 Tm /F2+0 6.81 Tf 8.172 TL (LoopLab | ML Experimentation Platform) Tj T* ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 340.64407 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/LoopLap.git) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 334.62980 Tm /F3+0 6.81 Tf 8.172 TL (Enables controlled experiments on a Fashion-MNIST image classifier. PyTorch training with a rule-based agent testing one configuration change at a time; validation results) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 328.61554 Tm /F3+0 6.81 Tf 8.172 TL (compared with the best run; React dashboard, FastAPI, and SQLite experiment tracking.) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 322.09130 Tm /F2+0 6.81 Tf 8.172 TL (TraceScope | Agent Trace Replay and Evaluation Workbench) Tj T* ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 316.07703 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/TraceScope.git) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 310.06276 Tm /F3+0 6.81 Tf 8.172 TL (Helps developers inspect and evaluate recorded AI-agent behavior without live model calls. React/TypeScript interface with a Python/FastAPI backend; searchable traces with) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 304.04850 Tm /F3+0 6.81 Tf 8.172 TL (loop, retry, latency, and error alerts; deterministic replay, baseline evaluation, and SQLite/JSON trace storage.) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 297.52426 Tm /F2+0 6.81 Tf 8.172 TL (FilingFlow | SEC Filings Pipeline & Data Lakehouse) Tj T* ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 291.50999 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/FillingFlow.git) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 285.49573 Tm /F3+0 6.81 Tf 8.172 TL (Orchestrates SEC filing ingestion, validation, deduplication, and XBRL metric extraction with Apache Airflow; PostgreSQL serving tables and a Parquet/DuckDB lake with) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 279.48146 Tm /F3+0 6.81 Tf 8.172 TL (bronze, silver, and gold layers; retries, backfills, task logs, failure alerts, and a live dashboard; Docker Compose and GitHub Actions CI.) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 272.95722 Tm /F2+0 6.81 Tf 8.172 TL (AeroControl | Ground Control Station Simulator) Tj T* ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 266.94295 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/AeroControl.git) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 260.92869 Tm /F3+0 6.81 Tf 8.172 TL (Simulates vehicle telemetry and mission commands with a Rust/Tokio backend and Flutter/Dart dashboard; gRPC and Protocol Buffers communication, health alerts, fault) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 254.91443 Tm /F3+0 6.81 Tf 8.172 TL (detection, automatic reconnection, and event logging; unit and integration tests, Docker Compose, and GitHub Actions CI/CD.) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 248.39017 Tm /F2+0 6.81 Tf 8.172 TL (GPU Fleet Lab | GPU Cluster Management Platform) Tj T* ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 242.37591 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/GPUFleetLab.git) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 236.36165 Tm /F3+0 6.81 Tf 8.172 TL (Manages 16 simulated GPUs across four nodes with React and FastAPI; Kueue quotas, borrowing, priority preemption, and node-failure recovery; kind/Podman and KWOK) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 230.34738 Tm /F3+0 6.81 Tf 8.172 TL (deployment, Prometheus/Grafana monitoring and alerts, Helm automation, and integration tests.) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 223.82313 Tm /F2+0 6.81 Tf 8.172 TL (QubitGuard | Quantum Error Correction Simulator & Decoder Benchmarking Platform) Tj T* ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 217.80887 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/QubitGuard.git) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 211.79460 Tm /F3+0 6.81 Tf 8.172 TL (Simulates noisy repetition and surface-code memories with Stim; compares PyMatching MWPM and baseline decoders using seeded distance sweeps and confidence) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 205.78034 Tm /F3+0 6.81 Tf 8.172 TL (intervals. React/TypeScript dashboard, FastAPI, SQLite, Plotly; pytest, Docker Compose, and GitHub Actions CI.) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 199.25609 Tm /F2+0 6.81 Tf 8.172 TL (FrameSight | Video Object Detection & Tracking Dashboard) Tj T* ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 193.24183 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/FrameSight.git) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 187.22756 Tm /F3+0 6.81 Tf 8.172 TL (Detects and tracks objects in uploaded videos and live webcam streams using Python, OpenCV, YOLO \(Ultralytics\), and ByteTrack; confidence-labeled bounding boxes and) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 181.21329 Tm /F3+0 6.81 Tf 8.172 TL (unique track IDs; Streamlit dashboard with category counts, activity charts, and Pandas CSV exports.) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 174.68906 Tm /F2+0 6.81 Tf 8.172 TL (BioForge Lab | Computational Biology & AI Experimentation Platform) Tj T* ET
+0 .4 1 rg
+BT 1 0 0 1 43.44 168.67479 Tm /F3+0 6.81 Tf 8.172 TL (https://github.com/meghakn03/BioForgeLab.git) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 162.66053 Tm /F3+0 6.81 Tf 8.172 TL (Analyses DNA/protein FASTA sequences with Biopython and predicts protein solubility on public eSOL data using scikit-learn; baseline comparisons and bootstrap intervals;) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 156.64625 Tm /F3+0 6.81 Tf 8.172 TL (React/TypeScript dashboard, FastAPI, PostgreSQL, MLflow experiment tracking, Docker Compose, and pytest.) Tj T* ET
+.098039 .223529 .333333 rg
+BT 1 0 0 1 43.44 146.68228 Tm /F2+0 9.2 Tf 11.04 TL (EDUCATION) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 137.96864 Tm /F2+0 6.9 Tf 8.28 TL (University of Liverpool) Tj T* ET
+BT 1 0 0 1 120.2046 137.96864 Tm /F3+0 6.9 Tf 8.28 TL (| 2024 - 2025) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 131.88402 Tm /F3+0 6.9 Tf 8.28 TL (MSc in Data Science & Artificial Intelligence, Data Science) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 125.28943 Tm /F2+0 6.9 Tf 8.28 TL (Yenepoya University) Tj T* ET
+BT 1 0 0 1 113.3181 125.28943 Tm /F3+0 6.9 Tf 8.28 TL (| 2020 - 2023) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 119.20482 Tm /F3+0 6.9 Tf 8.28 TL (BSc in Forensic Science, Data Analytics & Cybersecurity, Forensic Science GPA: 8.83 / 10) Tj T* ET
+.098039 .223529 .333333 rg
+BT 1 0 0 1 43.44 109.23381 Tm /F2+0 9.2 Tf 11.04 TL (SKILLS) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 100.77515 Tm /F3+0 6.6 Tf 7.92 TL (C#, .NET, ASP.NET Core, Blazor, Entity Framework Core, SQL Server, SQL Transactions, Concurrency Control, Role-Based Authorization, xUnit, OpenAPI, Query Optimization,) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 94.88398 Tm /F3+0 6.6 Tf 7.92 TL (Model Context Protocol \(MCP\), Agentic Workflows, LLM Logic Design, NLP, Pattern Recognition, Behavioral Analytics, AWS Rekognition, Python, JavaScript, HTML, CSS,) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 88.99281 Tm /F3+0 6.6 Tf 7.92 TL (TypeScript, C++, Java, Node.js, Express.js, Flask, RESTful APIs, GraphQL, WebSockets, Microservices, React.js, React Native, Next.js, Angular, Dashboard Development, Azure) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 83.10165 Tm /F3+0 6.6 Tf 7.92 TL (SQL, DynamoDB, MongoDB, MySQL, SQL, Data Lake, AWS \(Lambda, S3, ECS\), Azure \(AI Foundry, SQL\), Docker, CI/CD \(GitHub Actions, TeamCity\), Serverless Architecture,) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 77.21049 Tm /F3+0 6.6 Tf 7.92 TL (Agile/Scrum, Git, Technical Documentation, System Design, Go, Kubernetes, Helm, Kubernetes Controllers, Kustomize, kind, Prometheus, Grafana, PyTorch, Machine Learning,) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 71.31932 Tm /F3+0 6.6 Tf 7.92 TL (FastAPI, SQLite, RAG, FAISS, Semantic Search, Hybrid Retrieval, Retrieval Evaluation, RDFLib, RDF, Knowledge Graphs, Dependency Analysis, BM25, Reciprocal Rank Fusion,) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 65.42816 Tm /F3+0 6.6 Tf 7.92 TL (DeepEval, Agent Safety Evaluation, Audit Logging, Financial Document Processing, Transaction Monitoring, Experiment Tracking, Trace Replay, AI Observability, JSON,) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 59.53699 Tm /F3+0 6.6 Tf 7.92 TL (Credential Redaction, Apache Airflow, ETL/ELT Pipelines, Workflow Orchestration, PostgreSQL, DuckDB, Apache Parquet, Lakehouse Architecture, Medallion Architecture, Data) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 53.64583 Tm /F3+0 6.6 Tf 7.92 TL (Modeling, Data Validation, Deduplication, Idempotent Processing, Historical Backfills, Pipeline Monitoring, Webhooks, SEC EDGAR, XBRL, Docker Compose, Bash, Unit Testing,) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 47.75466 Tm /F3+0 6.6 Tf 7.92 TL (Integration Testing, Rust, Tokio, Flutter, Dart, gRPC, Protocol Buffers, Podman, KWOK, Kueue, GNU Make, pytest, Stim, PyMatching, NumPy, Tailwind CSS, Plotly, Quantum) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 41.86349 Tm /F3+0 6.6 Tf 7.92 TL (Error Correction, Decoder Benchmarking, Computer Vision, OpenCV, YOLO \(Ultralytics\), ByteTrack, Streamlit, Pandas, Object Detection, Object Tracking, Video Processing,) Tj T* ET
+0 0 0 rg
+BT 1 0 0 1 43.44 35.97233 Tm /F3+0 6.6 Tf (Real-Time Inference, Biopython, scikit-learn, MLflow, SQLAlchemy, FASTA Sequence Analysis, Protein Feature Extraction, Protein Solubility Prediction,) Tj ET
+0 0 0 rg
+BT 1 0 0 1 43.44 30.08116 Tm /F3+0 6.6 Tf (Splunk HEC, SIEM Integration, Security Event Normalization, Exponential Backoff, ESP32, Arduino Firmware, ADC Sampling, USB Serial \(UART\), Fault Injection, Vite,) Tj ET
+0 0 0 rg
+BT 1 0 0 1 43.44 24.19000 Tm /F3+0 6.6 Tf (Mastra, PGlite, pgvector, Contract Clause Retrieval, Human-in-the-Loop Tool Approval, Prompt Regression Testing) Tj ET
+
+endstream
+endobj
+42 0 obj
 <<
 /Type /Annot
 /Subtype /Link
-/Rect [ 43.44 527.410598 173.282219 533.810598 ]
+/Rect [ 43.44 536.1804 172.5274 542.5804 ]
 /Border [ 0 0 0 ]
 /A <<
 /S /URI
-/URI (https\072\057\057github\056com\057meghakn03\057BenchTrace)
+/URI (https\072\057\057github\056com\057meghakn03\057ClauseGate)
 >>
 >>
 endobj
 xref
-0 42
+0 43
 0000000000 65535 f 
 0000000015 00000 n 
 0000000083 00000 n 
 0000000142 00000 n 
-0000000476 00000 n 
-0000000688 00000 n 
-0000000899 00000 n 
-0000001099 00000 n 
-0000001322 00000 n 
-0000001525 00000 n 
-0000001730 00000 n 
-0000001930 00000 n 
-0000002135 00000 n 
-0000002337 00000 n 
-0000002542 00000 n 
-0000002748 00000 n 
-0000002954 00000 n 
-0000003160 00000 n 
-0000003366 00000 n 
-0000003571 00000 n 
-0000003778 00000 n 
-0000009485 00000 n 
-0000009581 00000 n 
-0000010715 00000 n 
-0000010970 00000 n 
-0000038533 00000 n 
-0000039279 00000 n 
-0000040375 00000 n 
-0000040618 00000 n 
-0000070745 00000 n 
-0000071493 00000 n 
-0000071710 00000 n 
-0000085045 00000 n 
-0000085104 00000 n 
-0000085212 00000 n 
-0000086303 00000 n 
-0000086546 00000 n 
-0000116608 00000 n 
-0000117349 00000 n 
-0000117680 00000 n 
-0000123387 00000 n 
-0000137443 00000 n 
+0000000483 00000 n 
+0000000695 00000 n 
+0000000906 00000 n 
+0000001104 00000 n 
+0000001306 00000 n 
+0000001529 00000 n 
+0000001732 00000 n 
+0000001938 00000 n 
+0000002138 00000 n 
+0000002343 00000 n 
+0000002545 00000 n 
+0000002750 00000 n 
+0000002956 00000 n 
+0000003162 00000 n 
+0000003368 00000 n 
+0000003572 00000 n 
+0000003775 00000 n 
+0000003980 00000 n 
+0000009687 00000 n 
+0000009783 00000 n 
+0000010917 00000 n 
+0000011172 00000 n 
+0000038735 00000 n 
+0000039481 00000 n 
+0000040577 00000 n 
+0000040820 00000 n 
+0000070947 00000 n 
+0000071695 00000 n 
+0000071912 00000 n 
+0000085968 00000 n 
+0000086027 00000 n 
+0000086135 00000 n 
+0000087226 00000 n 
+0000087469 00000 n 
+0000117531 00000 n 
+0000118272 00000 n 
+0000118603 00000 n 
+0000124310 00000 n 
+0000139135 00000 n 
 trailer
 <<
-/Size 42
+/Size 43
 /Root 1 0 R
-/Info 38 0 R
+/Info 39 0 R
 /ID [ <b1e7b54c25ad98afe3b5fd6d2e6a0661> <248d9a7fca4843591c2c27d46f8e761a> ]
 >>
 startxref
-137642
+139328
 %%EOF

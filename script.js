@@ -1,10 +1,46 @@
 const roleContent={
-  ai:{label:'AI ENGINEER',heading:'Make intelligent systems observable.',description:'TraceScope replays agent runs and flags loops, tool failures and latency; LoopLab tests one proposed model change at a time behind a promotion gate. QubitGuard visualizes quantum error correction experiments and decoder comparisons. FrameSight detects and tracks objects in videos and webcam streams. BioForgeLab compares protein-solubility regression experiments. At HyperionWave, I designed MCP decision logic and built a dashboard to surface tool-call patterns and anomalies.',tags:['TraceScope','LoopLab','QubitGuard','Experiment observability'],projects:['ledger','folio','looplab','tracescope','qubitguard','framesight','bioforgelab']},
-  data:{label:'DATA ENGINEER',heading:'Make information useful and traceable.',description:'FilingFlow orchestrates SEC data ingestion into a Parquet and DuckDB lake, with PostgreSQL serving tables. Folio grounds answers in filings; LedgerLens applies deterministic rules to synthetic transactions. FrameSight turns video detections into category statistics and CSV exports. At Shink AI Tech, I built MongoDB and DynamoDB synchronization.',tags:['FilingFlow','Apache Airflow','Parquet','DuckDB'],projects:['folio','ledger','tracescope','filingflow','framesight','bioforgelab','benchtrace']},
+  ai:{label:'AI ENGINEER',heading:'Make intelligent systems observable.',description:'TraceScope replays agent runs and flags loops, tool failures and latency; LoopLab tests one proposed model change at a time behind a promotion gate. QubitGuard visualizes quantum error correction experiments and decoder comparisons. FrameSight detects and tracks objects in videos and webcam streams. BioForgeLab compares protein-solubility regression experiments. ClauseGate verifies contract citations and asks for approval before creating a reminder. At HyperionWave, I designed MCP decision logic and built a dashboard to surface tool-call patterns and anomalies.',tags:['TraceScope','LoopLab','QubitGuard','Experiment observability'],projects:['ledger','folio','looplab','tracescope','qubitguard','framesight','bioforgelab']},
+  data:{label:'DATA ENGINEER',heading:'Make information useful and traceable.',description:'FilingFlow orchestrates SEC data ingestion into a Parquet and DuckDB lake, with PostgreSQL serving tables. Folio grounds answers in filings; LedgerLens applies deterministic rules to synthetic transactions. FrameSight turns video detections into category statistics and CSV exports. SentinelBridge normalizes security events and checkpoints delivery to Splunk. At Shink AI Tech, I built MongoDB and DynamoDB synchronization.',tags:['FilingFlow','Apache Airflow','Parquet','DuckDB'],projects:['folio','ledger','tracescope','filingflow','framesight','bioforgelab','benchtrace']},
   platform:{label:'PLATFORM ENGINEER',heading:'Build the path from code to confidence.',description:'DeployPilot reconciles Kubernetes deployment requests; FilingFlow schedules, retries and monitors a multi-stage data pipeline. AeroControl streams live telemetry through a resilient gRPC service. GPUFleetLab explores GPU fleet operations. At Shink AI Tech, I containerized microservices and implemented CI/CD pipelines.',tags:['DeployPilot','AeroControl','GPUFleetLab','Kubernetes'],projects:['ledger','tracescope','deploypilot','filingflow','aerocontrol','gpufleetlab']},
-  software:{label:'SOFTWARE ENGINEER',heading:'Ship the whole experience.',description:'Across Folio, TraceScope, LoopLab, LedgerLens, DeployPilot, FilingFlow, AeroControl, GPUFleetLab, QubitGuard, FrameSight, BioForgeLab and BenchTrace, I build user interfaces, APIs and the systems behind them. At Hedgwork, I was the sole engineer on a skill intelligence platform, delivering end-to-end features across frontend, backend, AI assistants, NLP chatbots and REST APIs.',tags:['Twelve projects','Embedded telemetry','Flutter','Rust'],projects:['ledger','folio','looplab','tracescope','deploypilot','filingflow','aerocontrol','gpufleetlab','qubitguard','framesight','bioforgelab','benchtrace']}
+  software:{label:'SOFTWARE ENGINEER',heading:'Ship the whole experience.',description:'I build user interfaces, APIs and the systems behind them. StockFlow pairs a Blazor workspace with SQL Server inventory transactions, and AssetOps brings maintenance records and work orders into one interface. At Hedgwork, I was the sole engineer on a skill intelligence platform, delivering end-to-end features across frontend, backend, AI assistants, NLP chatbots and REST APIs.',tags:['Sixteen projects','Embedded telemetry','Flutter','Rust'],projects:['ledger','folio','looplab','tracescope','deploypilot','filingflow','aerocontrol','gpufleetlab','qubitguard','framesight','bioforgelab','benchtrace']}
 };
 const cases={
+ assetops:{
+  kicker:"CASE STUDY 13 / MAINTENANCE OPERATIONS",
+  title:"AssetOps",
+  summary:"A maintenance workspace that maps equipment dependencies, finds cited guidance in manuals, and records approved work-order changes.",
+  build:"FastAPI serves a browser workspace backed by SQLite. RDFLib maps asset dependencies, and FAISS and BM25 rank maintenance records. REST and MCP share permission checks and audit logic.",
+  points:["Trace direct and indirect outage effects in the asset graph.", "Search manuals and inspection records and open the cited source passages.", "Confirm a proposed work-order edit and record the change and audit entry in one transaction."],
+  stack:["Python", "FastAPI", "RDFLib", "FAISS", "BM25", "SQLite", "MCP", "Docker"],
+  url:"https://github.com/meghakn03/EnterpriseKnowledgeGraphAgent",
+ },
+ clausegate:{
+  kicker:"CASE STUDY 14 / CONTRACT OPERATIONS",
+  title:"ClauseGate",
+  summary:"A contract renewal workspace that cites the governing clause, calculates the notice deadline, and creates a mock reminder after reviewer approval.",
+  build:"React and Vite power the TypeScript workspace. Express and Zod handle API requests. Mastra orchestrates retrieval over PGlite and pgvector, and the server verifies the cited source and calculates the deadline.",
+  points:["Compare an original agreement with a signed amendment and verify the exact wording behind the deadline.", "Review the proposed reminder date before the server sends it to a mock API.", "Reuse a stable request key after a timeout to recover the original reminder.", "Compare two prompts against the same synthetic regression cases."],
+  stack:["TypeScript", "React", "Vite", "Node.js", "Express.js", "Zod", "Mastra", "PGlite", "pgvector"],
+  url:"https://github.com/meghakn03/ClauseGate",
+ },
+ sentinelbridge:{
+  kicker:"CASE STUDY 15 / SECURITY EVENT INGESTION",
+  title:"SentinelBridge",
+  summary:"A monitored connector that normalizes paginated security events and sends them to Splunk, with checkpoints for recovery and a dashboard for run history.",
+  build:"Python, FastAPI, HTTPX and Pydantic handle the source API and Splunk HTTP Event Collector. SQLite stores checkpoints and delivery history. Docker Compose runs the connector and simulators locally.",
+  points:["Inspect normalized events by severity and view delivery totals in the dashboard.", "Resume from the last completed page and skip known deliveries using stable event IDs.", "Honor Retry-After and report retry activity and delivery outcomes through Prometheus."],
+  stack:["Python", "FastAPI", "HTTPX", "Pydantic", "Splunk HEC", "SQLite", "Prometheus", "Docker Compose"],
+  url:"https://github.com/meghakn03/SentinelBridge",
+ },
+ stockflow:{
+  kicker:"CASE STUDY 16 / INVENTORY AND ORDER MANAGEMENT",
+  title:"StockFlow",
+  summary:"An inventory and order workspace that receives stock, reserves available units at confirmation, and reports shipped revenue.",
+  build:"C# and ASP.NET Core host interactive Blazor and an authenticated REST API. Entity Framework Core manages SQL Server records. Order transitions, stock changes, and audit events commit together.",
+  points:["Track stock on hand, reserved units, and available inventory separately.", "Exercise two concurrent confirmations for the last unit and keep the conflicting order in draft.", "Report shipped revenue and best-selling products using captured order prices.", "Limit catalogue administration and audit history to authorised roles."],
+  stack:["C#", "ASP.NET Core", "Blazor", "Entity Framework Core", "SQL Server", "Docker Compose", "GitHub Actions"],
+  url:"https://github.com/meghakn03/StockFlow",
+ },
  benchtrace:{
   kicker:'CASE STUDY 12 / EMBEDDED TELEMETRY',
   title:'BenchTrace',
@@ -35,20 +71,48 @@ const cases={
 };
 const skillGroups={
  ai:[
+  ["Mastra", "ClauseGate · tool orchestration"],
+  ["Hybrid retrieval", "AssetOps · BM25 and vector search with reciprocal rank fusion"],
+  ["DeepEval", "AssetOps · optional evaluation tooling"],
+  ["Stim", "QubitGuard · noisy circuit simulation"],
+  ["PyMatching", "QubitGuard · MWPM decoding"],
   ['scikit-learn','BioForgeLab'],['Random Forest / Extra Trees','BioForgeLab · solubility regression'],['Regression evaluation','BioForgeLab · MAE, RMSE, R² and baseline comparison'],['Bootstrap confidence intervals','BioForgeLab'],['Reproducible ML experiments','BioForgeLab · fixed seeds and held-out IDs'],['MLflow','BioForgeLab · optional experiment tracking'],
   ['Computer vision','FrameSight'],['YOLO11','FrameSight · object detection'],['OpenCV','FrameSight · video decoding'],['ByteTrack','FrameSight · multi-object tracking'],['Object detection','FrameSight'],['Multi-object tracking','FrameSight'],
   ['MCP','HyperionWave'],['Agentic workflows','HyperionWave · résumé'],['LLM logic design','Résumé'],['NLP','Hedgwork'],['Pattern recognition','Résumé'],['Behavioral analytics','Résumé'],['RAG','Folio'],['Sentence Transformers','Folio'],['PyTorch','LoopLab'],['Evaluation','Folio · LoopLab'],['Tool-call analytics','HyperionWave'],['AI observability','HyperionWave'],['AWS Rekognition','Shink AI Tech'],['Quantum error correction','QubitGuard · repetition code experiments'],['MWPM decoder','QubitGuard · minimum-weight perfect matching'],['Majority-vote decoder','QubitGuard · baseline decoder'],['Monte Carlo simulation','QubitGuard · repeated-shot experiments']
  ],
  data:[
+  ["RDFLib", "AssetOps · maintenance knowledge graph"],
+  ["FAISS", "AssetOps · vector search"],
+  ["BM25", "AssetOps · keyword search"],
+  ["PGlite", "ClauseGate · embedded PostgreSQL"],
+  ["pgvector", "ClauseGate · clause retrieval"],
+  ["SQL Server", "StockFlow · inventory and order data"],
+  ["Database concurrency", "StockFlow · concurrent inventory reservations"],
+  ["Event normalization", "SentinelBridge · security event validation and normalization"],
+  ["XBRL", "FilingFlow · financial metric extraction"],
   ['Telemetry ingestion','BenchTrace · timestamped serial readings and SQLite persistence'],
   ['Biopython','BioForgeLab'],['FASTA sequence analysis','BioForgeLab · DNA and protein sequences'],['Data provenance','BioForgeLab · labelled datasets and checksum verification'],
   ['Pandas','FrameSight · detection statistics and CSV exports'],['Video analytics','FrameSight · category counts and activity history'],
   ['Python','Hedgwork · Folio · LoopLab · FilingFlow · FrameSight · BioForgeLab · BenchTrace'],['SQL','Résumé · Folio · FilingFlow'],['Apache Airflow','FilingFlow'],['Data Lake','FilingFlow · Bronze JSON, Silver Parquet and Gold summaries'],['ETL pipelines','FilingFlow · ingestion, transformation and PostgreSQL loads'],['Workflow orchestration','FilingFlow · DAG scheduling, retries and backfills'],['Data quality','FilingFlow · validation, quarantine and deduplication'],['Parquet','FilingFlow'],['DuckDB','FilingFlow'],['PostgreSQL','FilingFlow · BioForgeLab'],['SQLite','Folio · LoopLab · BioForgeLab · BenchTrace'],['Apache Kafka','User-provided skills'],['Redis','User-provided skills'],['Azure SQL','Hedgwork'],['DynamoDB','Hedgwork · Shink AI Tech'],['MongoDB','Shink AI Tech'],['MySQL','Résumé'],['Document extraction','Folio'],['Embeddings','Folio'],['SEC EDGAR','Folio · FilingFlow'],['Data synchronization','Shink AI Tech'],['Retrieval metrics','Folio']
  ],
  platform:[
+  ["Splunk HTTP Event Collector", "SentinelBridge · security event delivery"],
+  ["Kueue", "GPUFleetLab · Kubernetes scheduling mode"],
+  ["KWOK", "GPUFleetLab · Kubernetes node simulation"],
   ['Terraform','LedgerLens'],['Kubernetes','LedgerLens · GPUFleetLab'],['kind','GPUFleetLab · local virtual GPU cluster'],['GPU scheduling','GPUFleetLab'],['Kubernetes deployments','User-provided skills'],['Helm','User-provided skills'],['Kustomize','DeployPilot'],['Docker','LedgerLens · Shink AI Tech · DeployPilot · FilingFlow · AeroControl'],['Apache Airflow','FilingFlow'],['Workflow orchestration','FilingFlow'],['Rust','AeroControl'],['Tokio','AeroControl · async runtime'],['gRPC / gRPC-Web','AeroControl'],['Protocol Buffers','AeroControl'],['Nginx','AeroControl · gRPC-Web proxy'],['Linux','User-provided skills'],['AWS IAM / VPC','User-provided skills'],['Infrastructure as Code','User-provided skills'],['Cloud automation','User-provided skills'],['Prometheus / Grafana','User-provided skills · DeployPilot · GPUFleetLab'],['CI/CD','Shink AI Tech · résumé'],['GitHub Actions','LedgerLens · résumé'],['TeamCity','Résumé'],['Microservices','Hedgwork · Shink AI Tech'],['Serverless','Résumé'],['AWS Lambda','Résumé'],['Amazon S3','Résumé'],['Amazon ECS','Résumé'],['Azure AI Foundry','Résumé'],['System design','Résumé'],['Traefik','LedgerLens']
  ],
  software:[
+  ["C#", "StockFlow"],
+  ["ASP.NET Core", "StockFlow · web application and API"],
+  ["Blazor", "StockFlow · interactive workspace"],
+  ["Entity Framework Core", "StockFlow · database access"],
+  ["Role-based access control", "AssetOps · StockFlow"],
+  ["Idempotent API requests", "ClauseGate · reminder retries"],
+  ["Zod", "ClauseGate · input validation"],
+  ["HTTPX", "SentinelBridge · HTTP client"],
+  ["Tonic", "AeroControl · gRPC service"],
+  ["Tailwind CSS", "QubitGuard"],
+  ["Recharts", "LoopLab · validation accuracy plots"],
   ['ESP32','BenchTrace · TMP36 temperature telemetry'],['Arduino firmware','BenchTrace · C++ firmware for ESP32'],['ADC sampling','BenchTrace · averaged TMP36 readings'],['USB serial (UART)','BenchTrace · newline-delimited JSON frames'],['Fault injection','BenchTrace · deterministic sensor and serial faults'],
   ['Plotly','BioForgeLab · experiment visualization'],['SQLAlchemy','BioForgeLab · dataset and run persistence'],['Pydantic','BioForgeLab · API validation'],
   ['Streamlit','FrameSight'],['WebRTC','FrameSight · browser webcam streaming'],
@@ -215,7 +279,188 @@ document.querySelectorAll('.role-tab').forEach(button=>button.addEventListener('
     tab.setAttribute('aria-pressed',String(active));
   });
 }));
+const projectScreenshots = {
+  aerocontrol: [
+    "The ground station is receiving live simulated telemetry while the vehicle is disarmed.",
+    "During the mission the dashboard shows current flight values, route progress, and recent altitude and speed history.",
+    "GPS loss switches the simulated vehicle to Hold and raises a navigation alert.",
+    "The battery alert appears as the simulator switches to Landing.",
+    "The interrupted link disables controls and leaves the last telemetry visible.",
+    "Live telemetry and the ground controls return after reconnecting.",
+  ],
+  assetops: [
+    "The dashboard brings asset health, open work orders, and knowledge sources together.",
+    "The registry shows six assets and lets operators search or filter by status.",
+    "The graph shows the dependency paths and lists all four affected assets beside the selected panel.",
+    "A vibration search surfaces matching material in the knowledge library.",
+    "The assistant quotes two passages and names the search tool it used.",
+    "A citation opens the original pump manual passage and identifies the linked asset.",
+    "The work-order queue shows status, priority, due date, and assigned technician.",
+    "The browser assistant asks the operator to confirm the exact change.",
+    "A viewer can inspect the completed order with read-only controls.",
+    "The admin audit trail records the actor and the change from in progress to completed.",
+  ],
+  benchtrace: [
+    "A completed mixed-fault run. The chart breaks at a sequence gap, and the timeline shows what happened and when.",
+    "USB serial setup accepts a port for a connected ESP32.",
+    "Simulator setup lets the operator choose a fault scenario and alert threshold.",
+    "During capture, the dashboard updates the temperature plot and shows the most recent sample and reading count.",
+    "The recorded timeline places all four events in order.",
+    "Replay compares alert counts across the whole trace at the recorded and proposed thresholds.",
+    "Selecting Missing readings jumps the replay cursor to the first fault and shows the trace up to that point.",
+  ],
+  bioforgelab: [
+    "The workspace shows sequence collections, datasets, and experiments in the synthetic sandbox.",
+    "The dataset card records the size, grouping, and synthetic provenance.",
+    "The training form records model family, seed, tree count, and hold-out fraction.",
+    "The scatter plot shows prediction errors, and the bar chart ranks feature importance.",
+    "The comparison shows evaluation metrics and confirms a matched test set.",
+    "Candidate results distinguish tree disagreement from a calibrated prediction interval.",
+    "The DNA example shows the uploaded collection and nucleotide composition.",
+    "The evidence summary references the selected experiment and its dataset limits.",
+  ],
+  clausegate: [
+    "Renewal workspace with the Northstar review question, contract and prompt controls, and quick-start examples.",
+    "Northstar’s original agreement gives 30 days’ notice. The signed amendment replaces it with 60 days.",
+    "The review shows the exact passage, the source section, and the calculated deadline.",
+    "The proposed date and deadline are visible before the reviewer approves or declines.",
+    "After approval, the workspace displays the mock API receipt.",
+    "The activity log records approval, timeout, retry, and recovery of the original reminder.",
+    "The comparison shows the baseline citation failure and the current prompt passing all three scenarios.",
+    "The retry test also checks that concurrent approvals return the same reminder.",
+    "Meridian returns a no-clause result.",
+    "Atlas Cloud records a declined reminder.",
+  ],
+  deploypilot: [
+    "The dashboard shows deployment requests and health counts for the selected namespace. Screenshots are from the recorded local demo.",
+    "The demo submits an approved local image, one replica, and an HTTP readiness path.",
+    "The dashboard shows the saved request as Progressing with 0 of 1 replicas ready.",
+    "The same request becomes Healthy with 1 of 1 replicas ready. The detail view names the managed Deployment and Service.",
+  ],
+  filingflow: [
+    "The live dashboard shows a PostgreSQL connection, pipeline stages, and results from the synthetic demo.",
+    "The dashboard displays the path from raw filing data to analysis and serving.",
+    "The dashboard shows the metric, accession, date context, and original XBRL concept.",
+    "The run table shows three historical intervals, the repeat run, and the failed callback demonstration.",
+    "The dashboard shows the failure alert and the fetch task that raised it.",
+    "Airflow shows the seven completed tasks in the FilingFlow DAG test.",
+  ],
+  folio: [
+    "The research workspace shows the indexed corpus, ranked source passages, and options for adding another report.",
+    "The workspace offers local file upload or SEC EDGAR lookup by ticker.",
+    "The library lists the two indexed files and their passage counts.",
+    "Folio rejects an upload that contains too little readable text.",
+    "Data health records one failed attempt and one skipped duplicate.",
+    "The lineage table tracks ingestion stages, outcomes, and the input hash.",
+    "The top result shows the original text, highlighted figures, the report filename, and page number.",
+    "The benchmark reports retrieval metrics for three labeled questions against this small demo corpus.",
+  ],
+  framesight: [
+    "Recorded demo — people detected in a beach video, with category labels, confidence scores and tracking IDs.",
+    "Recorded demo — upload controls and the detection settings, including the Person category filter.",
+    "Recorded beach demo — 6 detections in the latest frame, 16 track IDs, 91 processed frames and 488 person observations.",
+    "Recorded dog demo — the dashboard shows one track ID over 623 processed frames, with an activity chart and both CSV export controls.",
+  ],
+  gpufleetlab: [
+    "The dashboard shows simulated allocation, team quotas, and node inventory.",
+    "Team A borrows eight idle slots and uses the full fleet.",
+    "The urgent job runs and the two displaced jobs return to the queue.",
+    "The completed urgent workload releases its allocation so queued work can resume.",
+    "The inventory marks the failed node and shows the reduced available capacity.",
+    "The activity log records the interruption, node failure, admission, and preemption events.",
+    "The recovered inventory shows all four nodes healthy.",
+    "The job form accepts a GPU type, count, priority, team, and simulated duration.",
+    "The workload stays queued with an explanation for its H100 request.",
+  ],
+  ledger: [
+    "The connected dashboard shows transactions, open cases, and the active alert rules.",
+    "The review queue focuses on transactions that still need attention.",
+    "The dashboard shows the high-value and transaction-velocity rules.",
+    "The $892.40 purchase was flagged because the synthetic record showed four transactions in eight minutes.",
+    "The note is entered alongside the high-value alert before marking the case reviewed.",
+    "Reopening the case after reload shows the saved note and Reviewed status.",
+    "The Reviewed filter and case ID search isolate the transaction for export.",
+    "The API metrics show a successful POST for the review submission.",
+  ],
+  looplab: [
+    "The dashboard after four completed experiments, with 83.20 percent as the best validation accuracy.",
+    "The initial workspace prompts the user to run a baseline before proposing changes.",
+    "The baseline configuration and score are recorded in experiment history.",
+    "The agent banner shows the experiment in progress.",
+    "The lower learning rate scored below the baseline and was not promoted.",
+    "The higher learning rate became the new best on this validation split.",
+    "The custom run changes the number of epochs using the best model settings.",
+    "History retains each configuration, validation score, and decision.",
+  ],
+  qubitguard: [
+    "The completed repetition-code sweep shows logical failure rates on a logarithmic scale.",
+    "The configuration records code, distance, noise, rounds, shots, decoders, and seed.",
+    "The results table lists rates, intervals, and decoding times for the benchmark cells.",
+    "The syndrome explorer displays the detector-event grid for one sampled shot.",
+    "Reproducibility details are available alongside the benchmark.",
+    "The completed experiment was still visible in history after a reload.",
+  ],
+  sentinelbridge: [
+    "The dashboard after a successful demo run shows delivery totals, retry attempts, the saved checkpoint, and the severity distribution.",
+    "The event feed filtered to high-severity records.",
+    "A denied privileged-role attempt, with the normalized fields and JSON available for inspection.",
+    "The dashboard shows an active ingestion while the connector processes the source pages.",
+    "Run history shows 12 deliveries and two retries in the first run, followed by zero deliveries in the second.",
+    "The local metrics endpoint reports the same delivery and retry totals as the dashboard.",
+  ],
+  stockflow: [
+    "The overview shows shipped revenue, orders, catalogue size, and products near their reorder level.",
+    "Inventory displays the difference between stock on hand, reserved units, and units available to sell.",
+    "A stock receipt records the delivery reference and quantity.",
+    "A draft connects a customer to a product, quantity, and captured price.",
+    "The winning order shows Confirmed. The unit is reserved for that customer.",
+    "The other draft shows a stock conflict identifying the product.",
+    "The fulfilled order shows Shipped after its reserved unit is consumed.",
+    "The reports show monthly shipped revenue and product rankings.",
+    "The audit history records who received, confirmed, cancelled, and shipped stock.",
+    "The customer directory shows searchable records used in order creation.",
+    "The staff view communicates the audit-history restriction.",
+  ],
+  tracescope: [
+    "The trace explorer shows the selected synthetic run, its alerts, and the event timeline.",
+    "The alert panel shows the repeated-call window, retry threshold, and supporting event IDs.",
+    "Expanding an event reveals the exact calculator expression recorded in the trace.",
+    "The expanded error shows the tool failure code and message.",
+    "A latency alert identifies the slow tool call and links to the source event.",
+    "The replay is identifiable as a separate run in the explorer.",
+    "The comparison highlights four removed calls and shows the recorded duration, token count, and outcome.",
+    "The baseline passed 3 of 4 cases, with the repeated-call case failing.",
+    "The corrected profile passed all four cases, with no loop flagged in the test suite.",
+  ],
+};
 const dialog=document.querySelector('#case-modal');
+const gallery = document.querySelector('#modal-screenshots');
+const screenshotLink = document.querySelector('#screenshot-link');
+const screenshotImage = document.querySelector('#screenshot-image');
+const screenshotCaption = document.querySelector('#screenshot-caption');
+const screenshotStatus = document.querySelector('#screenshot-status');
+const previousScreenshot = document.querySelector('#screenshot-previous');
+const nextScreenshot = document.querySelector('#screenshot-next');
+let screenshotProject = '';
+let screenshotIndex = 0;
+
+function showScreenshot(index) {
+  const captions = projectScreenshots[screenshotProject] ?? [];
+  gallery.hidden = captions.length === 0;
+  if (!captions.length) return;
+
+  screenshotIndex = (index + captions.length) % captions.length;
+  const src = `assets/screenshots/${screenshotProject}-${screenshotIndex + 1}.png`;
+  screenshotLink.href = src;
+  screenshotImage.src = src;
+  screenshotCaption.textContent = captions[screenshotIndex];
+  screenshotStatus.textContent = `${screenshotIndex + 1} of ${captions.length}`;
+  previousScreenshot.hidden = nextScreenshot.hidden = captions.length < 2;
+}
+
+previousScreenshot.addEventListener('click', () => showScreenshot(screenshotIndex - 1));
+nextScreenshot.addEventListener('click', () => showScreenshot(screenshotIndex + 1));
+
 document.querySelectorAll('.project-open').forEach(button=>button.addEventListener('click',()=>{
   const project=cases[button.dataset.project];
   if(!project){console.error(`Missing case study: ${button.dataset.project}`);return;}
@@ -225,6 +470,9 @@ document.querySelectorAll('.project-open').forEach(button=>button.addEventListen
   document.querySelector('#modal-build').textContent=project.build;
   document.querySelector('#modal-points').innerHTML=project.points.map(point=>`<li>${point}</li>`).join('');
   document.querySelector('#modal-stack').innerHTML=project.stack.map(item=>`<span>${item}</span>`).join('');
+  screenshotProject = button.dataset.project;
+  showScreenshot(0);
+  dialog.scrollTop = 0;
   const demoSection=document.querySelector('#modal-demo');
   const demoVideo=document.querySelector('#modal-demo-video');
   demoSection.hidden=!project.demo;
